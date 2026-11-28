@@ -223,6 +223,11 @@ sources:
     publisher: 데일리25
     date: 2026-11-27
     language: ko
+  - title: 韩国首尔惊现“大麻工厂”：青年在四层住宅种植，可供3700人吸食
+    url: https://www.sohu.com/a/1107200768_122498655
+    publisher: 搜狐网
+    date: 2026-11-27
+    language: zh
 media:
   - kind: photo
     url: https://news.sbs.co.kr/english/article.do?news_id=N1008832708
@@ -236,7 +241,7 @@ media:
     caption: 'SBS video report on the two men sent to prosecutors over the Seongbuk cannabis grow, showing the cultivation equipment and plants. Video: SBS (Lee Eui-seon)'
 open_questions:
     - Whether either man has been tried or sentenced since the 5 November 2026 referral is not reported.
-    - The same article reports a separate Jungnang-gu home-growing case, in which a 33-year-old received a one-year suspended term, a different event left out here.
+    - A separate case, in which a 33-year-old man was given a one-year suspended term for growing cannabis at his Jungnang-gu home, is a different event and is not covered here.
 ---
 
 The Narcotics Joint Investigation Division of the Suwon Regional Office of the Serious Crime
@@ -261,7 +266,7 @@ months, one year and ten months of professional growing. [@23,25,26,32] They bou
 through overseas direct-purchase websites. [@6,7,10,14,15,19,20,21,22,24,25,27,28,29,33]
 
 Authorities seized about 1.1 kilograms of cannabis, valued at 170 million won and described as enough
-for 3,700 people to use at once [@6,9,12,14,15,17,18,19,20,21,22,26,27,31], and 33 plants still
+for 3,700 people to use at once [@6,9,12,14,15,17,18,19,20,21,22,26,27,31,38], and 33 plants still
 growing. [@16,17,18,19,20,21,22,24,25,26,27,28,29] At first a Suwon official said the scale could not
 be disclosed while the investigation continued [@2], and A was understood to claim he had not
 distributed the cannabis. [@3] Inquiries into possible accomplices were continuing. [@1]
