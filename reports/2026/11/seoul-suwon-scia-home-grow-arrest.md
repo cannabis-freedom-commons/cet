@@ -228,6 +228,10 @@ sources:
     publisher: 搜狐网
     date: 2026-11-27
     language: zh
+  - title: Friends turn Seoul building into large-scale cannabis farm
+    url: https://www.msn.com/en-xl/news/other/seoul-friends-home-a-marijuana-factory-for-3-700/ar-AA2iiQuy
+    publisher: The Chosun Ilbo
+    date: 2026-11-27
 media:
   - kind: photo
     url: https://news.sbs.co.kr/english/article.do?news_id=N1008832708
@@ -258,10 +262,10 @@ November. [@7,10,13,14]
 
 ## The grow
 
-The two men, both 29, were friends. [@17,19,22,23,24,26,32,34,35,36,37] They are accused of leasing the fourth
+The two men, both 29, were friends. [@17,19,22,23,24,26,32,34,35,36,37,39] They are accused of leasing the fourth
 floor of a building in a Seongbuk residential area and growing cannabis there with specialised
 facilities, in large volumes, from around January last year until recently.
-[@1,4,5,6,7,8,9,10,12,14,15,18,20,21,22,24,27,28,29,32,34,35,36,37] Investigators put the time at about 22
+[@1,4,5,6,7,8,9,10,12,14,15,18,20,21,22,24,27,28,29,32,34,35,36,37,39] Investigators put the time at about 22
 months, one year and ten months of professional growing. [@23,25,26,32] They bought the equipment
 through overseas direct-purchase websites. [@6,7,10,14,15,19,20,21,22,24,25,27,28,29,33]
 
