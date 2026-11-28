@@ -50,6 +50,16 @@ sources:
     publisher: Rechtsinformationssystem des Bundes (RIS)
     date: 2026-11-06
     language: de
+  - title: Cannabis trotz Rezept in Hohenems sichergestellt
+    url: https://www.vol.at/cannabis-trotz-rezept-in-hohenems-sichergestellt/11531720
+    publisher: VOL.AT
+    date: 2026-11-27
+    language: de
+  - title: Cannabis trotz Rezept in Hohenems sichergestellt
+    url: https://www.msn.com/de-de/nachrichten/other/cannabis-trotz-rezept-in-hohenems-sichergestellt/ar-AA2imibm
+    publisher: MSN (VOL.AT)
+    date: 2026-11-27
+    language: de
 open_questions:
   - The exact day of the January 2026 check is not stated; only the month is known, and the report is dated at the 6 November 2026 court decision.
   - No criminal proceedings under the drug law are reported; the decision concerned only whether the seizure itself was lawful, and 887.20 euros in costs is not a fine.
@@ -58,7 +68,7 @@ open_questions:
 ---
 
 A German man was checked at the LändleCan hemp fair in Hohenems in January 2026.
-[@1] Finance-police officers found 12.7 grams of cannabis herb on him, and the
+[@1,4] Finance-police officers found 12.7 grams of cannabis herb on him, and the
 police then seized it. [@2] He had a container of medically prescribed cannabis
 in his open backpack in the exhibition hall and handed the officers his
 prescription and other documents. [@3] Finance-police officers seized, packed
@@ -77,13 +87,12 @@ Austria. [@3]
 
 The Landesverwaltungsgericht dismissed the complaint on 6 November 2026. [@3] It
 held that cannabis herb is not a medicine containing a controlled substance in
-Austria but a Suchtgift, a controlled narcotic. [@2] Under the
+Austria but a Suchtgift, a controlled narcotic. [@2,5] Under the
 Suchtgiftverordnung, bringing cannabis herb into Austria or carrying it there is
-prohibited, so the German prescription did not make the import lawful. [@3] The
+prohibited, so the German prescription did not make the import lawful. [@3,4] The
 court found the officer could assume the seizure of the 12.7 grams was
 justified. [@3] It ordered him to pay 887.20 euros in costs. [@3] It declared a
 revision to the Administrative Court inadmissible. [@3]
 
 The checks at the fair drew criticism from Hohenems city councillor Bernhard
 Amann, who said police and finance police had overshot. [@2]
-
