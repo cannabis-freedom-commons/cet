@@ -55,32 +55,37 @@ sources:
     publisher: La DH/Les Sports+
     date: 2026-11-26
     language: fr
+  - title: 'Une Tubizienne avait apporté du cannabis et de la cocaïne à son mari détenu à la prison d''Ittre: suspension du prononcé'
+    url: https://www.lavenir.net/regions/brabantwallon/2026/11/26/une-tubizienne-avait-apporte-du-cannabis-et-de-la-cocaine-a-son-mari-detenu-a-la-prison-dittre-suspension-du-prononce-NM3WYL2TBFD6NMNHLOVB77HMCA/
+    publisher: L'Avenir
+    date: 2026-11-26
+    language: fr
 open_questions:
-  - The account rests on a single source, a subscriber-only local news article, with no independent corroboration.
-  - The article dates the visit to 2 February 2023 but quotes the husband referring to an earlier cannabis delivery 'before February 2003', an inconsistent year.
-  - No value or estimate was published for the 32 grams of cannabis or the 8 grams of cocaine.
-  - The 8 grams of cocaine found in the same packet are a separate substance and are excluded from the cannabis figures.
-  - It is not reported whether any conditions were attached to the suspension of pronouncement or what would happen if they were breached.
+    - The two accounts are near-identical versions of the same article from one press group, so the case has no independent corroboration.
+    - The article dates the visit to 2 February 2023 but quotes the husband referring to an earlier cannabis delivery 'before February 2003', an inconsistent year.
+    - No value or estimate was published for the 32 grams of cannabis or the 8 grams of cocaine.
+    - The 8 grams of cocaine found in the same packet are a separate substance and are excluded from the cannabis figures.
+    - It is not reported whether any conditions were attached to the suspension of pronouncement or what would happen if they were breached.
+    - The court's decision is not separately dated; 21 October 2026, the day of the hearing, stands in for it.
 ---
 
 On 24 June 2026 a court acquitted a man prosecuted for attempted possession of
-drugs but convicted his 28-year-old wife. [@1] Her sentence was eight months in
-prison with a suspended term. [@1] The case arose from her visit to her husband
+drugs but convicted his 28-year-old wife. [@1,2] Her sentence was eight months in
+prison with a suspended term. [@1,2] That June 2026 sentence was imposed in her absence at the hearing, which the account says tends to make a court harsher. [@2] The case arose from her visit to her husband
 at Ittre prison on 2 February 2023, when she carried a small packet containing
-32 grams of cannabis and 8 grams of cocaine. [@1] The husband was under pressure
+32 grams of cannabis and 8 grams of cocaine. [@1,2] The husband was under pressure
 from fellow inmates who demanded drugs and threatened the family, saying they
-knew where the children went to school. [@1]
+knew where the children went to school. [@1,2]
 
 The husband's acquittal was based on attempted possession not being an offence
 under the law and on the impossibility of recasting such a charge as a sale.
-[@1] Both defendants were represented by the same lawyer. [@1] The husband also
+[@1,2] Both defendants were represented by the same lawyer. [@1,2] The husband also
 told the court his wife had previously brought him cannabis "une ou deux fois"
 before February 2003. [@1]
 
-The woman filed opposition to the judgment despite the suspended sentence. [@1]
+The woman filed opposition to the judgment despite the suspended sentence. [@1,2]
 Her case was heard at the correctional hearing on 21 October, where she appeared
-in person, said she lived on CPAS social welfare and expressed regret. [@1] The
+in person, said she lived on CPAS social welfare and expressed regret. [@1,2] The
 prosecution asked the court to grant her the benefit of suspension of
-pronouncement. [@1] The court followed that recommendation and ordered the drugs
-and her mobile phone confiscated. [@1]
-
+pronouncement. [@1,2] The court followed that recommendation and ordered the drugs
+and her mobile phone confiscated. [@1,2]
