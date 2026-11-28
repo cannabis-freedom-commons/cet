@@ -69,34 +69,39 @@ sources:
     publisher: El Faro de Ceuta
     date: 2026-11-26
     language: es
+  - title: 2 detenidos y 10 personas localizadas por la Guardia Civil en Ceuta
+    url: https://www.elconfidencialdigital.com/seguridad/guardia-civil/guardia-civil-detiene-2-personas-localiza-10-ceuta/202611271722161506525.html
+    publisher: Confidencial Digital
+    date: 2026-11-27
+    language: es
 open_questions:
   - Laboratory confirmation that the 2.5 kg substance was hashish resin was pending; the sources describe it as suspected.
   - No court outcome was reported; the two detainees were due before the Ceuta investigating court.
   - No value or estimate was published for the suspected hashish.
   - Ceuta al Día described searches of several homes, while El Faro de Ceuta reported two houses.
   - The same searches also turned up psychotropic pills, which are excluded from the cannabis figures.
+  - Confidencial Digital, published on 27 November 2026, describes the arrests as having taken place 'today', while the Ceuta outlets cited in the report place the operation on 26 November; the report keeps 26 November.
 ---
 
 Guardia Civil officers arrested two people in Ceuta on 26 November 2026 during
-an operation against facilitating irregular immigration. [@1] The operation
+an operation against facilitating irregular immigration. [@1,4] The operation
 included searches of several homes in the El Sarchal and El Príncipe
-neighbourhoods. [@2] Officers found ten irregular migrants in the homes who were
-ready to leave for mainland Spain. [@2] The ten migrants were identified and the
-procedures set out in extranjería law were activated. [@1]
+neighbourhoods. [@2,4] Officers found ten irregular migrants in the homes who were
+ready to leave for mainland Spain. [@2,4] The ten migrants were identified and the
+procedures set out in extranjería law were activated. [@1,4]
 
 During the searches officers seized 2.5 kg of a substance that, pending
-confirmation, was believed to be hashish resin. [@1] Ceuta Ahora described the
+confirmation, was believed to be hashish resin. [@1,4] Ceuta Ahora described the
 same haul as 2,500 grams of hashish resin. [@2] El Faro de Ceuta reported that
 the hashish was found in the house in El Príncipe, along with psychotropic
 pills. [@3] The Guardia Civil said it had identified several properties used as
 hiding places and logistical support for the clandestine transfer of migrants to
-the Peninsula. [@1]
+the Peninsula. [@1,4]
 
 Both detainees were held on suspicion of offences against the rights of foreign
-citizens and against public health. [@1] They were to be placed at the disposal
-of the Ceuta investigating court with the Guardia Civil's case papers. [@1] El
+citizens and against public health. [@1,4] They were to be placed at the disposal
+of the Ceuta investigating court with the Guardia Civil's case papers. [@1,4] El
 Faro de Ceuta reported that other migrants escaped before officers arrived. [@3]
 That outlet said the two detainees would be brought before a court on Friday.
 [@3] The Guardia Civil released video footage of the entries and searches in the
 two houses. [@3]
-
