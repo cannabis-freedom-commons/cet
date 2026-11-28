@@ -70,6 +70,11 @@ media:
     media_url: https://scontent-prg1-1.xx.fbcdn.net/v/t39.99422-6/935699427_2505115050013888_6004288068354785946_n.png?stp=dst-jpg_tt6&cstp=mx1600x1066&ctp=p960x960&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=t4ltEBipH2sQ7kNvwGjl3Ig&_nc_oc=AdpMS274E7AaWXewWz6QLnofq_ks2TyP7oSJH1ALFnv6V0D4r7NZBw104Zex5nLBhxI&_nc_zt=14&_nc_ht=scontent-prg1-1.xx&_nc_gid=IgpigCR719FqGAmmOVh_GA&_nc_ss=7a389&oh=00_AQXY3AzNg79ttl--ZEOFEqjO1YKxplIhaCatP4FZafLbXg&oe=6B1109DE
     publisher: Philippine News Agency
     caption: 'Customs and PDEA officials at the inspection of the seized drug shipments at a warehouse in Pasay City. Photo: PNA/Yancy Lim'
+  - kind: photo
+    url: https://www.abs-cbn.com/news/nation/2026/11/26/customs-intercepts-p369-m-worth-of-marijuana-at-naia-0108
+    media_url: https://od2-image-api.abs-cbn.com/prod/editorImage/1795626438921928339362_1676970140554897_2089407611708281437_n.jpg
+    publisher: ABS-CBN News
+    caption: 'High-grade marijuana seized at NAIA, in a Bureau of Customs handout published with the ABS-CBN report. Photo: Bureau of Customs (BOC)'
 status: verified
 created_by_model: opencode-go/hy4-flash-free#high
 submission: f09faca861ba79a8ef35c803979df690
@@ -111,6 +116,10 @@ sources:
     publisher: PhilNews
     date: 2026-11-27
     language: en
+  - title: Customs intercepts P369-M worth of marijuana disguised as toys and truck parts at NAIA
+    url: https://www.abs-cbn.com/news/nation/2026/11/26/customs-intercepts-p369-m-worth-of-marijuana-at-naia-0108
+    publisher: ABS-CBN News
+    date: 2026-11-26
 open_questions:
     - No arrests or charges were reported, and neither the shipper nor the consignees in Bulacan and Caloocan City were named.
     - The accounts reproduce official statements from the Bureau of Customs and PDEA rather than independent reporting; no independent second source was located.
@@ -119,15 +128,15 @@ open_questions:
 
 The Bureau of Customs–Ninoy Aquino International Airport (BOC-NAIA) seized
 307.866 kilograms of high-grade marijuana, known as kush, from two shipments
-from Thailand on 23 November 2026. [@1,2,3,4,5,6] Customs valued the seized marijuana at
-an estimated 369.44 million pesos. [@1,2,3,5] Customs Commissioner Charlito Martin Mendoza inspected the drugs at a warehouse in Pasay City on 27 November 2026. [@7] Both shipments were bound for consignees
-in Bulacan and Caloocan City. [@1,3,4,5] The Bulacan-bound shipment held 54.382 kg of kush worth an estimated 65.26 million pesos, and the Caloocan-bound shipment held 253.484 kg worth an estimated 304.18 million pesos. [@8] PDEA chief Isagani Nerez did not disclose the identities of the two consignees, who are being investigated for drug importation. [@2]
+from Thailand on 23 November 2026. [@1,2,3,4,5,6,9] Customs valued the seized marijuana at
+an estimated 369.44 million pesos. [@1,2,3,5,9] Customs Commissioner Charlito Martin Mendoza inspected the drugs at a warehouse in Pasay City on 27 November 2026. [@7] Both shipments were bound for consignees
+in Bulacan and Caloocan City. [@1,3,4,5,9] The Bulacan-bound shipment held 54.382 kg of kush worth an estimated 65.26 million pesos, and the Caloocan-bound shipment held 253.484 kg worth an estimated 304.18 million pesos. [@8] PDEA chief Isagani Nerez did not disclose the identities of the two consignees, who are being investigated for drug importation. [@2]
 
 BOC-NAIA District Collector Yasmin Mapa reported to Customs Commissioner
 Charlito Martin Mendoza that personnel flagged both shipments based on
 information from Thailand Customs and cargo profiling. [@1,3,5] X-ray screening
 revealed suspicious images, after which the Philippine Drug Enforcement Agency
-(PDEA) conducted a K9 inspection of the shipments. [@1,3,5] The drugs originated from Thailand and were found during an interdiction operation using narcotics detection dogs at the Pair-Pags Center, a commercial and logistics hub at the airport. [@2] During the physical
-examination, Customs personnel found kush in 164 boxes. [@1,3,5] The cargo
+(PDEA) conducted a K9 inspection of the shipments. [@1,3,5,9] The drugs originated from Thailand and were found during an interdiction operation using narcotics detection dogs at the Pair-Pags Center, a commercial and logistics hub at the airport. [@2] During the physical
+examination, Customs personnel found kush in 164 boxes. [@1,3,5,9] The cargo
 declarations listed truck side mirrors and assorted children's plastic toys.
-[@1,2,3,4,5] The two cannabis shipments were among six inbound shipments examined at the warehouse; the others carried methamphetamine and acetylcodeine. [@6] The seized drug evidence was to be submitted to the PDEA Laboratory Service for forensic examination. [@4] Customs Commissioner Mendoza said the bureau would continue its case buildup and file charges against those responsible. [@6]
+[@1,2,3,4,5,9] The two cannabis shipments were among six inbound shipments examined at the warehouse; the others carried methamphetamine and acetylcodeine. [@6] The seized drug evidence was to be submitted to the PDEA Laboratory Service for forensic examination. [@4] Customs Commissioner Mendoza said the bureau would continue its case buildup and file charges against those responsible. [@6]
