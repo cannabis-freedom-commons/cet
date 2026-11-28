@@ -59,12 +59,26 @@ sources:
   - title: Accused cannabis farmers nabbed as police allegedly uncover $6.7m crop
     url: https://www.heraldsun.com.au/leader/mildura/two-men-to-face-bendigo-court-after-police-allegedly-uncover-67m-cannabis-crop-in-tresco/news-story/e7fc81db475bba8bb1c1cea852d0ed63
     publisher: Herald Sun
+  - title: Men run as police discover $6.7 million cannabis crop in paddock near Swan Hill
+    url: https://www.msn.com/en-au/news/australia/men-run-as-police-discover-6-7-million-cannabis-crop-in-paddock-near-swan-hill/ar-AA2iaF0A
+    publisher: MSN
+    date: 2026-11-25
+  - title: Men run as police discover $6.7 million cannabis crop in paddock near Swan Hill
+    url: https://www.abc.net.au/news/2026-11-25/police-arrest-two-men-over-cannabis-crops-in-victoria-swan-hill/107424638
+    publisher: ABC News
+    date: 2026-11-25
 open_questions:
   - No detail was published about what was allegedly stolen to support the theft charges.
   - The reports do not say what happened to the 2,172 plants after they were seized and weighed.
   - No court outcome has been reported; the men were due to appear at the Bendigo Magistrates Court on 25 November 2026.
   - Police did not explain how the $6.7 million street value was calculated.
   - Both published accounts rest on the Victoria Police account of the raid and are not independent reporting.
+media:
+  - kind: photo
+    url: https://www.abc.net.au/news/2026-11-25/police-arrest-two-men-over-cannabis-crops-in-victoria-swan-hill/107424638
+    media_url: https://live-production.wcms.abc-cdn.net.au/833e55668265368dee14cc67b4a2b4d3?impolicy=wcms_crop_resize&cropH=2160&cropW=3240&xPos=300&yPos=0&width=862&height=575
+    publisher: ABC News
+    caption: 'Aerial view of the cannabis crop found in a paddock at Tresco. Photo: Victoria Police'
 ---
 
 Police from Swan Hill executed a search warrant at a rural property in Tresco on
@@ -77,11 +91,11 @@ were expected to appear at the Bendigo Magistrates Court on 25 November 2026.
 [@2]
 
 Swan Hill police found the cannabis crop in a paddock on a rural property at
-Tresco, about 24 kilometres south-east of Swan Hill. [@1] Officers also found
+Tresco, about 24 kilometres south-east of Swan Hill. [@1,4] Officers also found
 mature cannabis plants growing inside two sheds and a plastic rainwater tank,
 bringing the total to 2,172 plants. [@2,3] The seized plants weighed 150 kilograms
 in total, with an estimated street value of $6.7 million. [@2] Police described
-the crop as more than 2,100 plants worth an estimated $6.7 million. [@1,3]
+the crop as more than 2,100 plants worth an estimated $6.7 million. [@1,3,5]
 
 Swan Hill inspector Brad Hiatt presented the bust as a warning that a rural
 location does not put cannabis growers under the radar. [@1] Local police were
