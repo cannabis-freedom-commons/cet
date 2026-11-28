@@ -34,15 +34,27 @@ media:
     media_url: https://africaho.bj/wp-content/uploads/2026/10/Trafic-de-chanvre-indien-a-Bante.webp
     publisher: Africaho
     caption: Wrapped cannabis packages shown with Africaho's report about the Bantè seizure.
+  - kind: photo
+    url: https://www.journaldutogo.com/deux-togolais-interpelles-bante-1031-boules-chanvre-indien/
+    media_url: https://www.journaldutogo.com/wp-content/uploads/2026/10/a-1-780x440.jpg
+    publisher: Journal du Togo
+    caption: 'The two arrested men, faces obscured, photographed after the interception at Bantè. Photo: Police républicaine du Bénin'
+  - kind: photo
+    url: https://www.journaldutogo.com/deux-togolais-interpelles-bante-1031-boules-chanvre-indien/
+    media_url: https://www.journaldutogo.com/wp-content/uploads/2026/10/b.jpg
+    publisher: Journal du Togo
+    caption: 'A seized cannabis ball opened to show the compressed plant material inside its yellow wrapping. Photo: Police républicaine du Bénin'
+  - kind: photo
+    url: https://www.journaldutogo.com/deux-togolais-interpelles-bante-1031-boules-chanvre-indien/
+    media_url: https://www.journaldutogo.com/wp-content/uploads/2026/10/844380574_1114376094777981_3812521355467602209_n.jpg
+    publisher: Journal du Togo
+    caption: 'Yellow-wrapped cannabis balls from the Bantè seizure piled on the ground between police vehicles. Photo: Police républicaine du Bénin'
 created_by_model: openai/gpt-6
 status: verified
 tags: [benin, bante, cannabis]
 open_questions:
-  - The reports count 1,031 balls in 11 sacks described as 100 kg each but do not give a net cannabis weight.
-  - No later charge or court outcome was reported.
-  - Bénin Web TV gives no net weight for the cannabis; it describes 11 jute sacks of 100 kg each but does not state the weight of the cannabis itself.
-  - Bénin Web TV does not say whether the two men were charged or brought before a prosecutor after their police custody, nor any court outcome.
-  - The Bénin Web TV page picture is captioned only as an illustration, so it is not treated as a photo of this seizure.
+    - No net weight was published for the 1,031 cannabis balls; the sacks are described as weighing 100 kg each.
+    - No charge or court outcome has been reported; the men were awaiting the public prosecutor.
 sources:
   - title: "Bénin : 1 031 boules de chanvre indien saisies à Bantè, deux convoyeurs togolais arrêtés"
     url: https://africaho.bj/article/benin-1-031-boules-de-chanvre-indien-saisies-a-bante-deux-convoyeurs-togolais-arretes/
@@ -60,12 +72,17 @@ sources:
     publisher: Bénin Web TV
     date: 2026-10-13
     language: fr
+  - title: Deux Togolais interpellés au Bénin avec 1 031 boules de chanvre
+    url: https://www.journaldutogo.com/deux-togolais-interpelles-bante-1031-boules-chanvre-indien/
+    publisher: Journal du Togo
+    date: 2026-10-12
+    language: fr
 ---
 
 At about 1 a.m. on 11 October 2026, police in Bantè intercepted a Mazda
 minibus after officers in Bassila alerted them to a vehicle suspected of
 carrying 12-gauge ammunition. Two Togolese men were arrested after a pursuit.
-[@1,2,3]
+[@1,2,3,4] They came from Kouloumbé in Togo. [@4] Both men were in their forties. [@4] A search of the vehicle found no 12-gauge ammunition. [@4]
 
 Police found 1,031 balls of cannabis concealed in 11 jute sacks beneath
 sawdust, wood shavings and tree bark. The reports describe each sack as
@@ -74,6 +91,6 @@ weighing 100 kg but do not give a net weight for the cannabis. [@1,2,3]
 One suspect reportedly said the load had been collected at Aworo, in Bassila,
 and was intended for Kétou in the Plateau Department. Police said the men
 would be presented to the public prosecutor; the sources report no later court
-outcome. [@1,2,3]
+outcome. [@1,2,3,4] Investigators said the inquiry would establish the scale of the network, the exact origin of the load and any accomplices along the route. [@4]
 
 Bénin Web TV reports that police were following a tip that the vehicle carried 12-gauge ammunition, not drugs, and that customs were not involved. [@3] According to Bénin Web TV, the two men were placed in garde à vue, police custody, and would face charges of transporting and trafficking psychotropic substances. [@3]
