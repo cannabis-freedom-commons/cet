@@ -1,0 +1,79 @@
+---
+code: AM10J3
+added_at: "2026-11-28T20:21:07.46965Z"
+date: 2026-11-27
+country: kw
+place: Kuwait
+coordinates: [29.3117, 47.4818]
+precision: country
+type: arrest
+also: [seizure]
+title: Kuwait arrests two, one from ruling family, with 1.2 kg of hashish
+summary: >-
+  Kuwait's Interior Ministry said its drug-control department arrested two people, one of them a member of the ruling family, and seized 1.2 kilograms of hashish along with Lyrica, Xanax and Tramal pills and four precision scales. The suspects and the seized items were being referred to the Drug Prosecution, and the ministry said no one is above the law.
+figures:
+  arrested: 2
+  kg_seized: 1.2
+details:
+  agencies: [General Department for Drug Control (Kuwait)]
+  agency_types: [police, anti-narcotics]
+  products:
+    - {product: hashish, kg: 1.2}
+  activity: [possession]
+  case_stage: investigation
+  date_precision: publication
+data_sources:
+  details.activity: [1]
+  details.agencies: [1]
+  details.agency_types: [2]
+  details.case_stage: [1]
+  details.products: [1]
+  figures.arrested: [1]
+  figures.kg_seized: [1]
+status: verified
+created_by_model: swancloud/deepseek-v4.1-flash-1017#max
+submission: b266c1dfc463199c9d319eba05a8c86d
+tags: [kuwait, hashish, drug-control, ruling-family, possession]
+sources:
+  - title: 'الكويت: ضبط شخصين أحدهما من الأسرة الحاكمة بحوزتهما مواد مخدرة ومؤثرات عقلية'
+    url: https://www.emaratalyoum.com/politics/2A57MNKVZJCZFMRR5IPXRBFG7U/
+    publisher: الإمارات اليوم
+    date: 2026-11-27
+    language: ar
+  - title: Ruling family member among 2 arrested with drugs and psychotropic pills
+    url: https://kuwaittimes.com/article/54480/kuwait/ruling-family-member-among-2-arrested-with-drugs-and-psychotropic-pills
+    publisher: Kuwait Times
+    date: 2026-11-27
+  - title: '"الداخلية": ضبط شخصين أحدهما من الأسرة الحاكمة بحوزتهما مواد مخدرة ومؤثرات عقلية'
+    url: https://alseyassah.com/article/475902/%d8%a7%d9%84%d8%af%d8%a7%d8%ae%d9%84%d9%8a%d8%a9-%d8%b6%d8%a8%d8%b7-%d8%b4%d8%ae%d8%b5%d9%8a%d9%86-%d8%a3%d8%ad%d8%af%d9%87%d9%85%d8%a7-%d9%85%d9%86-%d8%a7%d9%84%d8%a3%d8%b3%d8%b1%d8%a9-%d8%a7%d9%84%d8%ad%d8%a7%d9%83%d9%85%d8%a9-%d8%a8%d8%ad%d9%88%d8%b2%d8%aa%d9%87%d9%85%d8%a7-%d9%85%d9%88%d8%a7%d8%af-%d9%85%d8%ae%d8%af%d8%b1%d8%a9-%d9%88%d9%85%d8%a4%d8%ab%d8%b1%d8%a7%d8%aa-%d8%b9%d9%82%d9%84%d9%8a%d8%a9/
+    publisher: السياسة
+    date: 2026-11-27
+    language: ar
+open_questions:
+  - The ministry did not name the two men or say which member of the ruling family was arrested.
+  - No separate date was given for the arrests; 27 November 2026 is the day the ministry announced them.
+  - No charges or court outcome have been reported; the suspects and the seized items were referred to the Drug Prosecution.
+  - The 262 Lyrica capsules, 100 Xanax tablets, 200 Tramal tablets and 38 unidentified pills are psychotropic medicines, not cannabis, and are excluded from the cannabis weight.
+  - No value was published for the 1.2 kilograms of hashish.
+  - The accounts reproduce the same Interior Ministry statement and are not independent reporting.
+  - The place of the arrests within Kuwait was not stated.
+---
+
+Kuwait's Interior Ministry said its General Department for Drug Control arrested
+two people, one of them a member of the ruling family, who had quantities of
+narcotics and psychotropic substances with them. [@1] The ministry said the
+arrests were made by its Criminal Security Sector through the drug-control
+department. [@3]
+
+The operation produced 1.2 kilograms of hashish, 262 Lyrica capsules, 100 Xanax
+tablets, 200 Tramal tablets, 38 pills the ministry described only as suspected
+and four precision scales. [@2]
+
+The ministry said the suspects and the seized items were going through the
+necessary legal procedures before being referred to the Drug Prosecution, the
+authority competent to act against them. [@1] It said the law would be applied
+to everyone with the same yardstick, including members of the ruling family,
+without discrimination or exception. [@1] The ministry described the operation
+as part of its continuing efforts to strengthen the rule of law. [@3] It added
+that no one is above the law. [@2]
+
