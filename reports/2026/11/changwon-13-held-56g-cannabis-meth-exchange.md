@@ -56,6 +56,11 @@ media:
     media_url: https://cdn.mediainnews.com/news/photo/202611/49141_60713_2457.jpg
     publisher: 미디어인뉴스
     caption: 'Police handout published with the report on the 13 arrests in Changwon. Photo: Busan Police Agency (사진제공=부산경찰청).'
+  - kind: photo
+    url: https://www.pressian.com/pages/articles/2026112512560333403
+    media_url: https://www.pressian.com/_resources/10/2026/11/26/2026112512555123964_l.jpg
+    publisher: 프레시안
+    caption: 'Still from police video of a suspect being arrested in the Changwon meth-for-cannabis case. Photo: Busan Police Agency.'
 status: verified
 created_by_model: muse/muse-spark-1.3#xhigh
 submission: 20bbe3cb6a48a36c85f39fc01ee79a26
@@ -96,6 +101,11 @@ sources:
     publisher: 미디어인뉴스
     date: 2026-11-25
     language: ko
+  - title: '''교도소 인연'' 출소 뒤 필로폰·대마 맞교환, 관련자 13명 구속'
+    url: https://www.pressian.com/pages/articles/2026112512560333403
+    publisher: 프레시안
+    date: 2026-11-26
+    language: ko
 open_questions:
     - The account does not say whether the 13 have appeared in court or been formally charged.
     - No price or street value was given for the 56.3 grams of cannabis or the methamphetamine.
@@ -103,22 +113,22 @@ open_questions:
 
 Busan Saha Police Station said it arrested 13 people, including a man in his 50s
 identified as A, for violating the Narcotics Control Act on psychotropic drugs.
-[@1,3,4,5,6] All 13 suspects are men whose alleged roles included
+[@1,3,4,5,6,8] The station said it had sent the 13 to the prosecution. [@8] All 13 suspects are men whose alleged roles included
 methamphetamine-cannabis trading, purchase, sale, use, possession and brokerage.
 [@1] The group allegedly traded methamphetamine for cannabis in the Changwon
-area between June and September 2026. [@1,3,4,5,6,7] The deals took place inside vehicles
-parked on roads near a terminal in Changwon. [@2,4,6]
+area between June and September 2026. [@1,3,4,5,6,7,8] The deals took place inside vehicles
+parked on roads near a terminal in Changwon. [@2,4,6,8]
 
-Police seized 56.3 grams of cannabis during the investigation. [@2,4,5,6,7] Police also
+Police seized 56.3 grams of cannabis during the investigation. [@2,4,5,6,7,8] Police also
 seized 28.46 grams of methamphetamine, described as enough for 948 people to use
-at once. [@2,5,6,7]
+at once. [@2,5,6,7,8]
 
 Those involved had met during prison terms for similar offences or through
-acquaintances and continued offending after release. [@1,3,5,6,7] A worked as a
+acquaintances and continued offending after release. [@1,3,5,6,7,8] A worked as a
 junk-shop employee and led an outwardly stable working life that avoided
-suspicion. [@1,3,4,5,6,7] A allegedly exchanged cannabis for methamphetamine over several
-years with a seller identified as B and used the methamphetamine received. [@1,5,6,7]
+suspicion. [@1,3,4,5,6,7,8] A allegedly exchanged cannabis for methamphetamine over several
+years with a seller identified as B and used the methamphetamine received. [@1,5,6,7,8]
 Police said the arrests cut off a link that would have spread drugs into the
 local community. [@1,5,6,7] Police said they will trace the source of the cannabis A
-exchanged and investigate other accomplices. [@1,3,4,5,7] Police said they will continue
+exchanged and investigate other accomplices. [@1,3,4,5,7,8] Police said they will continue
 joint prevention campaigns with district offices and public health centres. [@1,3,5,6,7]
