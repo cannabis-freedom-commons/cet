@@ -94,6 +94,11 @@ sources:
     publisher: ELHERALDO.CO
     date: 2026-11-26
     language: es
+  - title: Incautan casi media tonelada de marihuana que pertenecería al Clan del Golfo en Córdoba
+    url: https://diariolalibertad.com/2026/11/27/incautan-casi-media-tonelada-de-marihuana-que-perteneceria-al-clan-del-golfo-en-cordoba/
+    publisher: Diario La Libertad
+    date: 2026-11-27
+    language: es
 open_questions:
     - 'The package count differs between accounts: Caracol Radio gives 497 packages, while La Razón and the Army''s own statement give 494.'
     - No account states a separate date for the operation; 26 November 2026 is the publication date of the accounts and is used as the incident date.
@@ -102,14 +107,15 @@ open_questions:
     - The substance was described only as 'apparently marijuana', with no laboratory confirmation reported.
     - The accounts reproduce official police and military information rather than independent reporting.
     - The value of about 1,800 million pesos is the authorities' own estimate.
+    - One account describes the vehicle that carried the load as a furgón (van), while another describes it as an NPR-type truck.
 ---
 
 A joint operation by army troops of the Gaula Militar Sinú, under tactical
 control of the 11th Brigade and with support from the 7th Urban Special Forces
 Battalion, together with the Criminal Investigation and Judicial Section of the
 National Police, located and seized about 500 kilograms of marijuana on a road
-in San Carlos, Córdoba. [@1,3,4] According to the investigation, the cargo allegedly
-belonged to the Clan del Golfo. [@1,3,4] The operation made no arrests but did seize
+in San Carlos, Córdoba. [@1,3,4,6] According to the investigation, the cargo allegedly
+belonged to the Clan del Golfo. [@1,3,4,6] The operation made no arrests but did seize
 a truck that had been abandoned with packages of the drug. [@1] The immobilized vehicle was an NPR-type truck that authorities said was presumably used to transport the drugs. [@5]
 
 Officers found the vehicle and signalled it to stop, but the driver ignored the
@@ -117,11 +123,11 @@ order and fled; minutes later the vehicle was found abandoned several kilometres
 further on. [@1,5] Inside, investigators found 497 packages of a narcotic
 substance, apparently marijuana, hidden in compartments fitted inside the truck.
 [@1,5] The authorities put the value of the packages at about 1,800 million pesos.
-[@1,3,4]
+[@1,3,4,6]
 
 The force said the operation directly affected the illegal fundraising and
 financing capacity of the Javier Yepes Cantero substructure of the Clan del
-Golfo. [@1,3,4] Preliminary inquiries indicated the cargo came from Risaralda
+Golfo. [@1,3,4,6] Preliminary inquiries indicated the cargo came from Risaralda
 department and was bound for various retail points in Córdoba, where it would be
 sold illegally. [@1,5] The police statement placed the operation in vereda
 Cantarrana, in the jurisdiction of San Carlos, and said it followed intelligence
