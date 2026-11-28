@@ -101,16 +101,21 @@ sources:
     publisher: المشهد اليمني
     date: 2026-11-25
     language: ar
+  - title: «غزال سناب» في قبضة الأمن.. ضبط مشهورة سناب شات متلبسة بحيازة الحشيش بعد فيديو فضحها .
+    url: https://www.khlaasa.net/1539437
+    publisher: الخلاصة نت
+    date: 2026-11-26
+    language: ar
 open_questions:
     - No weight or amount was published for the hashish seized from the woman.
     - No charge, court date or outcome was reported after the file was referred to the Security and Investigation Prosecution.
 ---
 
 Aden's anti-narcotics police and the National Security Forces, led by Colonel
-Miyas Al-Ja'dani, detained a young woman known on Snapchat as 'Ghazal'. [@4,5,6,7,8,9,10,12] The
+Miyas Al-Ja'dani, detained a young woman known on Snapchat as 'Ghazal'. [@4,5,6,7,8,9,10,12,13] The
 security media office dated its statement Wednesday 25 November 2026. [@3] She
 was accused of possessing hashish and of displaying her use of it on her
-Snapchat account. [@2,5,6,11,12] Officers caught her in Al-Ma'la district of Aden after a
+Snapchat account. [@2,5,6,11,12,13] Officers caught her in Al-Ma'la district of Aden after a
 monitoring and tracking operation. [@4,6,9,10,12] The Security Media Centre said the
 arrest came after she posted photos and videos on her account boasting about
 taking hashish. [@4,5,6,7,12]
