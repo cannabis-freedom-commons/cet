@@ -50,25 +50,28 @@ sources:
     publisher: La Voz de El Espinar
     date: 2026-11-27
     language: es
+  - title: Detenido un joven tras tirar casi 400 gramos de hachís desde su coche al ver un control en El Espinar (Segovia)
+    url: https://www.europapress.es/castilla-y-leon/noticia-detenido-joven-tirar-casi-400-gramos-hachis-coche-ver-control-espinar-segovia-20261127123408.html
+    publisher: Europa Press
+    date: 2026-11-27
+    language: es
 open_questions:
-  - The hashish weighed "almost 400 grams"; no exact weight was published.
-  - No charge, court date or outcome was reported after the man was brought before the duty court.
-  - No estimate of the hashish's street value was published.
-  - The accounts reproduce the Guardia Civil's statement and are not independent reporting.
-  - The exact point on the N-VI within El Espinar where the checkpoint stood was not given.
-  - 'Left out, as its quotation was not found in El Norte de Castilla: The young man threw a package from the window of the car he was driving when he noticed the officers.'
+    - The hashish weighed "almost 400 grams"; no exact weight was published.
+    - No charge, court date or outcome was reported after the man was brought before the duty court.
+    - No estimate of the hashish's street value was published.
+    - The accounts reproduce the Guardia Civil's statement and are not independent reporting.
+    - The exact point on the N-VI within El Espinar where the checkpoint stood was not given.
 ---
 
 The Guardia Civil arrested a 26-year-old man from Valladolid in El Espinar after
-a checkpoint stop on the N-VI. [@1] He was held on suspicion of an offence
+a checkpoint stop on the N-VI. [@1,3] He was held on suspicion of an offence
 against public health, the Spanish charge for drug trafficking. [@1] Officers of
 the Citizen Security Unit of the Segovia Command were running a preventive
-citizen-security and road check at about 23:45 on 21 November 2026. [@1] The
+citizen-security and road check at about 23:45 on 21 November 2026. [@1,3] The
 driver of a high-end car made an evasive manoeuvre when he saw them before
-reaching the checkpoint. [@1]
+reaching the checkpoint. [@1,3]
 
 Guards stopped the car at once and searched the area until they recovered the
 wrapper, which held a substance that official weighing put at almost 400 grams
-of hashish. [@1] The man was taken to the Guardia Civil post in El Espinar for
-the case file. [@1] He was then brought before the duty court in Segovia. [@2]
-
+of hashish. [@1,3] The man was taken to the Guardia Civil post in El Espinar for
+the case file. [@1] He was then brought before the duty court in Segovia. [@2] The duty court in Segovia took charge of the investigation. [@3]
