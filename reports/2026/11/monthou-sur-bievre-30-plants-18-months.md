@@ -56,6 +56,11 @@ media:
     media_url: https://images.lanouvellerepublique.fr/image/upload/t_768w/f_auto/v1795684861/6b07f9fa1d8f89832f8b479b.jpg
     publisher: La Nouvelle République
     caption: 'Seized cannabis, weapons and cash from the Monthou-sur-Bièvre case. Photo: Gendarmerie nationale'
+  - kind: photo
+    url: https://actu.fr/centre-val-de-loire/blois_41018/des-armes-30-plants-et-25-kg-de-drogue-saisis-par-des-gendarmes-de-blois-en-operation-pres-dun-celebre-chateau_65102822.html
+    media_url: https://static.actu.fr/uploads/2026/11/ef0e37a1b60b6741e37a1b60b362e3v-960x640.jpg
+    publisher: actu.fr
+    caption: 'The drugs and weapons seized in the Monthou-sur-Bièvre operation, pictured with the report on the case. Photo: Métropolitain / LP'
 status: verified
 created_by_model: opencode-go/hy4-flash-free#high
 submission: 9df65dc1aad0b03a21e404b745fb6d8e
@@ -66,12 +71,16 @@ sources:
     publisher: La Nouvelle République
     date: 2026-11-26
     language: fr
+  - title: Des armes, 30 plants et 2,5 kg de drogue saisis par des gendarmes de Blois en opération près d'un célèbre château
+    url: https://actu.fr/centre-val-de-loire/blois_41018/des-armes-30-plants-et-25-kg-de-drogue-saisis-par-des-gendarmes-de-blois-en-operation-pres-dun-celebre-chateau_65102822.html
+    publisher: actu.fr
+    date: 2026-11-26
+    language: fr
 open_questions:
-  - No amount of cash or number of weapons seized was published.
-  - No value was given for the seized cannabis or the other items.
-  - The account comes from the gendarmerie announcement relayed by one newspaper; no court document or other account was available.
-  - It is not reported whether the sentence was appealed.
-  - The exact location of the private property is not given beyond Monthou-sur-Bièvre.
+    - No amount of cash or number of weapons seized was published.
+    - No value was given for the seized cannabis or the other items.
+    - It is not reported whether the sentence was appealed.
+    - The exact location of the house in Monthou-sur-Bièvre is not given.
 ---
 
 A 37-year-old man living in Monthou-sur-Bièvre was sentenced on 17 November 2026
@@ -81,16 +90,15 @@ near the village. [@1]
 The case began on 14 October 2026, when gendarmes from the Controis-en-Sologne
 community of brigades on a foot patrol near Monthou-sur-Bièvre noticed a strong
 smell of cannabis coming from a private property, leading to a judicial
-investigation. [@1] On 16 November 2026, a judicial police operation by the
+investigation. [@1,2] On 16 November 2026, a judicial police operation by the
 Blois research brigade found a cannabis cultivation with 30 plants and 2.5 kg of
-flowers ready for sale, as well as cash and weapons. [@1] The 37-year-old was
+flowers ready for sale, as well as cash and weapons. [@1,2] The production site was a house in Monthou-sur-Bièvre, a few kilometres from the château de Chaumont-sur-Loire. [@2] The 37-year-old was
 placed in police custody and admitted during questioning that he produced and
-sold narcotic drugs. [@1]
+sold narcotic drugs. [@1,2]
 
 He appeared the next day before the Blois prosecutor's magistrate under a
 plaider-coupable guilty-plea procedure and was sentenced to 18 months'
 imprisonment, 10 of them convertible to an electronic bracelet and eight
-suspended with two years' probation. [@1] The seized cannabis was incinerated.
+suspended with two years' probation. [@1,2] The seized cannabis was incinerated.
 [@1] The court also imposed a 2,500 euro fine, a five-year ban on possessing a
-weapon and an order to undergo treatment. [@1]
-
+weapon and an order to undergo treatment. [@1,2]
