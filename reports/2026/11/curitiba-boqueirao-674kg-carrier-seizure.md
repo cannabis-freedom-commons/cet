@@ -40,29 +40,32 @@ sources:
     publisher: aRede
     date: 2026-11-28
     language: pt
+  - title: Queda de caixa em transportadora revela mais de 600 kg de maconha no Paraná
+    url: https://tnonline.uol.com.br/noticias/parana/queda-de-caixa-em-transportadora-revela-mais-de-600-kg-de-maconha-no-parana-1177486
+    publisher: TNOnline
+    date: 2026-11-28
+    language: pt
 open_questions:
-  - The exact total above 674 kilograms was not stated.
-  - No arrests, suspects, charges or court outcome were stated.
-  - The Rio de Janeiro destination comes only from the load's shipping papers, with no sender or recipient reported.
-  - The account rests on a single opened source; no second report of this seizure was found.
-  - No count of the bricks or packages making up the load was published.
+    - The exact total above 674 kilograms was not stated.
+    - No arrests, suspects, charges or court outcome were stated.
+    - The Rio de Janeiro destination comes only from the load's shipping papers, with no sender or recipient reported.
+    - No count of the bricks or packages making up the load was published.
 ---
 
 A box fell to the floor while cargo was being moved onto a truck at a freight
 carrier in Boqueirão, Curitiba, exposing what looked like a marijuana brick.
-[@1] Staff who suspected the contents called the military police on the 190
-emergency line. [@1] Teams of the 20th Military Police Battalion went to the
-carrier and confirmed the substance was marijuana. [@1]
+[@1,2] Staff who suspected the contents called the military police on the 190
+emergency line. [@1,2] Teams of the 20th Military Police Battalion went to the
+carrier and confirmed the substance was marijuana. [@1,2]
 
 Officers seized more than 674 kilograms of marijuana at the carrier on Friday 27
-November 2026. [@1] Officers found the remaining bricks at the scene and
-collected all of the drugs. [@1] Staff at the carrier presented transport guides
-and tax documents covering the load. [@1] The shipping papers indicated the load
-was bound for the state of Rio de Janeiro. [@1]
+November 2026. [@1,2] Officers found the remaining bricks at the scene and
+collected all of the drugs. [@1,2] Staff at the carrier presented transport guides
+and tax documents covering the load. [@1,2] The shipping papers indicated the load
+was bound for the state of Rio de Janeiro. [@1,2]
 
 The seized drugs and the documents were taken to the Central de Flagrantes in
 Curitiba and then handed to the Civil Police of Paraná for further procedures.
-[@1] A second lieutenant of the 20th Battalion said a worker dialled 190 after
+[@1,2] A second lieutenant of the 20th Battalion said a worker dialled 190 after
 noticing the object looked like a drug brick, which prompted the inspection of
 the cargo. [@1]
-
