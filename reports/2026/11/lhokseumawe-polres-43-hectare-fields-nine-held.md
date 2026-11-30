@@ -86,6 +86,11 @@ sources:
     publisher: TRIBRATA TV
     date: 2026-11-28
     language: id
+  - title: 'Menelusuri Kiprah AKBP Dr. Ahzan di Lhokseumawe: Mengurai Benang Merah Kasus Alue Lim hingga Perang Melawan Narkoba'
+    url: https://sumut.akurat.co/news/910568/menelusuri-kiprah-akbp-dr-ahzan-di-lhokseumawe-mengurai-benang-merah-kasus-alue-lim-hingga-perang-melawan-narkoba
+    publisher: Akurat Sumut
+    date: 2026-11-28
+    language: id
 media:
   - kind: photo
     url: https://liputanesia.com/polres-lhokseumawe/polisi-bongkar-enam-kasus-narkoba-40-kg-ganja-dan-216-gram-sabu-disita
@@ -96,7 +101,7 @@ media:
 
 Lhokseumawe police presented nine detainees and about 40.3 kilograms of dried
 cannabis at a press conference at the Lhokseumawe police headquarters on 5
-November 2026. [@1,3,4,5,6,8] The nine detainees were eight men and one woman, held over
+November 2026. [@1,3,4,5,6,8,9] The nine detainees were eight men and one woman, held over
 narcotics cases spread across Banda Sakti, Muara Dua and Sawang district. [@1,4,7]
 
 Two ganja cases accounted for 40,312.128 grams of dried cannabis, the only
@@ -108,7 +113,7 @@ cannabis sites at Dusun Alue Garot, Dusun Alue Ie Mudek and Desa Teupin Rusep in
 Sawang with a combined area of about 25 hectares. [@1,3,4,6,7] No one had been
 identified for the three late-October sites, which police said were still under
 investigation. [@1,4] RRI put the cannabis fields found in the series of
-disclosures at about 43 hectares in total. [@2,4,8] RRI reported that the 27 October
+disclosures at about 43 hectares in total. [@2,4,8,9] RRI reported that the 27 October
 find at Teupin Rusep was accompanied by 282 grams of cannabis seeds and 29 grams
 of dried cannabis seized at the site. [@2] RRI said the two ganja cases involved
 four suspects and that the 27 October Teupin Rusep site yielded three men
