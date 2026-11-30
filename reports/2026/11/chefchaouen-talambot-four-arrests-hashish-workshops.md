@@ -198,32 +198,33 @@ sources:
     url: https://crimesite.com/en/ma/chefchaouen-un-espagnol-du-pays-basque-arrete-pour-trafic-international-de-55771127
     publisher: Crimesite International
     date: 2026-11-28
-open_questions:
-    - The Marrakech Post account says all three of the other detainees were the subject of multiple national arrest warrants, while other accounts say one of them was.
-    - No weight was published for the hashish seized in the warehouses, and no amount for the cash found with the detainees.
-    - No charges or court outcome were reported; the four detainees were under judicial investigation ordered by the public prosecutor.
+  - title: شفشاون.. ورشات سرية للحشيش تقود إلى توقيف إسباني وثلاثة مشتبه فيهم.
+    url: https://larachenews.com/221167.html
+    publisher: Larachenews
+    date: 2026-11-26
+    language: ar
 ---
 
 A joint security operation in the early hours of Thursday 26 November 2026 in
 Chefchaouen province arrested a 49-year-old Spanish citizen from the Basque
-Country, suspected of links to an international drug-trafficking network. [@1,4,5,6,7,8,9,10,11,12,14,15,16,17,19,20,22]
+Country, suspected of links to an international drug-trafficking network. [@1,4,5,6,7,8,9,10,11,12,14,15,16,17,19,20,22,23]
 Officers caught him in the act at warehouses in the rural commune of Talambot,
 where he was allegedly preparing shipments for international drug trafficking.
-[@1,5,6,7,8,9,10,11,13,14,15,17,19,20,22] Three other people were arrested in related field operations, one of them
+[@1,5,6,7,8,9,10,11,13,14,15,17,19,20,22,23] Three other people were arrested in related field operations, one of them
 wanted under several national warrants over drug possession, trafficking and
-substances harmful to public health. [@1,5,7,8,9,10,11,13,14,15,17,19,20]
+substances harmful to public health. [@1,5,7,8,9,10,11,13,14,15,17,19,20,23]
 
 The raid was mounted on intelligence from the General Directorate for
 Territorial Surveillance (DGST) and involved the National Judicial Police
 Brigade, the Royal Gendarmerie's judicial investigation brigade, the anti-gang
 unit of the Tetouan security prefecture and DGST's rapid intervention force.
-[@3,4,5,6,7,8,9,10,11,13,14,15,18,19,20,22] Searches uncovered secret workshops for wrapping and preparing slabs and
+[@3,4,5,6,7,8,9,10,11,13,14,15,18,19,20,22,23] Searches uncovered secret workshops for wrapping and preparing slabs and
 capsules of chira, the Moroccan term for cannabis resin, meant for smuggling by
-sea or by swallowing capsules for air travel. [@1,4,5,6,7,8,9,10,11,13,14,15,17,19,20,21] Officers seized shipments and
+sea or by swallowing capsules for air travel. [@1,4,5,6,7,8,9,10,11,13,14,15,17,19,20,21,23] Officers seized shipments and
 capsules of hashish, an electronic scale, bladed weapons of various sizes, a
 plastic replica of a firearm, a spearfishing gun, and photography and digital
-storage equipment sent for forensic examination. [@3,4,5,6,7,8,9,10,11,13,14,15,17,19,20,22] Security services also
-seized sums of money suspected of being proceeds of crime. [@1,4,5,6,7,8,9,10,11,13,14,15,17,19,20] Quantities of
+storage equipment sent for forensic examination. [@3,4,5,6,7,8,9,10,11,13,14,15,17,19,20,22,23] Security services also
+seized sums of money suspected of being proceeds of crime. [@1,4,5,6,7,8,9,10,11,13,14,15,17,19,20,23] Quantities of
 smuggled alcoholic beverages were also found with the detainees. [@1,4,5,6,7,8,9,10,11,13,14,15,19,20]
 
 The Spanish citizen and the three others were placed at the disposal of the
