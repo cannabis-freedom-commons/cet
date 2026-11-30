@@ -62,6 +62,10 @@ sources:
     publisher: Patrika
     date: 2026-11-28
     language: hi
+  - title: 'Farmer grows cannabis among cotton crops in Bagdana: Police seize 161 plants worth over ₹50 lakh, weighing more than 100 kg'
+    url: https://www.bhaskarenglish.in/local/gujarat/news/bhavnagar-police-seize-cannabis-plants-bagdana-farm-raid-139813678.html
+    publisher: Bhaskar English
+    date: 2026-11-27
 open_questions:
     - Patrika spells the village Kalmodar (कलमोदर); Daily Kiran spells it Kalamador and the other two accounts spell it Kalmador.
     - No separate date is given for the Ghogha Road seizure; 26 November is the date stated for the Kalmador search, while Patrika was published on 28 November without giving a separate raid date.
@@ -70,21 +74,28 @@ open_questions:
     - No figure for the area of the cotton field used for the cultivation was published.
     - The accounts reproduce the Bhavnagar police statement and are not independent reporting.
     - The same Patrika page also reports a separate Vadodara Tandalja seizure of 4.463 kg, a different event left out here.
+    - Accounts transliterate the arrested farmer's name differently (Goharam Bhammer against Dhoha Bhammar).
+media:
+  - kind: video
+    url: https://www.bhaskarenglish.in/local/gujarat/news/bhavnagar-police-seize-cannabis-plants-bagdana-farm-raid-139813678.html
+    media_url: https://videos.bhaskarassets.com/2026/11/27/07-bagdana-ganjo-breking_1795769785/mp4/v360.mp4
+    publisher: Bhaskar English
+    caption: Video report on the seizure of 161 cannabis plants from the cotton-field farm near Bagdana.
 ---
 
 Bhavnagar district police arrested two people in two separate narcotics cases
 registered under the NDPS Act. [@1] Officers found the cannabis plants growing
 among cotton crops in Kalmador village, within the jurisdiction of Bagdana
-police station, during a search conducted on November 26. [@1,4] A Special Operations Group team carried out the raid after receiving informant information. [@4] Police seized 161
+police station, during a search conducted on November 26. [@1,4] A Special Operations Group team carried out the raid after receiving informant information. [@4,5] Police seized 161
 plants weighing 100.21 kg and arrested one person in connection with the
-cultivation. [@1,4] He said he collected cannabis seeds from sadhus while serving at different religious ashrams and later sowed them in his field. [@4] The accused told police he had started the cultivation about three months earlier. [@4] The field owner was identified as farmer Dhoha Bhammar, who was detained at the site. [@4] In a separate case, Ghogha Road police seized 93 grams of
+cultivation. [@1,4,5] He said he collected cannabis seeds from sadhus while serving at different religious ashrams and later sowed them in his field. [@4] The accused told police he had started the cultivation about three months earlier. [@4] The field owner was identified as farmer Dhoha Bhammar, who was detained at the site. [@4] In a separate case, Ghogha Road police seized 93 grams of
 dried cannabis, valued at Rs 4,650, and arrested another person. [@1]
 
 Police valued the 100.21 kg of cannabis plants at Rs 50.10 lakh. [@3,4]
 
 The seizure was part of the Bhavnagar police's 'Nasha Mukt Bharat, Nasha Mukt
-Gujarat' campaign under the central and state governments. [@2] Police said drone technology was also being used to detect illegal drug operations. [@4] The operation
+Gujarat' campaign under the central and state governments. [@2] Police said drone technology was also being used to detect illegal drug operations. [@4,5] The operation
 was carried out under the supervision of Bhavnagar Range Inspector General of
 Police Rajendra Asari and District Superintendent of Police Nitesh Pandey. [@1]
 Police said 35 cases had been registered in Bhavnagar district in 2026 under the
-Narcotic Drugs and Psychotropic Substances Act. [@2]
+Narcotic Drugs and Psychotropic Substances Act. [@2,5]
