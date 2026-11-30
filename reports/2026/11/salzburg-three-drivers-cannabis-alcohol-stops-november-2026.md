@@ -42,31 +42,34 @@ sources:
     publisher: Salzburger Nachrichten
     date: 2026-11-28
     language: de
+  - title: 'Alkohol und Drogen am Steuer: Polizei nimmt drei Lenkern die Führerscheine ab'
+    url: https://polizei.news/2026/11/29/alkohol-und-drogen-am-steuer-polizei-nimmt-drei-lenkern-die-fuehrerscheine-ab/
+    publisher: Polizei.news
+    date: 2026-11-29
+    language: de
 open_questions:
-  - No quantity of cannabis was reported; the drug cases rested on saliva tests and medical findings with no seizure described.
-  - No laboratory blood confirmation was reported beyond the saliva tests and clinical examinations.
-  - 27 November 2026 is used for Friday and 28 November for the night to Saturday, inferred from the 28 November publication; no calendar dates were stated.
-  - No court or administrative outcome beyond the reports and the digital licence seizure was reported.
-  - The 29-year-old woman's test also reacted to opiates, whose type and amount were not given and are excluded from cannabis figures.
-  - The account reproduces a Salzburg police statement as reported by one outlet, with no second independent report opened.
+    - No quantity of cannabis was reported; the drug cases rested on saliva tests and medical findings with no seizure described.
+    - No laboratory blood confirmation was reported beyond the saliva tests and clinical examinations.
+    - No court or administrative outcome beyond the reports and the digital licence seizure was reported.
+    - The 29-year-old woman's test also reacted to opiates, whose type and amount were not given and are excluded from cannabis figures.
+    - Both accounts reproduce the same Salzburg police statement with no independent reporting beyond it.
 ---
 
 Salzburg traffic police stopped three impaired drivers in the city of Salzburg
 on Friday and in the night to Saturday. [@1] On Friday officers stopped two car
 drivers during checks in Salzburg-Stadt who were under the influence of drugs.
-[@1]
+[@1,2]
 
 The Salzburg provincial police directorate reported the drug cases in a
 statement. [@1] A 29-year-old Salzburg woman's drug saliva test reacted to
-cannabis and opiates. [@1] She refused to undergo the subsequent clinical
-examination. [@1] A 31-year-old Salzburg man's saliva test showed impairment by
-cannabis. [@1] A doctor established his unfitness to drive in the clinical
-examination. [@1] Both Friday drivers were reported. [@1]
+cannabis and opiates. [@1,2] She refused to undergo the subsequent clinical
+examination. [@1,2] A 31-year-old Salzburg man's saliva test showed impairment by
+cannabis. [@1,2] A doctor established his unfitness to drive in the clinical
+examination. [@1,2] Both Friday drivers were reported. [@1]
 
 Shortly after midnight on the night to Saturday officers stopped a 25-year-old
-woman driver in Maxglaner Hauptstraße. [@1] A breath test of the 25-year-old
-woman showed 1.64 promille of alcohol. [@1] Because she was not carrying her
-driving licence, officers seized it digitally and reported her. [@1] The two
+woman driver in Maxglaner Hauptstraße. [@1,2] A breath test of the 25-year-old
+woman showed 1.64 promille of alcohol. [@1,2] Because she was not carrying her
+driving licence, officers seized it digitally and reported her. [@1,2] The two
 Friday drug cases and the Saturday alcohol case together made up the reported
 three-driver operation. [@1]
-
