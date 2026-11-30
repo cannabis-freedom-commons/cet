@@ -80,6 +80,11 @@ sources:
     publisher: MSN (La Razón)
     date: 2026-11-26
     language: es
+  - title: La Policía desarticula una red de marihuana con 16 detenidos y 2.800 plantas intervenidas
+    url: https://www.a24.es/2026/11/26/la-policia-desarticula-una-red-de-marihuana-con-16-detenidos-y-2-800-plantas-intervenidas/
+    publisher: Actualidad 24 Noticias
+    date: 2026-11-26
+    language: es
 media:
   - kind: video
     url: https://www.abc.es/espana/comunidad-valenciana/esclavos-marihuana-vivian-encerrados-chales-tiendas-campana-20261126104135-nt.html
@@ -91,7 +96,7 @@ media:
 National Police arrested 16 people in Valencia, Alicante and Zaragoza as alleged
 members of an organisation principally dedicated to cultivating and
 internationally trafficking marijuana, while also trafficking human beings to
-guard and maintain the plantations. [@1,3,4,5,6,8] The detainees were 13 men and three
+guard and maintain the plantations. [@1,3,4,5,6,8,9] The detainees were 13 men and three
 women aged between 27 and 53. [@2,4,5,6,7,8] Two of the suspects have been remanded in
 custody. [@2,3,4,5,6,7] Eleven of those arrested were placed at the disposal of the judicial authorities. [@3,6] All face allegations of drug trafficking, membership of a criminal
 organisation, electricity fraud and human trafficking. [@1,4,5,6,8] Investigators said
@@ -104,7 +109,7 @@ food only during occasional visits. [@1,3,5]
 In total, police carried out 10 searches and dismantled six cannabis
 plantations, together with the equipment used to steal power from the grid. [@2,3,4,5,7,8] The ten searches were carried out in early November in Valencia, Alicante and Zaragoza, and dismantled six indoor plantations and one outdoor plot. [@6]
 Officers seized more than 2,800 plants, with a combined weight of 745 kilos.
-[@1,3,4,5,6,7,8] The first lead in Puzol yielded about 1,400 plants and two residents
+[@1,3,4,5,6,7,8,9] The first lead in Puzol yielded about 1,400 plants and two residents
 detained. [@1,3,5,6,7,8] A plantation on an isolated rural site in Alicante province held
 more than 700 plants. [@2,5,7] The outdoor plot was in Alicante's El Comtat district, where two caretakers lived in a tent with basic survival supplies. [@3,6] The pair first arrested, a couple, survived crowded
 into a minimal space without going outside, tending the crop. [@1,3] The woman had
