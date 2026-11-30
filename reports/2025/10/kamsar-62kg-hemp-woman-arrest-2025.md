@@ -65,28 +65,26 @@ sources:
     url: https://seneweb.com/en/news/Afrique/guinee-une-femme-interpellee-avec-62-kg-de-chanvre-indien_n_471166.html
     publisher: Seneweb
     date: 2025-10-15
-open_questions:
-  - No charge, court outcome or weight confirmation was reported; the case was at the arrest stage when the accounts were published.
-  - The suspect's name, age and home were not published, and no street value was given for the bale.
-  - The Guinéenews article is dated 13 October but its text says she would be presented "dès ce mardi", while its last update was 14 October; the incident date 13 October is given explicitly by all accounts.
-  - The four accounts reproduce the same statement by the Direction générale de la Police nationale, so they are not independent reporting.
-  - The page picture has no caption or credit tying it to this seizure, so it is linked rather than treated as a photograph confirmed to show the bale.
+  - title: Lutte contre la drogue. Une saisie de 62 kg de chanvre indien à Kamsar
+    url: https://www.guinee7.com/2025/10/14/lutte-contre-la-drogue-une-saisie-de-62-kg-de-chanvre-indien-a-kamsar/
+    publisher: Guinee7.com
+    date: 2025-10-14
+    language: fr
 ---
 
 Police in Kamsar, in Guinea's Boké region, seized a bale of Indian hemp weighing
-62 kg during a routine patrol on Monday 13 October 2025. [@1] The patrol was in
+62 kg during a routine patrol on Monday 13 October 2025. [@1,5] The patrol was in
 the Bagataye sector of the Kamsar-centre district, in the rural commune of
-Kamsar. [@2] The detachment was the Special Intervention and Protection Brigade
-(BSIP), a unit of the central police station of Kamsar. [@3]
+Kamsar. [@2,5] The detachment was the Special Intervention and Protection Brigade
+(BSIP), a unit of the central police station of Kamsar. [@3,5]
 
 A woman was holding the bale, which police said was about to be put into
-circulation, and officers arrested her on the spot. [@1] The National Police
+circulation, and officers arrested her on the spot. [@1,5] The National Police
 Directorate said she was to be brought before the competent judicial authorities
-on Tuesday 14 October 2025. [@1] The police gave no name for the suspect and
+on Tuesday 14 October 2025. [@1,5] The police gave no name for the suspect and
 published no estimate of the bale's street value. [@4]
 
 Another account of the police statement, published a day later, put her
 appearance before the courts on Wednesday 15 October 2025. [@3] Guinéenews
 described the seizure as part of continued efforts to slow the spread of drug
 trafficking in the region. [@2]
-
