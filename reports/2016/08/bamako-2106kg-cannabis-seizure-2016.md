@@ -80,6 +80,11 @@ sources:
     publisher: Mali Actu
     date: 2016-08-17
     language: fr
+  - title: 'Mali: saisie de deux tonnes de cannabis en provenance du Burkina Faso'
+    url: https://maliactu.net/mali-saisie-de-deux-tonnes-de-cannabis-en-provenance-du-burkina-faso/
+    publisher: Mali Actu
+    date: 2016-08-17
+    language: fr
 open_questions:
     - The names of the traffickers arrested were not published.
     - No charges, custody status or court outcome were reported.
@@ -91,6 +96,7 @@ open_questions:
     - Bamada.net says the BMI chief is named Abdrahamane Diakité, while the other accounts name him Ibrahim or Ibrahima Diakité.
     - Bamada.net states a single figure of about 1,554 kg appearing to describe the stock held at Sébénicoro, separate from the 2,106 kg truck load, so it is not counted as cannabis seized in this seizure.
     - Bamada.net also mentions a separate drug network dismantled by officers of Bamako's 9th arrondissement, a different event left out here.
+    - This account gives the weight as 2,106 kg while the report retains the precise 2,106.88 kg weighing from the BMI agents.
 ---
 
 Mali's customs Mobile Intervention Brigade (BMI), the customs' mobile
@@ -102,17 +108,17 @@ from Bamako, when BMI agents found the carefully hidden load. [@1]
 
 Officers at the Zantiguila post detected an approximately one-metre-deep cache
 built into the floor of the vehicle because its exterior and interior lengths
-did not match. [@1,2,3,4] The Zantiguila customs post where the truck was stopped is about 50 km from Bamako. [@8] The cannabis was covered with a metallic material that, according to customs, could deceive the vigilance of customs officers. [@7] The seizure comprised 1,254 bricks of cannabis weighing
-2,106.88 kg as weighed by BMI agents. [@1,2,4,7] Customs put the market value of the
-load at 3.5 billion FCFA. [@1,2,4,7,8] Customs chief Ibrahima Diakité called it the
+did not match. [@1,2,3,4] The Zantiguila customs post where the truck was stopped is about 50 km from Bamako. [@8,9] The cannabis was covered with a metallic material that, according to customs, could deceive the vigilance of customs officers. [@7] The seizure comprised 1,254 bricks of cannabis weighing
+2,106.88 kg as weighed by BMI agents. [@1,2,4,7,9] Customs put the market value of the
+load at 3.5 billion FCFA. [@1,2,4,7,8,9] Customs chief Ibrahima Diakité called it the
 largest drug seizure yet by the Malian customs administration. [@1,2,3,4]
 
-The cannabis had been loaded in the Bobo Dioulasso sector in Burkina Faso. [@1,2,3,4,8]
-The load was destined notably for Senegal and Guinea. [@1,2,3,4,6,7,8] A stock was deposited
+The cannabis had been loaded in the Bobo Dioulasso sector in Burkina Faso. [@1,2,3,4,8,9]
+The load was destined notably for Senegal and Guinea. [@1,2,3,4,6,7,8,9] A stock was deposited
 at Sebénicoro to supply Guinea-Conakry and Senegal. [@1,2] People familiar with
 the practice said such quantities were transported once or twice a month from
 Burkina Faso. [@1,4]
 
-Four suspected traffickers were arrested. [@2,4,8]
+Four suspected traffickers were arrested. [@2,4,8,9]
 
 The driver was taken before the prosecutor. [@5]
