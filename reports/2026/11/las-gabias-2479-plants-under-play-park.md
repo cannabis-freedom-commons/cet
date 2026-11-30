@@ -122,6 +122,11 @@ media:
     media_url: https://i.jauns.lv/t/2026/11/28/3609595/660x471_precise.webp?v=1795872429
     publisher: Jauns.lv
     caption: 'The two large cannabis growing rooms with lighting, ventilation and climate control inside the bunker. Photo: Spānijas Civilā gvarde'
+  - kind: video
+    url: https://www.clarin.com/internacional/loop-espana-descubren-impactante-bunker-marihuana-oculto-debajo-parque-infantil_3_X4QgT5Q18s.html
+    media_url: https://cdn.jwplayer.com/videos/NBIHLxfd-zD3V7tem.mp4
+    publisher: Clarín
+    caption: Video of the underground marijuana bunker concealed beneath the children's play area.
 status: verified
 created_by_model: opencode-go/hy4-flash-free#high
 submission: 34caebd538fb906b9d472e4d37785847
@@ -401,12 +406,17 @@ sources:
     publisher: Clarín
     date: 2026-11-29
     language: es
+  - title: 'Loop. España: Descubren un impactante búnker de marihuana oculto debajo de un parque infantil'
+    url: https://www.clarin.com/internacional/loop-espana-descubren-impactante-bunker-marihuana-oculto-debajo-parque-infantil_3_X4QgT5Q18s.html
+    publisher: Clarín
+    date: 2026-11-29
+    language: es
 ---
 
 Guardia Civil officers arrested five people and kept three others under
 investigation. [@1,4,5,6,8,10,11,12,13,14,19,20,22,23,24,25,26,27,29,30,32,33,34,36,38,39,41,43,44,45,46,47,51,52,53,54,55,57,58] The find was in Las Gabias, near Granada, where officers
 uncovered a sophisticated underground structure for growing and processing
-marijuana, concealed beneath a children's play park. [@1,5,6,8,10,14,16,19,20,21,22,23,24,25,26,27,28,30,31,32,33,35,39,42,43,44,46,49,50,53,54,55,58] The alleged head of
+marijuana, concealed beneath a children's play park. [@1,5,6,8,10,14,16,19,20,21,22,23,24,25,26,27,28,30,31,32,33,35,39,42,43,44,46,49,50,53,54,55,58,59] The alleged head of
 the organisation was remanded in custody. [@1,6,7,8,12,13,15,17,19,20,21,22,23,25,37,57] One of the five arrested people was already in prison, while the other four remained at the disposal of the judicial authorities. [@37] The operation was named
 Nazarí-Sabika 04. [@1,4,6,7,10,11,13,15,17,19,21,22,25,38,39,47,53,55,58] It was carried out on 17 November after more than a year
 of investigation and comprised 13 searches at properties in Granada city,
@@ -415,9 +425,9 @@ searches to 17 November and lists the same five municipalities. [@3]
 
 The entrance was camouflaged under artificial turf with a swing, a playhouse and
 a small mat, while the rest of the ground was covered with decorative white
-stone. [@1,6,7,8,10,11,13,15,19,21,22,23,25,30,31,32,38,39,49,53,57] Beneath the turf a hydraulic folding gate opened onto a ramp
+stone. [@1,6,7,8,10,11,13,15,19,21,22,23,25,30,31,32,38,39,49,53,57,59] Beneath the turf a hydraulic folding gate opened onto a ramp
 allowing vehicles into a bunker of about 180 square metres and five metres high.
-[@1,6,8,10,12,13,14,16,19,21,22,23,25,27,30,32,33,34,38,42,45,48,49,51,53,54] The gate also had a small square hatch for manually operating its opening mechanism. [@47] Two rooms inside held 1,954 cannabis plants and were equipped with
+[@1,6,8,10,12,13,14,16,19,21,22,23,25,27,30,32,33,34,38,42,45,48,49,51,53,54,59] The gate also had a small square hatch for manually operating its opening mechanism. [@47] Two rooms inside held 1,954 cannabis plants and were equipped with
 lighting, ventilation and climate control. [@1,4,6,8,10,11,12,13,14,15,19,20,22,25,26,27,28,29,32,34,36,39,45,46,51,52,53,54,55,57] The Guardia Civil described it
 as the largest and most sophisticated illegal growing bunker found to date in
 Granada province. [@1,6,7,8,10,12,13,14,15,18,19,20,22,23,25,46,55] Across the searches officers seized 2,479 marijuana
