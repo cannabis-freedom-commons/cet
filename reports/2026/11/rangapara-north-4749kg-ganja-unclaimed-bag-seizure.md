@@ -41,6 +41,11 @@ sources:
     url: https://english.hindusthansamachar.in/Encyc/2026/11/28/GANJA-SEIZED-AT-RANGAPARA-RAIL.php
     publisher: Hindusthan Samachar English
     date: 2026-11-28
+  - title: रंगापारा रेलवे स्टेशन पर 4.749 किलो गांजा बरामद
+    url: https://www.hindusthansamachar.in/Encyc/2026/11/28/Rangapara-Railway-Station-Ganj.php
+    publisher: Hindusthan Samachar
+    date: 2026-11-28
+    language: hi
 open_questions:
   - The substance was described only as suspected ganja, with no laboratory confirmation reported.
   - 28 November 2026 is the publication date and the Saturday named for the drive; no separate time for the check was stated.
@@ -50,17 +55,16 @@ open_questions:
 
 Railway Protection Force officers seized 4.749 kg of suspected ganja from an
 unclaimed bag aboard a passenger train at Rangapara North Railway Station in
-Sonitpur district on 28 November 2026. [@1] The Rangapara Post team conducted
+Sonitpur district on 28 November 2026. [@1,2] The Rangapara Post team conducted
 the check on train No. 15895 Up (Rangapara–Saptar Passenger) under the guidance
-of IPF Dilip Kumar Tiwari. [@1] Personnel found a purple-coloured handbag
+of IPF Dilip Kumar Tiwari. [@1,2] Personnel found a purple-coloured handbag
 beneath a seat in coach No. NFGS-165453 containing a packet wrapped in white
-plastic. [@1] Passengers seated nearby were questioned but none could identify
-the owner of the bag or say who had left it there. [@1]
+plastic. [@1,2] Passengers seated nearby were questioned but none could identify
+the owner of the bag or say who had left it there. [@1,2]
 
 The packet was weighed at 4.749 kg of suspected ganja and seized following
 prescribed legal procedures. [@1] Officials estimated the seized contraband to
-be worth Rs 2,37,450. [@1] The Rangapara Excise Inspector was informed to take
-custody of the seized material and initiate further legal action. [@1] The
+be worth Rs 2,37,450. [@1,2] The Rangapara Excise Inspector was informed to take
+custody of the seized material and initiate further legal action. [@1,2] The
 seizure was carried out as part of the Railway Protection Force's special
 checking drive. [@1]
-
