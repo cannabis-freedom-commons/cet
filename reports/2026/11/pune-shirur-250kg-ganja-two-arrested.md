@@ -122,6 +122,10 @@ sources:
     publisher: Maharashtra Online News
     date: 2026-11-27
     language: mr
+  - title: Pune police seize 250 kg ganja worth Rs 1.25 crore, arrest two
+    url: https://thenewsmill.com/2026/11/pune-police-seize-250-kg-ganja-worth-rs-1-25-crore-arrest-two/
+    publisher: The News Mill
+    date: 2026-11-26
 media:
   - kind: photo
     url: https://pudhari.news/maharashtra/pune/shirur-police-seize-250-kg-ganja-worth-1-52-crore-sk04
@@ -143,16 +147,11 @@ media:
     media_url: https://aaplaawajnews.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-26-at-6.50.17-PM-800x445.jpeg
     publisher: Aapla Aawaj News
     caption: 'Ganja seized in the Shirur operation, in a photo published with Aapla Aawaj News''s report. Photo: Aapla Aawaj News'
-open_questions:
-    - One Marathi account values the ganja, SUV and phones together at Rs 1.51 crore, Loksatta puts the same combined total at Rs 1.50 crore and the Marathi police statement puts it at Rs 1,52,90,000, while police valued the ganja alone at Rs 1.25 crore.
-    - Loksatta and the Marathi police statement say the ganja was brought from Odisha for sale in Pune, the latter via Hyderabad and Solapur, while other accounts said police did not state where it was procured or where it was being taken.
-    - No charge sheet, court production or custody decision was reported.
-    - The Esakal report says the operation happened at dawn on 26 November 2026, while the report and other accounts date it to 25 November.
-    - The Esakal report puts the ganja alone at about Rs 1.52 crore and the SUV at about Rs 10 lakh, figures that differ from the police valuation used in the report.
-    - The Esakal report describes a checkpost between Patas and Daund on the Solapur road and a diversion via Kashti and Nimone toward Shirur, while other accounts describe a patrol that spotted the car near Kunjir Lawns.
-    - A Shirur police account put the haul at more than 200 kg of ganja worth more than Rs 1 crore with the weight still being determined, the Marathi police statement gives 235.390 kg, and other accounts give 250 kg valued at Rs 1.25 crore.
-    - A Shirur police account credits the operation to Shirur police and Police Inspector Vinod Patil, while other accounts describe the Pune city crime branch's Anti-Narcotics Squad-II.
-    - The Marathi police statement says both men were caught with the car in the open plot in State Bank Colony, while other reports say they abandoned the car and fled into the dark before being caught.
+  - kind: photo
+    url: https://thenewsmill.com/2026/11/pune-police-seize-250-kg-ganja-worth-rs-1-25-crore-arrest-two/
+    media_url: https://thenewsmill.com/wp-content/uploads/2026/11/pune-police-seize-250-kg-ganja-worth-rs-1-25-crore-arrest-two-1536x1152.jpg
+    publisher: The News Mill
+    caption: 'Photograph published with the ANI report on the seizure of 250 kg of ganja and the arrest of two men in Shirur, Pune district. Photo: ANI'
 ---
 
 On 25 November 2026, the Anti-Narcotics Squad-II of the Pune City Police Crime
@@ -160,7 +159,7 @@ Branch arrested two men and seized 250 kg of ganja after a chase in the Shirur
 area. [@3,5,6,8,9,10,11] A police tip said a white Mahindra XUV 700 was bringing ganja from Odisha to Pune via Hyderabad and Solapur. [@17] The seizure was made during a city-wide night combing operation that ran from 10 pm on 25 November to 1 am the next morning on the orders of Police Commissioner Amitesh Kumar, called after a shooting and knife attack on a man accused of murder in the Shivajinagar court complex. [@9] The accused were identified as 24-year-old Sameer Purushottam Raut of
 Sangol and 30-year-old Ajay Jagdish Mohite of Bagapur, both in Chandur Railway
 taluka of Amravati district. [@3,6,7,8,10,11,17] Raut works as a paver-block operator and
-Mohite does furniture work. [@2,4,14,15] Officers intercepted their car in Shirur city
+Mohite does furniture work. [@2,4,14,15,19] Officers intercepted their car in Shirur city
 and, after the pair abandoned it and fled into the dark, apprehended them in an
 open plot near Datt Mandir opposite the Satyabhama Niwas building in State Bank
 Colony. [@3,5,7,11] A case was registered against both men at Shirur Police Station,
@@ -169,13 +168,13 @@ and further investigation is under way. [@3,17] The case was registered under se
 During a search of the vehicle, police recovered 250 kg of ganja. [@3,5,6,8,10,11,13,15] The car's boot held 128 bundles wrapped in khaki tape and 22 sacks filled with ganja. [@17] Officials
 announcing the seizure on Thursday said a sports utility vehicle was also seized
 with the ganja in Pune district. [@1,7,16] Police valued the seized ganja at Rs 1.25
-crore. [@2,4,7,10,14,15,16] Police also seized a Mahindra XUV 700 worth Rs 25 lakh and two
+crore. [@2,4,7,10,14,15,16,19] Police also seized a Mahindra XUV 700 worth Rs 25 lakh and two
 mobile phones valued at Rs 1.20 lakh, putting the total seizure at Rs 1.51
-crore. [@2,4,6,14,15] The seized SUV carried the registration number MH 27 DL 6984. [@11]
+crore. [@2,4,6,14,15,19] The seized SUV carried the registration number MH 27 DL 6984. [@11]
 
 A team led by Police Inspector Jeevan Mane had been patrolling in the Loni
 Kalbhor police station area when it spotted a speeding white car near Kunjir
-Lawns and signalled it to stop, but the driver sped toward Solapur. [@3,10] The operation was carried out by a team led by Police Inspector Jeevan Mane, along with Assistant Police Inspectors Afroz Pathan and Nitinkumar Naik and other personnel of Anti-Narcotics Squad-II. [@4,10,14,15] The operation was carried out under the guidance of Pune city police Deputy Commissioner Gohar Hasan. [@11] The
+Lawns and signalled it to stop, but the driver sped toward Solapur. [@3,10] The operation was carried out by a team led by Police Inspector Jeevan Mane, along with Assistant Police Inspectors Afroz Pathan and Nitinkumar Naik and other personnel of Anti-Narcotics Squad-II. [@4,10,14,15,19] The operation was carried out under the guidance of Pune city police Deputy Commissioner Gohar Hasan. [@11] The
 team pursued the car into the Yavat police station area with local help and an
 alert to the Pune Rural Police Control Room that it was heading for Shirur. [@3] Shirur police set up three checkpoints, at the Nhavora junction, on the Pune-Nagar road and on the Golegaon road. [@17] Police described the operation as a joint action by teams of the Pune City and Shirur police. [@13] Shirur police had received a tip that a large quantity of ganja was being moved by vehicle at night, and set up blockades at Nimone and in the Shirur town area. [@12,13] The tip came at midnight and said the vehicle was heading from the Yavat side towards Shirur. [@13]
 Police did not say where the ganja was procured or where it was being taken.
