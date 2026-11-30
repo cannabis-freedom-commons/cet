@@ -102,15 +102,11 @@ sources:
     publisher: Africa Defense Forum
     date: 2021-12-29
     language: fr
-open_questions:
-  - The thirteen suspects arrested in Niger were not named, accounts differ on how precisely they locate the arrests, and no court outcomes were reported.
-  - A later analysis reported claims that some resin returned to traffickers, while the anti-drug office said the haul was incinerated on 24 April 2021.
-  - The May coverage gives a March–April operation window, while earlier accounts date the Niamey seizure to 2 March.
-  - The May coverage reports 287 arrests across multiple operations and separately reports a South African cocaine seizure of 973 bricks with 10 arrests.
-  - The accounts from lematin.ch, 20 minutes and VOA Afrique on 6 March carry the same AFP dispatch.
-  - Accounts attribute the statement that this was the first known drug shipment from Lebanon to either Interior Minister Alkache Alhada or anti-drug agency spokesman Adili Toro.
-  - Seven arrests in Togo were reported without names, charges or court outcomes.
-  - Different published conversions give the 20 billion CFA franc valuation as more than 30.4 million euros and as more than 34 million euros.
+  - title: Saisie d’une cargaison de cannabis évaluée à 20 milliards de FCFA en provenance du PAL
+    url: https://togoactualite.com/saisie-dune-cargaison-de-cannabis-evaluee-a-20-milliards-de-fcfa-en-provenance-du-pal/
+    publisher: Togo Actualite
+    date: 2021-03-08
+    language: fr
 media:
   - kind: photo
     url: https://www.lsi-africa.com/fr/actualite-africaine/niger-saisie-cannabis-.html
@@ -119,11 +115,11 @@ media:
     caption: 'Press photograph accompanying the report on the 17-tonne cannabis resin seizure in Niamey. Photo: Nicolas Tucat'
 ---
 
-Nigerien police seized a record 17 metric tons of cannabis resin from warehouses in the capital Niamey on 2 March 2021. [@1,2,4,5,6,7,8,9,12] The national anti-drug trafficking agency valued the haul at about $37 million and called it the largest cannabis seizure in Niger's history. [@1,2,5,12]
+Nigerien police seized a record 17 metric tons of cannabis resin from warehouses in the capital Niamey on 2 March 2021. [@1,2,4,5,6,7,8,9,12,13] The national anti-drug trafficking agency valued the haul at about $37 million and called it the largest cannabis seizure in Niger's history. [@1,2,5,12]
 
-The resin had originated in Lebanon, the first drug shipment known to have come from there, according to agency spokesman Adili Toro. [@2,4,12] It had passed through the Togolese port of Lomé before being trucked north more than 1,000 kilometres and across two border crossings to Niamey. [@2,4,7,12] The traffickers had planned to move it onward in trucks to Libya via the desert town of Agadez, a hub for smuggling goods and migrants across the Sahara. [@2,4,6,7,8,12]
+The resin had originated in Lebanon, the first drug shipment known to have come from there, according to agency spokesman Adili Toro. [@2,4,12,13] It had passed through the Togolese port of Lomé before being trucked north more than 1,000 kilometres and across two border crossings to Niamey. [@2,4,7,12,13] The traffickers had planned to move it onward in trucks to Libya via the desert town of Agadez, a hub for smuggling goods and migrants across the Sahara. [@2,4,6,7,8,12]
 
-Police arrested eleven Nigeriens and two Algerians in Niamey and Agadez. [@2,4,6,7,8,9,12] Interpol, which confirmed the bust in May, said the seizure came out of March and April enforcement operations run with customs and police from 41 countries, during which traffickers were moving larger loads to work around COVID-19 travel restrictions. [@1,5]
+Police arrested eleven Nigeriens and two Algerians in Niamey and Agadez. [@2,4,6,7,8,9,12,13] Interpol, which confirmed the bust in May, said the seizure came out of March and April enforcement operations run with customs and police from 41 countries, during which traffickers were moving larger loads to work around COVID-19 travel restrictions. [@1,5]
 
 A later analysis reported claims from its contacts that part of the shipment was reacquired by trafficking networks after the seizure, which the anti-drug office denied, saying the resin was incinerated on 24 April 2021 in the presence of the interior and justice ministers. [@3]
 
@@ -131,7 +127,7 @@ The drugs left Beirut in a container carried by an Indian company to the port of
 
 The resin was brought to Niamey concealed in a Beninese-registered tanker presented as carrying hydrocarbons. [@7,9,11] The resin was packed in watertight packaging, with each of thousands of small packets bearing a specific recipient's name. [@7,9,11]
 
-Interior Minister Alkache Alhada told a press presentation that nearly 20 billion CFA francs of resin had been seized in a Niamey warehouse. [@8,11] The drugs are valued at 20 billion CFA francs, which the article put at more than 34 million euros. [@8,9] The material was seized on 2 March in a district on the outskirts of Niamey. [@8,9,11]
+Interior Minister Alkache Alhada told a press presentation that nearly 20 billion CFA francs of resin had been seized in a Niamey warehouse. [@8,11,13] The drugs are valued at 20 billion CFA francs, which the article put at more than 34 million euros. [@8,9] The material was seized on 2 March in a district on the outskirts of Niamey. [@8,9,11]
 
 The shipment travelled from Lebanon to the Togolese port of Lomé through an Indian company. [@9]
 
