@@ -55,30 +55,29 @@ sources:
     url: https://www.insightnenews.in/story/joint-operation-destroys-1-15-lakh-ganja-plants-in-sidhai-820205
     publisher: InsightNE
     date: 2026-11-29
-open_questions:
-  - Sources give the plant count as a range of 1.10 lakh to 1.15 lakh; the report uses the commonly headlined figure of about 1.15 lakh.
-  - Sources give the area as 17 to 18 acres (about 6.9 to 7.3 hectares); the figures convert the upper bound of 18 acres.
-  - The village name is spelled Bargacherra, Bargaicha and Bargachha across the sources.
-  - No arrests, seizures of harvested cannabis, or court proceedings were reported for this operation.
+  - title: সিধাইয়ে যৌথ অভিযানে ধ্বংস প্রায় ১ লক্ষ ১৫ হাজার গাঁজা গাছ, সাফল্য পুলিশের
+    url: https://jagarantripura.com/2026/11/29/nearly-115000-cannabis-plants-destroyed-in-joint-operation-in-sidhai-police-success/
+    publisher: Jagarantripura.com
+    date: 2026-11-29
+    language: bn
 ---
 
 A joint force of Sidhai police, the Central Reserve Police Force and the Tripura
 State Rifles destroyed an estimated 1.10 lakh to 1.15 lakh cannabis plants in
-West Tripura district on a Sunday operation. [@2] The operation ran from 4:00 am
+West Tripura district on a Sunday operation. [@2,4] The operation ran from 4:00 am
 to 7:30 am on 29 November in Bargacherra ADC Village under Rangachhara Gram
-Panchayat, within the jurisdiction of Sidhai police station. [@2] Sub-Divisional
+Panchayat, within the jurisdiction of Sidhai police station. [@2,4] Sub-Divisional
 Police Officer Ashish Dasgupta led the drive, which involved Sidhai police
 station personnel, troops from the 124 Battalion of the CRPF and TSR jawans.
-[@2] Police acted following a tip-off before moving into the village. [@3]
+[@2,4] Police acted following a tip-off before moving into the village. [@3]
 
 The team found cannabis plantations spread across nearly 17 to 18 acres of land.
-[@2] The fields held both small and mature cannabis plants, including
-semi-mature crops ready for harvest. [@2] The joint operation at Sidhai
-destroyed 1.15 lakh cannabis plants. [@1] Around 1.15 lakh cannabis plants were
+[@2,4] The fields held both small and mature cannabis plants, including
+semi-mature crops ready for harvest. [@2,4] The joint operation at Sidhai
+destroyed 1.15 lakh cannabis plants. [@1,4] Around 1.15 lakh cannabis plants were
 cut down and destroyed during the operation. [@3]
 
 Dasgupta said such anti-narcotics drives would continue on a regular basis to
-curb the cultivation and trafficking of illegal drugs. [@2] He added that such
+curb the cultivation and trafficking of illegal drugs. [@2,4] He added that such
 operations would continue in the Mohanpur police subdivision as part of the
 effort to build a drug-free Tripura. [@3]
-
