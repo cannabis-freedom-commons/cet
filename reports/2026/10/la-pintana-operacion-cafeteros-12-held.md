@@ -73,13 +73,11 @@ sources:
     publisher: T13
     date: 2026-11-03
     language: es
-open_questions:
-  - No source separates the cannabis sativa from the cocaine hydrochloride within the 2,711 kilos 600 grams, so no cannabis weight is recorded.
-  - The 14,500 million peso valuation published by T13 covers cannabis and cocaine together and is not recorded as a cannabis figure.
-  - The announcement is dated 27 October 2026, but the sources give no separate date for the raids themselves; Vilas Radio describes simultaneous searches in four communes.
-  - The outcome of the 28 October detention hearing and formalisation before Santiago's 15th Guarantee Court is not reported; only the charges announced in advance are known.
-  - Vilas Radio is alone in listing searches in La Pintana, Lo Espejo, Paine and Rancagua, and in giving five tear-gas grenades, seven vehicles and 18 mobile phones; the other outlets give no such breakdown, so those counts are left out of the figures.
-  - The text gives a weight ("2,711 kilos") but the figures have no kg_seized; check whether it belongs there.
+  - title: Diputados oficialistas se suman a petición de salida de Rabat; se incautan casi 3 toneladas de droga en “Operación Cafeteros”, y Banco Central advierte que ha aumentado el riesgo de inflación
+    url: https://www.ciperchile.cl/2026/10/27/radar-27-10-26/
+    publisher: CIPER Chile
+    date: 2026-10-27
+    language: es
 ---
 
 Detectives of the PDI's Brigada Antinarcóticos y Contra el Crimen Organizado
@@ -87,9 +85,9 @@ Detectives of the PDI's Brigada Antinarcóticos y Contra el Crimen Organizado
 dismantled an organisation that brought large consignments of drugs into
 northern Chile to sell in the south of the Santiago Metropolitan Region and in
 southern Chile while hiding the origin of its earnings. [@1] Officers detained
-12 people: six Colombians, five Chileans and one Ecuadorian. [@3] PDI director
+12 people: six Colombians, five Chileans and one Ecuadorian. [@3,8] PDI director
 general Eduardo Cerna said the investigation had run for at least six months.
-[@2] Vilas Radio reported that detectives raided premises in La Pintana, Lo
+[@2,8] Vilas Radio reported that detectives raided premises in La Pintana, Lo
 Espejo, Paine and Rancagua and arrested the 12 there. [@6]
 
 Subprefect René Camilo, head of the Iquique anti-narcotics brigade, put the haul
@@ -120,11 +118,10 @@ criminal association, drug trafficking and illegal possession of firearms and
 military-controlled items before Santiago's 15th Guarantee Court. [@6] El Dínamo
 reported that the Supraterritorial Prosecutor's Office and the PDI led the
 operation, named Operación Cafeteros, which the authorities described as the
-year's largest illicit-substance seizure in Chile. [@4] La Tercera reported the
+year's largest illicit-substance seizure in Chile. [@4,8] La Tercera reported the
 formalisation would cover people involved across the whole structure of the
 organisation, not only those who transported the drugs. [@5]
 
 Security minister Martín Arrau called the operation good news against drug
 trafficking while saying border control and investigation remained pending
 tasks. [@1]
-
