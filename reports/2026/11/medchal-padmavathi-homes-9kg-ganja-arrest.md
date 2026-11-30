@@ -58,10 +58,11 @@ sources:
     url: http://safirnews.in/2026/11/29/eagle-force-busts-shillong-hyderabad-ganja-racket-arrests-three/
     publisher: Safir News
     date: 2026-11-29
-open_questions:
-  - No custody, remand or court outcome beyond registration of the case was reported.
-  - No detail was published on whether the nine identified consumers were detained, charged or referred for treatment.
-  - No figure for any ganja already sold before the raid was published.
+  - title: 'Ganja Racket Busted: షిల్లాంగ్ నుంచి హైదరాబాద్‌కు గంజాయి.. ఈగల్ ఫోర్స్‌కు చిక్కిన ముఠా'
+    url: https://ntvtelugu.com/crime-stories/shillong-hyderabad-ganja-smuggling-racket-busted-in-medchal-1040103.html
+    publisher: NTV Telugu
+    date: 2026-11-29
+    language: te
 ---
 
 Telangana EAGLE Force and Medchal police arrested three people in Medchal on 28
@@ -76,20 +77,19 @@ residential flat in Padmavathi Homes, behind New Classic Dhaba, in NGO’s Colon
 Medchal. [@1]
 
 Officers seized 9 kg of ganja worth an estimated Rs 4.5 lakh and three mobile
-phones in Medchal. [@2] The gang allegedly bought ganja cheaply in Shillong,
+phones in Medchal. [@2,5] The gang allegedly bought ganja cheaply in Shillong,
 moved it to Hyderabad by train, packed it into sachets and sold it through
 WhatsApp orders and local deliveries. [@1] Ratish and Srikanth flew to Shillong
 and bought about 9 kg of ganja for Rs 37,000 from supplier Shabib on 22
 November. [@1] They carried the ganja in two luggage bags on the Amrit Bharat
 Express from Kamakhya station and reached Cherlapally station in Hyderabad
 around 2 am on 24 November. [@1] The gang allegedly sold the ganja in 10-gram
-sachets costing Rs 500 to Rs 700 each. [@2] About 100 sachets were allegedly
+sachets costing Rs 500 to Rs 700 each. [@2,5] About 100 sachets were allegedly
 prepared from every kilogram of ganja. [@1] Police identified nine consumers
-linked to the racket. [@2]
+linked to the racket. [@2,5]
 
 Shillong-based supplier Shabib and Medchal-based associate Srikanth remain
 absconding. [@2] Medchal police registered the case as Crime No. 1158/2026 under
 Sections 8(c) read with 20(b)(ii)(B), 27(b) and 29 of the NDPS Act. [@1]
 Investigators are examining financial transactions, WhatsApp communications and
-phone data to trace further suppliers, associates and customers. [@1]
-
+phone data to trace further suppliers, associates and customers. [@1,5]
