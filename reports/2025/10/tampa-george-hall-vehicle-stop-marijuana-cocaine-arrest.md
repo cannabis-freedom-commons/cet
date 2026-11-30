@@ -43,6 +43,10 @@ sources:
     url: https://abcnews4.com/news/nation-world/florida-man-arrested-after-deputies-allegedly-find-marijuana-cocaine-packaged-for-sale-hillsborough-county-sheriffs-office-florida-october-16-2025
     publisher: WCIV
     date: 2025-10-17
+  - title: 'BODYCAM: Florida man arrested after deputies stop vehicle, find drugs packaged for sale'
+    url: https://cbs12.com/news/local/florida-man-arrested-after-deputies-allegedly-find-marijuana-cocaine-packaged-for-sale-hillsborough-county-sheriffs-office-florida-october-16-2025
+    publisher: CBS12
+    date: 2025-10-17
 open_questions:
   - The article gives Wednesday for the stop and 17 October 2025 as its publication date, so 15 October 2025 is used as the incident date.
   - No weight or count was published for the marijuana or cocaine, so no cannabis quantity is recorded.
@@ -53,20 +57,19 @@ open_questions:
 ---
 
 Hillsborough County Sheriff's Office deputies stopped a vehicle near North 12th
-Street and East 138th Avenue in Tampa on a Wednesday. [@1] Deputy body camera
-video shows law enforcement pulling over George Hall. [@1] Hall was 67 years
+Street and East 138th Avenue in Tampa on a Wednesday. [@1,2] Deputy body camera
+video shows law enforcement pulling over George Hall. [@1,2] Hall was 67 years
 old. [@1] After the stop, Hall was asked to step out of the vehicle, and
 deputies began to handcuff and detain him, as the body-camera video shows. [@1]
 
 The video continues to show deputies searching through Hall's car, where they
-found a green sack that contained small baggies of marijuana. [@1] Deputies
+found a green sack that contained small baggies of marijuana. [@1,2] Deputies
 found baggies of cocaine and marijuana packaged for sale in his vehicle. [@1]
 Hall was behind bars after deputies found the packaged drugs in his vehicle.
 [@1]
 
 Hall was booked on charges of possession of cocaine with intent to sell or
 deliver, possession of cannabis with intent to sell, manufacture, or deliver,
-and possession of a controlled substance with intent to sell or deliver. [@1]
+and possession of a controlled substance with intent to sell or deliver. [@1,2]
 The agency that stopped the vehicle and made the arrest was the Hillsborough
 County Sheriff's Office. [@1] The arrest took place in Tampa, Florida. [@1]
-
