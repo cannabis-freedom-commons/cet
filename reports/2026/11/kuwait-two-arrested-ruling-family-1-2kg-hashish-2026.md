@@ -54,11 +54,16 @@ sources:
     publisher: Iraq Observer
     date: 2026-11-27
     language: ar
+  - title: 'الداخلية الكويتية: ضبط شخصين أحدهما من الأسرة الحاكمة بحوزتهما مخدرات ولا أحد فوق القانون'
+    url: https://www.nafeza2world.com/qatar_news/2859884
+    publisher: نافذة على العالم
+    date: 2026-11-27
+    language: ar
 ---
 
 Kuwait's Interior Ministry said its General Department for Drug Control arrested
 two people, one of them a member of the ruling family, who had quantities of
-narcotics and psychotropic substances with them. [@1,4] The ministry said the
+narcotics and psychotropic substances with them. [@1,4,5] The ministry said the
 arrests were made by its Criminal Security Sector through the drug-control
 department. [@3]
 
@@ -68,8 +73,8 @@ and four precision scales. [@2,4]
 
 The ministry said the suspects and the seized items were going through the
 necessary legal procedures before being referred to the Drug Prosecution, the
-authority competent to act against them. [@1,4] It said the law would be applied
+authority competent to act against them. [@1,4,5] It said the law would be applied
 to everyone with the same yardstick, including members of the ruling family,
-without discrimination or exception. [@1] The ministry described the operation
+without discrimination or exception. [@1,5] The ministry described the operation
 as part of its continuing efforts to strengthen the rule of law. [@3] It added
 that no one is above the law. [@2]
