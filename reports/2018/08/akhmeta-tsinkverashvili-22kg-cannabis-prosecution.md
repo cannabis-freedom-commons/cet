@@ -46,6 +46,12 @@ sources:
     archived: https://web.archive.org/web/20251029014428id_/https://www.zdg.md/ru/год-назад-в-грузии-разрешили-курить/
     date: 2019-10-28
     language: ru
+  - title: Год назад в Грузии разрешили курить “травку”. Как это изменило страну?
+    url: https://euroradio.fm/ru/god-nazad-v-gruzii-razreshili-kurit-travku-kak-eto-izmenilo-stranu
+    publisher: Euroradio
+    date: 2019-10-27
+    language: ru
+    archived: https://web.archive.org/web/20260511043837id_/https://euroradio.fm/ru/god-nazad-v-gruzii-razreshili-kurit-travku-kak-eto-izmenilo-stranu
 open_questions:
   - No figure for the number of plants behind the 22 kilograms was published.
   - The report does not say whether Tsinkverashvili accepted the plea deal or what sentence, if any, the court ultimately imposed.
@@ -54,22 +60,21 @@ open_questions:
 ---
 
 On 30 August 2018, police came to the home of 54-year-old Mikhail
-Tsinkverashvili. [@1] Tsinkverashvili lives in the small town of Akhmeta in
-Kakheti. [@1] He was accused of cultivating marijuana. [@1] More than a year
+Tsinkverashvili. [@1,2] Tsinkverashvili lives in the small town of Akhmeta in
+Kakheti. [@1,2] He was accused of cultivating marijuana. [@1,2] More than a year
 after the search, criminal proceedings against him were still under way. [@1] He
 remained free, which a member of the Girchi party attributed to public attention
 to the case. [@1] He told officers that he smokes cannabis himself and does not
 sell it. [@1]
 
 A test showed that he was intoxicated because he had smoked shortly before the
-police arrived. [@1] Police seized 22 kg of cannabis from his plot. [@1]
-Officers found standing cannabis, dug it up and took it away. [@1] The
+police arrived. [@1] Police seized 22 kg of cannabis from his plot. [@1,2]
+Officers found standing cannabis, dug it up and took it away. [@1,2] The
 prosecutor offered Tsinkverashvili a procedural deal requiring an admission of
-guilt. [@1] Under the deal, the prosecutor would seek one year of imprisonment
+guilt. [@1,2] Under the deal, the prosecutor would seek one year of imprisonment
 with four years conditional. [@1] If he refused, the judge would have to impose
 six to twelve years of imprisonment. [@1]
 
 In summer 2018, Georgia's Constitutional Court removed administrative liability
 for marijuana use. [@1] Growing cannabis remained prohibited, with up to 70
 grams punishable administratively and larger amounts criminally. [@1]
-
