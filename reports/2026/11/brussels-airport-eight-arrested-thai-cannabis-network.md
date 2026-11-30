@@ -79,21 +79,26 @@ sources:
     publisher: BruxellesToday
     date: 2026-11-24
     language: fr
+  - title: La police fédérale démantèle un réseau qui importait du cannabis via Brussels Airport
+    url: https://www.dhnet.be/dernieres-depeches/2026/11/24/la-police-federale-demantele-un-reseau-qui-importait-du-cannabis-via-brussels-airport-MOHVEUCSPJGEVFFVP7P3QXXTKE/
+    publisher: DHnet
+    date: 2026-11-24
+    language: fr
 ---
 
 Belgian federal police arrested eight suspects on Monday 23 November 2026 while
 dismantling an international network suspected of importing cannabis from
-Thailand via Brussels Airport. [@1,4,5] Five of those arrested worked for companies
-at Brussels Airport and two were former employees. [@2,4,5] The operation, supported
+Thailand via Brussels Airport. [@1,4,5,6] Five of those arrested worked for companies
+at Brussels Airport and two were former employees. [@2,4,5,6] The operation, supported
 by Europol, involved eight searches. [@1,4,5] Officers seized four luxury vehicles,
-a substantial amount of cash, and numerous mobile phones and laptops. [@2,4,5]
+a substantial amount of cash, and numerous mobile phones and laptops. [@2,4,5,6]
 
 The investigation began in May 2025 after a shipment of 600 kg of cannabis was
-sent from Thailand to Brussels Airport. [@2,4,5] A few weeks later 833 kilograms of
-the drug was seized and linked to the same organisation. [@1,4,5] In total 2.4
+sent from Thailand to Brussels Airport. [@2,4,5,6] A few weeks later 833 kilograms of
+the drug was seized and linked to the same organisation. [@1,4,5,6] In total 2.4
 tonnes of cannabis was seized between 2025 and 2026 in Belgium, the Netherlands,
-Luxembourg and Turkey. [@1,4,5] Federal police estimated the criminal organisation’s
-illicit gains at several million euros. [@1,4,5]
+Luxembourg and Turkey. [@1,4,5,6] Federal police estimated the criminal organisation’s
+illicit gains at several million euros. [@1,4,5,6]
 
 The investigation was conducted under the supervision of an investigating judge,
 with Europol support, and remains ongoing under the judicial authorities. [@2]
