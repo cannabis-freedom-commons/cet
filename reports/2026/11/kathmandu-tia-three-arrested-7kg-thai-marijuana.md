@@ -52,10 +52,14 @@ sources:
     url: https://www.hamropatro.com/en/news/detail/1795942642768990220-three-arrested-with-7-kg-thai-marijuana-at-tribhuvan-international
     publisher: Hamro Patro
     date: 2026-11-29
+  - title: 3 arrested at Tribhuvan International Airport with 7 kg of Thai cannabis
+    url: https://www.hamropatro.com/en/news/detail/1795947552579978872-3-arrested-at-tribhuvan-international-airport-with-7-kg-of
+    publisher: Hamro Patro
+    date: 2026-11-29
 ---
 
 Three people were arrested with 7 kg of Thai marijuana at Tribhuvan
-International Airport in Kathmandu. [@1,3] Those arrested were 28-year-old Sachin
+International Airport in Kathmandu. [@1,3,4] Those arrested were 28-year-old Sachin
 Dubey from Uttar Pradesh in India, 27-year-old Ramu Sarki from Chandrakot Rural
 Municipality in Gulmi, and 28-year-old Sandesh Sunar from Baren Rural
 Municipality-3 in Baglung. [@1,3] Onlinekhabar gave Dubey's home as Gorakhpur in
@@ -71,6 +75,6 @@ national and two Nepali citizens travelling on the same flight from Bangladesh.
 [@2] A search of their bags found seven kilogrammes of cannabis concealed inside
 an air dryer and a cookie biscuit box. [@2]
 
-The cannabis had been brought into Nepal from Thailand via Bangladesh. [@2,3] The
+The cannabis had been brought into Nepal from Thailand via Bangladesh. [@2,3,4] The
 Narcotics Control Bureau said further investigation into the case was under way.
 [@2]
