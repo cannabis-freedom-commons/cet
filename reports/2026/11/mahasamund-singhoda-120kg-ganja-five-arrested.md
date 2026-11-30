@@ -54,42 +54,40 @@ sources:
     url: https://www.nationpress.com/all/ganja-racket-masterminds-held-in-gujarat
     publisher: NationPress
     date: 2026-11-28
-open_questions:
-  - The exact roadside interception site was not named; only the Singhoda Police Station jurisdiction in Mahasamund was given.
-  - Separate values for the container vehicle and the two mobile phones were not stated; only the ganja value of about Rs 60.03 lakh and the combined total of Rs 70,08,500 were given.
-  - No court outcome beyond judicial custody was reported.
-  - Both opened accounts reproduce the same IANS and Mahasamund police statement and are not independent of each other.
+  - title: Chhattisgarh Police bust interstate ganja network, arrest two masterminds
+    url: https://www.thehawk.in/news/states-and-uts/chhattisgarh/chhattisgarh-police-bust-interstate-ganja-network-arrest-two-masterminds
+    publisher: The Hawk
+    date: 2026-11-28
 ---
 
 Mahasamund Police arrested Vohra Javed Bhoi (43) and Malik Zakir Hussain alias
-Mantri (62), both residents of Borsad in Anand district, Gujarat. [@1] Police
+Mantri (62), both residents of Borsad in Anand district, Gujarat. [@1,3] Police
 allege the pair procured ganja from Odisha and arranged its delivery in Gujarat.
-[@1] The two were arrested on 26 November and brought to Singhoda Police Station
-in Mahasamund, then sent to judicial custody. [@1] The operation was conducted
+[@1,3] The two were arrested on 26 November and brought to Singhoda Police Station
+in Mahasamund, then sent to judicial custody. [@1,3] The operation was conducted
 jointly by the Anti-Narcotic Task Force and Singhoda Police under Operation
 Nishchay. [@1]
 
 The case is registered at Singhoda Police Station under Section 20(B)(ii)(C) of
 the Narcotic Drugs and Psychotropic Substances Act. [@1] The case began on 11
 September 2026, when police intercepted a suspicious container vehicle following
-a tip-off. [@1] Officers recovered 120.060 kg of ganja concealed in four plastic
-sacks in the rear section of the vehicle. [@1] Police valued the seized ganja at
+a tip-off. [@1,3] Officers recovered 120.060 kg of ganja concealed in four plastic
+sacks in the rear section of the vehicle. [@1,3] Police valued the seized ganja at
 around Rs 60.03 lakh. [@1] The container driver Wasim Shah (38) and conductor
-Ayyub Khan (56), both from Gujarat, were arrested at the time. [@1] The two
+Ayyub Khan (56), both from Gujarat, were arrested at the time. [@1,3] The two
 allegedly disclosed that the consignment had been transported from Sambalpur in
 Odisha to Gujarat. [@1] Police also seized the container vehicle and two mobile
 phones, putting the total property seized at Rs 70,08,500. [@1]
 
 Further investigation led to the arrest of the alleged main supplier Rajesh
 Behera alias Rahul Behera (36) from Devgarh district in Odisha on 11 November.
-[@1] Investigators used information from questioning and technical analysis of
+[@1,3] Investigators used information from questioning and technical analysis of
 data from the seized mobile phones to identify the two Anand-district
 masterminds. [@1] With these arrests, police claim to have acted against all
 three links of the illegal supply chain — the source, transporters and final
-destination. [@1] Officials said the action is part of a wider effort to
+destination. [@1,3] Officials said the action is part of a wider effort to
 dismantle trafficking networks through end-to-end and financial investigations.
 [@1]
 
 A second outlet confirms the two Borsad men were arrested on 26 November in the
 same Mahasamund Operation Nishchay case. [@2]
-
