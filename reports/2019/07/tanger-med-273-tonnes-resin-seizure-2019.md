@@ -47,12 +47,17 @@ sources:
     archived: https://web.archive.org/web/20260217220815/https://newscentraltv.com/moroccan-police-seize-tonnes-cannabis/
     publisher: News Central TV
     date: 2019-07-08
+  - title: 'Maroc : saisie ‘record’ de 27,3 tonnes de résine de cannabis'
+    url: https://l-frii.com/maroc-saisie-record-de-273-tonnes-de-resine-de-cannabis/
+    publisher: L-FRII
+    date: 2019-07-09
+    language: fr
 open_questions:
   - The whole account rests on one wire report of the DGSN statement.
   - No charges or court outcome for the six arrested Moroccans were reported.
   - The report does not name the precise spot inside the port where the trucks were found.
 ---
 
-Moroccan police seized 27.3 tonnes of cannabis resin, a record haul, from three trucks at the Tanger Med port on the evening of Sunday 7 July 2019. [@1] The trucks were believed to be transporting industrial equipment to Europe, the General Directorate of National Security (DGSN) said in a statement the next day. [@1]
+Moroccan police seized 27.3 tonnes of cannabis resin, a record haul, from three trucks at the Tanger Med port on the evening of Sunday 7 July 2019. [@1,2] The trucks were believed to be transporting industrial equipment to Europe, the General Directorate of National Security (DGSN) said in a statement the next day. [@1,2]
 
-The resin was divided among 16 containers in the trailers of the three trucks. [@1] The drivers and their three assistants, all Moroccan, were arrested and taken into police custody. [@1] Tanger Med in northern Morocco is one of Africa's largest ports and sits within sight of the Spanish coast. [@1]
+The resin was divided among 16 containers in the trailers of the three trucks. [@1,2] The drivers and their three assistants, all Moroccan, were arrested and taken into police custody. [@1,2] Tanger Med in northern Morocco is one of Africa's largest ports and sits within sight of the Spanish coast. [@1]
