@@ -60,27 +60,25 @@ sources:
     publisher: JD1 Notícias
     date: 2026-11-27
     language: pt
-open_questions:
-  - No one was arrested or named; the driver's identity and whereabouts were not reported.
-  - No estimate of the street value of the 505 kg of marijuana and 2 kg of hashish was published.
-  - The 2 kg of hashish was not described as laboratory-confirmed.
-  - Whether the abandoned car belonged to the driver is not stated.
-  - The three accounts reproduce the same police statement and are not independent reporting.
+  - title: Mais de meia tonelada de maconha e haxixe são apreendidos na BR-163
+    url: https://www.douradosnews.com.br/policia/2026/11/27/mais-de-meia-tonelada-de-maconha-e-haxixe-sao-apreendidos-na-br-163.html
+    publisher: Dourados News
+    date: 2026-11-27
+    language: pt
 ---
 
 A joint operation by the Federal Police, the Federal Highway Police (PRF) and
 the tactical force of the 12th Military Police Battalion seized 505 kg of
 marijuana and 2 kg of hashish on the night of Thursday 26 November 2026 on
-BR-163 in Juti, Mato Grosso do Sul. [@1] The driver ignored an order to stop
-during the roadside check and fled. [@1] He abandoned the car near kilometre 174
-and ran off on foot; searches did not find him. [@1] The drugs were found inside
-the car during the inspection. [@2]
+BR-163 in Juti, Mato Grosso do Sul. [@1,4] The driver ignored an order to stop
+during the roadside check and fled. [@1,4] He abandoned the car near kilometre 174
+and ran off on foot; searches did not find him. [@1,4] The drugs were found inside
+the car during the inspection. [@2,4]
 
 The car carried altered plates and had a theft or robbery registration, and
 police recovered it. [@2] Police took the car and the drugs to the Federal
-Police station in Naviraí. [@3]
+Police station in Naviraí. [@3,4]
 
 The case is being investigated for drug trafficking, alteration of a vehicle
-identification mark and disobedience. [@3] No arrest had been made; the driver
+identification mark and disobedience. [@3,4] No arrest had been made; the driver
 had not been found when the report was filed. [@3]
-
