@@ -63,13 +63,22 @@ sources:
     publisher: LokmatNews
     date: 2026-11-28
     language: hi
+  - title: Chhattisgarh Police bust interstate ganja network, arrest two masterminds
+    url: https://asiapost.in/chhattisgarh-police-bust-interstate-ganja-network-arrest-two-masterminds/
+    publisher: asiaPOST
+    date: 2026-11-28
+  - title: ओडिशा से गुजरात तक गांजा तस्करी 2 और मास्टरमाइंड गिरफ्तार किए गए
+    url: https://www.bhaskar.com/local/chhattisgarh/mahasamund/news/ganja-smuggling-from-odisha-to-gujarat-2-more-masterminds-arrested-dbp-139828181.html
+    publisher: Dainik Bhaskar
+    date: 2026-11-29
+    language: hi
 ---
 
 Mahasamund Police arrested Vohra Javed Bhoi (43) and Malik Zakir Hussain alias
-Mantri (62), both residents of Borsad in Anand district, Gujarat. [@1,3,4] Police
+Mantri (62), both residents of Borsad in Anand district, Gujarat. [@1,3,4,5,6] Police
 allege the pair procured ganja from Odisha and arranged its delivery in Gujarat.
 [@1,3] The two were arrested on 26 November and brought to Singhoda Police Station
-in Mahasamund, then sent to judicial custody. [@1,3,4] The operation was conducted
+in Mahasamund, then sent to judicial custody. [@1,3,4,5] The operation was conducted
 jointly by the Anti-Narcotic Task Force and Singhoda Police under Operation
 Nishchay. [@1]
 
