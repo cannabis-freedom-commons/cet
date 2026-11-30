@@ -84,6 +84,11 @@ sources:
     url: https://rks.news/turkey-was-the-final-destination-for-136-kilograms-of-cannabis-seized-in-kacanik-police-say/
     publisher: Rks News
     date: 2026-11-27
+  - title: 136-Kilogramm-Marihuana-Gerichte wurden von Polizisten gefangen genommen, als die Polizei sie in die Flucht schlug – Indeksonline. Net
+    url: https://indeksonline.net/de/136-Kilogramm-Marihuana-sek%C3%BCstrohen-ne-kacanik-ky-eshte-polici-qe-dyshohet-se-eshte-perfshire-ne-rast/
+    publisher: Indeksonline
+    date: 2026-11-27
+    language: de
 open_questions:
   - The 136 kilograms were described as suspected marijuana; no laboratory confirmation was reported.
   - No official estimate of the value of the 136 kilograms was published.
@@ -97,9 +102,9 @@ open_questions:
 
 Kosovo police found and seized about 136 kilograms of suspected marijuana on the
 Arbën Xhaferi highway near the Doganaj exit in Kaçanik on Friday 27 November
-2026. [@2,4] The operation was part of a tactical plan codenamed “Border 2” run by the Directorate for the Investigation of Drug Trafficking with the Ferizaj prosecution. [@6] Three suspects were detained for 48 hours on the state prosecutor's
+2026. [@2,4,7] The operation was part of a tactical plan codenamed “Border 2” run by the Directorate for the Investigation of Drug Trafficking with the Ferizaj prosecution. [@6,7] Three suspects were detained for 48 hours on the state prosecutor's
 order on suspicion of unauthorised purchase, possession, distribution and sale
-of narcotics, psychotropic substances and analogues. [@1,6] A fourth suspect is at
+of narcotics, psychotropic substances and analogues. [@1,6,7] A fourth suspect is at
 large, and the prosecution said a police officer was also suspected of
 involvement. [@1,5,6]
 
@@ -114,5 +119,5 @@ also suspected of causing general danger. [@3]
 
 The prosecution said the suspects are citizens of Kosovo and North Macedonia and
 planned to move the marijuana from Albania through Kosovo to North Macedonia and
-on to Turkey. [@2,6] It said the investigation would continue until all the facts
+on to Turkey. [@2,6,7] It said the investigation would continue until all the facts
 were established and all suspects identified. [@2]
