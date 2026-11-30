@@ -53,6 +53,10 @@ sources:
     url: https://www.nhregister.com/news/article/norwalk-vape-shop-cannabis-seizure-22552362.php
     publisher: New Haven Register
     date: 2026-11-27
+  - title: Norwalk smoke shop accused of making illegal marijuana sales, employee arrested
+    url: https://www.wtnh.com/news/connecticut/fairfield/norwalk-smoke-shop-accused-of-making-illegal-marijuana-sales-employee-arrested/amp/
+    publisher: WTNH
+    date: 2026-11-27
 media:
   - kind: photo
     url: https://www.nhregister.com/news/article/norwalk-vape-shop-cannabis-seizure-22552362.php
@@ -62,20 +66,20 @@ media:
 ---
 
 Norwalk police arrested 38-year-old Abdulmecit Gecer of Brooklyn, New York, an
-employee of SONO Vape and Tobacco. [@1,2] Officers executed a search-and-seizure
+employee of SONO Vape and Tobacco. [@1,2,3] Officers executed a search-and-seizure
 warrant at SONO Vape and Tobacco on Washington Street, a shop police said was
-selling marijuana and other THC products over the counter. [@1,2] The shop was at 68A Washington St. [@2] The arrest came
+selling marijuana and other THC products over the counter. [@1,2,3] The shop was at 68A Washington St. [@2] The arrest came
 on a Monday, three days before the 27 November 2026 publication, placing it on
 23 November 2026. [@1]
 
 Officers found a large number of pop-top containers of marijuana, pre-rolled
-joints and THC vape products in a broken safe behind the counter. [@1,2] A second
+joints and THC vape products in a broken safe behind the counter. [@1,2,3] A second
 safe behind the counter had to be forced open after the employee refused to open
-it, and held more of the same products. [@1,2] Police seized 2.18 pounds (about
+it, and held more of the same products. [@1,2,3] Police seized 2.18 pounds (about
 0.99 kg) of marijuana flower, 1.48 pounds (about 0.67 kg) of THC vape products
 and 5.13 pounds (about 2.33 kg) of THC edibles, about 3.99 kilograms in all.
-[@1,2]
+[@1,2,3]
 
 Gecer was charged with sale of over one kilogram of cannabis product and
-possession of over one kilogram of marijuana product. [@1,2] He was given a
-$50,000 bond and is due to appear in court on 7 December 2026. [@1,2]
+possession of over one kilogram of marijuana product. [@1,2,3] He was given a
+$50,000 bond and is due to appear in court on 7 December 2026. [@1,2,3]
