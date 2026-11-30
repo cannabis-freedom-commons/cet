@@ -71,6 +71,19 @@ sources:
     publisher: Kallxo.com
     date: 2026-11-28
     language: sq
+  - title: 136 Kilograms of Cannabis Seized in Kaçanik Operation; Three Suspects Arrested Amid Suspected Police Involvement
+    url: https://rks.news/136-kilograms-of-cannabis-seized-in-kacanik-operation-three-suspects-arrested-amid-suspected-police-involvement/
+    publisher: Rks News
+    date: 2026-11-27
+  - title: 136 kilogrammes de marijuana saisis près de Kačanik, trois personnes arrêtées, l'implication d'un policier est également suspectée - KoSSev
+    url: https://kossev.info/fr/kod-kacanika-zaplenjeno-136-kilograma-marihuane-troje-uhapsenih-sumnja-se-i-na-umesanost-policajca/
+    publisher: KoSSev
+    date: 2026-11-27
+    language: fr
+  - title: Turkey Was the Final Destination for 136 Kilograms of Cannabis Seized in Kaçanik, Police Say
+    url: https://rks.news/turkey-was-the-final-destination-for-136-kilograms-of-cannabis-seized-in-kacanik-police-say/
+    publisher: Rks News
+    date: 2026-11-27
 open_questions:
   - The 136 kilograms were described as suspected marijuana; no laboratory confirmation was reported.
   - No official estimate of the value of the 136 kilograms was published.
@@ -79,27 +92,27 @@ open_questions:
   - The case was at the investigation stage; no indictment or trial date was reported.
   - The fourth suspect remained at large and no further details about him were published.
   - 'Left out, as its quotation was not found in Kallxo.com: T.E. drove the Audi A6 in which the marijuana was found.'
+  - One new account says the operation was carried out on Thursday while dated 27 November 2026, a Friday used in the report.
 ---
 
 Kosovo police found and seized about 136 kilograms of suspected marijuana on the
 Arbën Xhaferi highway near the Doganaj exit in Kaçanik on Friday 27 November
-2026. [@2] Three suspects were detained for 48 hours on the state prosecutor's
+2026. [@2,4] The operation was part of a tactical plan codenamed “Border 2” run by the Directorate for the Investigation of Drug Trafficking with the Ferizaj prosecution. [@6] Three suspects were detained for 48 hours on the state prosecutor's
 order on suspicion of unauthorised purchase, possession, distribution and sale
-of narcotics, psychotropic substances and analogues. [@1] A fourth suspect is at
+of narcotics, psychotropic substances and analogues. [@1,6] A fourth suspect is at
 large, and the prosecution said a police officer was also suspected of
-involvement. [@1]
+involvement. [@1,5,6]
 
 The Basic Court in Ferizaj ordered one month of pre-trial detention for the
 three on 28 November. [@3] The court identified them only as A.N., T.E. and A.C.
 [@3] Prosecutors say A.N. and A.C. drove a VW Tiguan ahead of the Audi A6
 carrying the drugs. [@3] T.E. ignored police orders to stop and fled at high
-speed, causing a traffic accident in which two people were injured. [@3] The car
+speed, causing a traffic accident in which two people were injured. [@3] Police fired weapons to stop a fleeing vehicle. [@4] The car
 lost control near the Milenium venue, where police stopped and arrested him.
-[@3] Police seized three cars, a quad bike and 680 euros in cash. [@3] T.E. is
+[@3] Police seized three cars, a quad bike and 680 euros in cash. [@3,4] T.E. is
 also suspected of causing general danger. [@3]
 
 The prosecution said the suspects are citizens of Kosovo and North Macedonia and
 planned to move the marijuana from Albania through Kosovo to North Macedonia and
-on to Turkey. [@2] It said the investigation would continue until all the facts
+on to Turkey. [@2,6] It said the investigation would continue until all the facts
 were established and all suspects identified. [@2]
-
