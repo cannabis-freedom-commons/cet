@@ -143,21 +143,28 @@ sources:
     publisher: Ndarinfo
     date: 2026-03-04
     language: fr
+  - title: 'AIBD : près de 29 kg de haschich saisis, deux personnes arrêtées'
+    url: https://www.thiesinfo.com/AIBD-pres-de-29-kg-de-haschich-saisis-deux-personnes-arretees_a13302.html
+    publisher: Thiesinfo
+    date: 2026-03-04
+    language: fr
+open_questions:
+  - Thiesinfo puts the estimated value at nearly 200 million CFA francs, while the report records 190 million CFA francs from the customs account via APAnews and Seneweb.
 ---
 
 Customs officers at Senegal's Blaise Diagne International Airport (AIBD) seized
-289 plates of cannabis resin weighing 28.97 kg on 26 February 2026. [@1,2,3,4,5] The
+289 plates of cannabis resin weighing 28.97 kg on 26 February 2026. [@1,2,3,4,5,6] The
 tourism brigade of the airport customs subdivision, part of the western regional
 directorate, made the find at about 7pm. [@1,2,3]
 
 The drug was hidden in two suitcases belonging to a foreign woman arriving from a
-Maghreb country. [@1,2] Libération reported that she arrived at the Arrivals zone with three suitcases. [@3,4] Libération described the passenger as a 24-year-old woman travelling on a French passport. [@3,5] Officers noticed suspicious signs when the bags passed
-through the scanner and found the plates when they opened them. [@1,2,3,5] Laboratory
+Maghreb country. [@1,2] Libération reported that she arrived at the Arrivals zone with three suitcases. [@3,4,6] Libération described the passenger as a 24-year-old woman travelling on a French passport. [@3,5,6] Officers noticed suspicious signs when the bags passed
+through the scanner and found the plates when they opened them. [@1,2,3,5,6] Laboratory
 tests by the scientific police confirmed the substance was hashish. [@1,2]
 
 The customs administration estimated the load's value at 190 million CFA francs.
 [@1,2] The passenger's questioning led to the arrest the same day of the suspected
-recipient, a 45-year-old Senegalese man. [@1,2] Libération reported that the suspect admitted the facts. [@3,4,5] The suspected recipient was arrested in the airport car park with the help of the airport anti-trafficking unit (CAAT). [@3,4,5] The suspected recipient was identified as Samba Bocoum. [@5]
+recipient, a 45-year-old Senegalese man. [@1,2] Libération reported that the suspect admitted the facts. [@3,4,5] The suspected recipient was arrested in the airport car park with the help of the airport anti-trafficking unit (CAAT). [@3,4,5,6] The suspected recipient was identified as Samba Bocoum. [@5]
 
 Both were handed to the prosecutor's office in Mbour, and the investigation
-continues. [@1,2] The referral was for international drug trafficking. [@3,4,5] Both were held in police custody before being referred to the prosecutor. [@3,5]
+continues. [@1,2] The referral was for international drug trafficking. [@3,4,5,6] Both were held in police custody before being referred to the prosecutor. [@3,5,6]
