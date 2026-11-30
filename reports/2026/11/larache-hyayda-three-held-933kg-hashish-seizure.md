@@ -41,6 +41,11 @@ sources:
     publisher: Anwar Press
     date: 2026-11-28
     language: ar
+  - title: العرائش.. حجز 933 كلغ من الحشيش وتوقيف ثلاثة مشتبه فيهم…
+    url: https://twaslnews1.twaslnews.com/8461301/
+    publisher: شبكة تواصل الإخبارية
+    date: 2026-11-29
+    language: ar
 open_questions:
   - The three suspects were not named, and no formal charges beyond suspected links to drug trafficking were reported.
   - No court outcome or detention extension was reported; the case was at the investigation stage.
@@ -49,16 +54,15 @@ open_questions:
 
 The judicial police brigade of the Larache regional security district arrested
 three people on 28 November 2026 on suspicion of links to a criminal network
-trafficking drugs. [@1] The arrests followed precise information provided by the
+trafficking drugs. [@1,2] The arrests followed precise information provided by the
 General Directorate of Territorial Surveillance. [@1]
 
 The operation took place in Douar Al-Hyayda on the outskirts of Larache, where
 the suspects were caught red-handed transporting and unloading a drug shipment.
-[@1] Officers seized 24 bundles of shira (cannabis resin) with a total weight of
-933 kilograms in Douar Al-Hyayda on the outskirts of Larache. [@1]
+[@1,2] Officers seized 24 bundles of shira (cannabis resin) with a total weight of
+933 kilograms in Douar Al-Hyayda on the outskirts of Larache. [@1,2]
 
 The three detainees were placed in police custody pending the investigation
 supervised by the competent public prosecution. [@1] Field operations were still
 continuing to identify possible extensions of the network and arrest all those
 involved. [@1]
-
