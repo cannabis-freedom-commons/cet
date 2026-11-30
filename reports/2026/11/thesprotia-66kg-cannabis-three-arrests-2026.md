@@ -114,20 +114,30 @@ sources:
     publisher: Pieria24.gr
     date: 2026-11-26
     language: el
+  - title: Kapen mbi 66 kilogramë marihuanë në Greqi, arrestohen tre shqiptarë
+    url: https://reporteri.net/sq/lajme/shqiperia/kapen-mbi-66-kilograme-marihuane-ne-greqi-arrestohen-tre-shqiptare/
+    publisher: Reporteri.net
+    date: 2026-11-26
+    language: sq
+  - title: 'Kanabis në Igumenicë: Tre të rinj arrestohen në Greqi'
+    url: https://alpress.al/lajme/kanabis-ne-igumenice-tre-te-rinj-arrestohen-ne-greqi-b0f04e2f
+    publisher: AlPress
+    date: 2026-11-27
+    language: sq
 ---
 
 Three foreign nationals were arrested over the cannabis load in the Thesprotia
-regional unit on 25 November 2026. [@1,5,7,8,10,11] The three arrested were young Albanians from an area of Saranda. [@6,9] The cannabis was being taken from Albania to Igoumenitsa. [@9,10] One man drove the car carrying the drugs
+regional unit on 25 November 2026. [@1,5,7,8,10,11] The three arrested were young Albanians from an area of Saranda. [@6,9,12] The cannabis was being taken from Albania to Igoumenitsa. [@9,10] One man drove the car carrying the drugs
 while the other two went ahead as lookouts, telling him about possible police
-checks on the route. [@1,5,6,7,8,9,10,11] The operation was run at midday by the Igoumenitsa
+checks on the route. [@1,5,6,7,8,9,10,11,12] The operation was run at midday by the Igoumenitsa
 drug enforcement and investigation sub-directorate together with the Second
 Border Guard Department of Filiates. [@2,5,6,7,8]
 
 Inside the first car officers found 60 packages of raw cannabis weighing 66 kg
-and 742 g. [@3,5,6,7,8,9,10,11] Police seized the two cars used in the operation. [@1,5,7,8,9,10,11] Officers
-also seized 1,130 euros in cash and four mobile phones. [@1,5,6,7,8,9,10,11] The police dogs
+and 742 g. [@3,5,6,7,8,9,10,11,13] Police seized the two cars used in the operation. [@1,5,7,8,9,10,11,12] Officers
+also seized 1,130 euros in cash and four mobile phones. [@1,5,6,7,8,9,10,11,12] The police dogs
 Ikarus and Jerry took part in the searches. [@1,5,6,7,8,11]
 
 A felony case file was opened against the three and they were taken to the
-Thesprotia first-instance prosecutor's office. [@1,5,6,7,8,9,10,11] The force said the operation
+Thesprotia first-instance prosecutor's office. [@1,5,6,7,8,9,10,11,12] The force said the operation
 prevented the load from being moved on. [@4]
