@@ -115,6 +115,11 @@ sources:
     publisher: Italpress
     date: 2026-11-24
     language: it
+  - title: 'Großrazzia gegen Drogenhandel: Hubschrauber kreiste über Bozen'
+    url: https://www.rainews.it/tgr/tagesschau/articoli/2026/11/grossrazzia-gegen-drogenhandel-hubschrauber-kreiste-uber-bozen-4b072555-5bda-4f24-85c2-b64b5edc06b9.html
+    publisher: Rai Südtirol
+    date: 2026-11-24
+    language: de
 open_questions:
     - No weight is given for hashish alone; the 70 kg is a combined cocaine-and-hashish figure covering just over a year of trafficking, not a single seizure.
     - No total weight is given for drugs seized in the 24 November operation.
@@ -122,33 +127,34 @@ open_questions:
     - The figure of over 54,000 euros in cash appears in one account only.
     - The reports were published while the measures were still being executed and do not say how many of the 31 had been carried out by then.
     - No court outcome, plea or trial date is reported; the case was at the preliminary investigation stage and the suspects are presumed innocent.
+    - Accounts differ on whether all 31 suspects were detained or 20 were jailed with 11 placed under a reporting obligation.
 ---
 
 Guardia di Finanza officers executed 31 pre-trial measures at dawn in Bolzano on
 24 November 2026 in an operation named Scarabeo against three groups accused of
-drug trafficking. [@6] Twenty were ordered held in prison and eleven placed
+drug trafficking. [@6,11] Twenty were ordered held in prison and eleven placed
 under an obligation to report to the judicial police. [@6,8,9] The 31 were Italian
 and foreign citizens, most of them Tunisian, suspected of belonging to three
 criminal associations. [@6] The orders were issued by the preliminary
 investigation judge of the Trento court at the request of the district
 anti-mafia and anti-terrorism directorate. [@4,9] More than 100 finance police
 took part, with the Baschi Verdi, drug-sniffing dog units, a helicopter and
-organised-crime specialists. [@7,8,10] ORF's evening news reported a large anti-drug
+organised-crime specialists. [@7,8,10,11] ORF's evening news reported a large anti-drug
 raid at dawn in Bolzano with more than 100 finance police officers against a
 network said to have sold cocaine and hashish. [@1]
 
 According to the prosecution case, three separate criminal groups had joined
-forces to control supplies and divide the dealing areas. [@6] Investigators said the groups also used violence and intimidation. [@8,9] In Bolzano those
+forces to control supplies and divide the dealing areas. [@6,11] Investigators said the groups also used violence and intimidation. [@8,9] In Bolzano those
 areas were Ponte Giallo, Piazza Verdi, the Parco dei Cappuccini and the Europa
 and Don Bosco neighbourhoods; in the Isarco valley, Fortezza, Varna and
 Bressanone. [@4] Cocaine and hashish came mainly from Lombardy, Veneto and
 Emilia-Romagna, reaching Bolzano in weekly deliveries by professional couriers.
-[@6,10] Some couriers travelled on long-distance trains to reduce the risk of being
-stopped at road checks. [@5,8] Some couriers also used cars converted with hidden double floors to evade checks. [@9] In South Tyrol the drugs were further processed, portioned and handed out to street dealers. [@8] Officers found over 54,000 euros in cash, hidden
+[@6,10,11] Some couriers travelled on long-distance trains to reduce the risk of being
+stopped at road checks. [@5,8] Some couriers also used cars converted with hidden double floors to evade checks. [@9,11] In South Tyrol the drugs were further processed, portioned and handed out to street dealers. [@8] Officers found over 54,000 euros in cash, hidden
 even in the gas system. [@3] Searches were under way in Alto Adige and in other
 regions. [@2,8,9]
 
 Investigators estimate the groups moved about 70 kg of cocaine and hashish in
-just over a year, earning more than 3 million euros. [@6,8,9] The groups also
+just over a year, earning more than 3 million euros. [@6,8,9,11] The groups also
 supported the families of arrested members and paid their legal costs. [@6,8,10] Investigators identified suspected cashiers who managed the drug proceeds and periodically sent large sums abroad. [@10] The
 case was at the preliminary investigation stage. [@6,8]
