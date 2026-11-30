@@ -48,6 +48,11 @@ sources:
     publisher: صحيفة صراحة الإلكترونية
     date: 2026-11-27
     language: ar
+  - title: حرس الحدود يحبط تهريب 247 كيلوجرامًا من الحشيش والقات بعسير - صحيفة الحقيقة الإلكترونية
+    url: https://alhqyq.com/news/s/28967
+    publisher: صحيفة الحقيقة الإلكترونية
+    date: 2026-11-27
+    language: ar
 open_questions:
   - The reports give no separate date for the interception; 27 November 2026, the publication date, stands in for it.
   - The six detainees are not named, and no ages, charges or court date were reported.
@@ -59,10 +64,10 @@ open_questions:
 
 Saudi Border Guard land patrols in the Zahran al-Janoub (Dhahran al-Janub)
 sector of the Asir region arrested six Ethiopian nationals accused of smuggling
-127 kilograms of hashish. [@1] The six were described as violators of the
+127 kilograms of hashish. [@1,3] The six were described as violators of the
 kingdom's border security law. [@1] The Border Guard said the initial legal
 procedures had been completed against them and that they and the seized drugs
-were handed to the competent authority. [@1]
+were handed to the competent authority. [@1,3]
 
 A second account, published by the newspaper Sraha, reported that the six
 Ethiopians were caught as they tried to smuggle 127 kilograms of hashish in the
@@ -75,5 +80,4 @@ Medina, Riyadh and the Eastern Province and on 999 in the rest of the kingdom.
 
 The same statement covered another operation in the Raboua sector of Asir, where
 border guards arrested six Yemeni nationals accused of smuggling 120 kilograms
-of khat, a plant that is not cannabis. [@1]
-
+of khat, a plant that is not cannabis. [@1,3]
