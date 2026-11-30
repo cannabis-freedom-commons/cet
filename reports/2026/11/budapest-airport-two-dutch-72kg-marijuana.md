@@ -126,6 +126,11 @@ sources:
     publisher: NOS
     date: 2026-11-28
     language: nl
+  - title: 'Koffers tjokvol wiet: twee Nederlanders opgepakt op luchthaven Boedapest'
+    url: https://drimble.nl/buitenlands-nieuws/108742100/koffers-tjokvol-wiet-twee-nederlanders-opgepakt-op-luchthaven-boedapest.html
+    publisher: Drimble
+    date: 2026-11-30
+    language: nl
 media:
   - kind: photo
     url: https://hvg.hu/itthon/20261126_rendorseg-nni-nav-ferihegy-72-kilogramm-marihuana-holland-ferfi-diler
@@ -166,11 +171,11 @@ media:
 
 Hungarian customs officers detained two Dutch drug couriers at Budapest Ferenc
 Liszt International Airport who had tried to smuggle 72 kilograms of marijuana
-in four checked suitcases. [@1,5,6,7,9,10,11,14,15,16,17] The National Investigation Office's anti-drug
+in four checked suitcases. [@1,5,6,7,9,10,11,14,15,16,17,18] The National Investigation Office's anti-drug
 unit had warned the airport directorate of the National Tax and Customs
 Administration (NAV) on the morning of 25 November that a drug shipment was
 expected on a flight to Budapest. [@2,5,6,8,9,10,11,14] The two men had flown to Budapest from
-Bangkok with a stopover in Doha. [@1,5,8,9,11,13,14,15,16,17]
+Bangkok with a stopover in Doha. [@1,5,8,9,11,13,14,15,16,17,18]
 
 Customs officers found 125 packages in the four checked suitcases belonging to
 the two suspects. [@3,6,7,9,12,14,16,17] Police video showed the suitcases packed so full they could no longer be fully closed and handcuffed men being led away by officers. [@17] One man's two bags held 62 vacuum-packed packages
