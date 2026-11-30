@@ -39,23 +39,26 @@ sources:
     publisher: 112Groningen
     date: 2026-11-28
     language: nl
+  - title: Knipperende verlichting leidt naar hennepkwekerij
+    url: https://noordernieuws.nl/2026/11/knipperende-verlichting-leidt-naar-hennepkwekerij/
+    publisher: NoorderNieuws
+    date: 2026-11-28
+    language: nl
 open_questions:
-  - The report gives no separate calendar date for the discovery and clearance; 28 November 2026 is the publication date, while the police call is dated only as Thursday.
-  - No arrests, charges, named suspects, or court steps were reported.
-  - No dried-cannabis weight, area, street value, or plant fate beyond clearance was published.
-  - The account rests on a single local report citing Stadskanaal police, with no independent second outlet found.
+    - The report gives no separate calendar date for the discovery and clearance; 28 November 2026 is the publication date, while the police call is dated only as Thursday.
+    - No arrests, charges, named suspects, or court steps were reported.
+    - No dried-cannabis weight, area, street value, or plant fate beyond clearance was published.
 ---
 
 In Sellingen, residents' complaints about flickering lights led to the discovery
-of a cannabis nursery. [@1] Police found about 550 cannabis plants in a shed on
-the traced parcel. [@1] Officers investigating homes connected to the same
-electricity network were led to that parcel. [@1] In the shed stood a working
+of a cannabis nursery. [@1,2] Police found about 550 cannabis plants in a shed on
+the traced parcel. [@1,2] Officers investigating homes connected to the same
+electricity network were led to that parcel. [@1,2] In the shed stood a working
 cannabis nursery. [@1]
 
 The nursery has since been dismantled and the parcel has been disconnected from
-the electricity supply. [@1] Grid operator Enexis, the netbeheerder, had
+the electricity supply. [@1,2] Grid operator Enexis, the netbeheerder, had
 received reports from residents about flickering lamps in their homes for a
 week. [@1] A technician examined the cause and suspected that a cannabis nursery
-was behind the problems. [@1] Police were called in on Thursday. [@1] Police say
+was behind the problems. [@1,2] Police were called in on Thursday. [@1] Police say
 nearby residents have had no further trouble with flickering lights since. [@1]
-
