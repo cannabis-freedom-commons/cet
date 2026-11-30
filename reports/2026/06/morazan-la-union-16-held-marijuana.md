@@ -68,14 +68,11 @@ sources:
     publisher: Hoy.com.sv
     date: 2026-06-03
     language: es
-open_questions:
-  - No weight or value was published for the marijuana portions, so no cannabis weight is recorded.
-  - Cash was seized, but no amount was given.
-  - La Prensa Gráfica lists Santa Rosa de Lima and La Unión as districts; Diario El Mundo names only Santa Rosa de Lima in La Unión department, and Hoy.com.sv also names Delicias de Concepción.
-  - La Prensa Gráfica says the investigation began in May 2025; Diario El Mundo dates it from 26 May 2025 to 20 May 2026.
-  - The 18 arrests in flagrante during the inquiry are earlier than the 16 people captured on 3 June and are not part of that arrest count.
-  - No court filing, plea or custody ruling after the dawn operation was reported.
-  - Crack and cocaine from the same searches are not counted as cannabis.
+  - title: 'El Salvador: desarticulan una red de narcomenudeo en Morazán y La Unión'
+    url: https://www.infobae.com/el-salvador/2026/06/03/el-salvador-desarticulan-una-red-de-narcomenudeo-en-morazan-y-la-union/
+    publisher: Infobae
+    date: 2026-06-03
+    language: es
 ---
 
 At least 16 people were arrested before dawn on Wednesday 3 June 2026 by El
@@ -85,23 +82,22 @@ belonged to a narcomenudeo structure, a street-dealing network. [@1] The FGR
 said the structure was made up of three cells. [@1] The FGR said the group
 stored, distributed and sold crack, cocaine and marijuana in the Morazán
 districts of San Francisco Gotera, Lolotiquillo, Cacaopera, Chilanga and El
-Divisadero, and in Santa Rosa de Lima and La Unión. [@1] Among those held was
+Divisadero, and in Santa Rosa de Lima and La Unión. [@1,4] Among those held was
 Irma del Rosario Villatoro Hernández, identified as the main distributor of
 drugs for two structures that sold crack and marijuana. [@1] The 16 were said to
 have worked as transporters, intermediaries, distributors and sellers of drugs.
-[@2]
+[@2,4]
 
 In 22 searches officers seized mobile phones, cash, an electronic scale,
-portions of marijuana and a vehicle. [@1] Mario Enrique Hernández Coca, one of
+portions of marijuana and a vehicle. [@1,4] Mario Enrique Hernández Coca, one of
 those held, was accused of using his painting-frame shop to sell marijuana. [@2]
 Diario El Mundo said the marijuana seized amounted to various smaller
 quantities. [@2] Hoy.com.sv reported that the vehicle seized in the searches
-showed traces of cocaine. [@3]
+showed traces of cocaine. [@3,4]
 
 Those arrested were to face charges of planting and cultivation, illicit
 association, illicit trafficking, and preparatory acts, proposal, conspiracy and
-criminal associations. [@1] The FGR said the investigation of the structure
+criminal associations. [@1,4] The FGR said the investigation of the structure
 began in May 2025, a period in which officers made 18 arrests in flagrante and
-documented about 453 drug transactions. [@1] Diario El Mundo reported that the
-inquiry ran from 26 May 2025 to 20 May 2026. [@2]
-
+documented about 453 drug transactions. [@1,4] Diario El Mundo reported that the
+inquiry ran from 26 May 2025 to 20 May 2026. [@2,4]
