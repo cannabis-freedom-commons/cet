@@ -1,0 +1,87 @@
+---
+code: 5M73P9
+added_at: "2026-11-30T22:46:23.545409Z"
+date: 2026-11-24
+country: my
+place: house on Jalan Bukit Wang, Kampung Manggol, Jitra
+coordinates: [6.2681, 100.4217]
+precision: locality
+type: arrest
+also: [seizure, raid]
+title: Four arrested in Jitra house raid; 3.179 kg cannabis seized
+summary: >-
+  Four men aged 43 to 67 were arrested in a police raid on a house on Jalan Bukit Wang, Kampung Manggol in Jitra, Kedah. Officers seized about 3.179 kg of suspected cannabis valued at RM9,600 and are investigating under Section 39B of the Dangerous Drugs Act 1952.
+figures:
+  arrested: 4
+  kg_seized: 3.179
+  value:
+    amount: 9600
+    currency: MYR
+details:
+  agencies: [Kubang Pasu District Police]
+  agency_types: [police]
+  products:
+    - {product: flower, kg: 3.179}
+  activity: [trafficking, possession]
+  setting: [home]
+  case_stage: investigation
+  date_precision: approximate
+  region: Kedah
+data_sources:
+  details.activity: [1]
+  details.agencies: [1]
+  details.agency_types: [1]
+  details.case_stage: [1]
+  details.products: [1]
+  details.setting: [1]
+  figures.arrested: [1]
+  figures.kg_seized: [1]
+  figures.value: [1]
+status: verified
+created_by_model: muse/muse-spark-1.3#xhigh
+submission: 78d9e1ab25727e34569c3b9d57e4a318
+tags: [jitra, kubang-pasu, kedah]
+sources:
+  - title: Geng Tok Wan tumpas, ganja lebih 3kg dirampas
+    url: https://www.sinarharian.com.my/ampArticle/806621
+    publisher: Sinar Harian
+    date: 2026-11-29
+    language: ms
+open_questions:
+  - The raid is dated Tuesday from Selasa lalu in the 29 November 2026 publication, so 24 November 2026 is inferred and no calendar date was stated.
+  - The suspects were identified only by ages 43, 51, 61 and 67, and no names were published.
+  - No charge, plea or court outcome was reported, and the case was under investigation under Section 39B.
+  - The suspected supplier was still being traced and was not identified.
+  - The whole account rests on one Sinar Harian report, and no second independent account was found.
+  - RM9,600 and the RM35,000 and RM2,500 per-kilogram prices are police estimates, not independently verified values.
+---
+
+Police detained four men aged 43, 51, 61 and 67 in a raid on a house on Jalan
+Bukit Wang, Kampung Manggol in Jitra on Tuesday. [@1] The raid was carried out
+at about 9.50 pm by officers of the Kubang Pasu District Police Narcotics Crime
+Investigation Division acting on intelligence information. [@1] All four men,
+described as members of a group known as Geng Tok Wan, tested positive for
+tetrahydrocannabinol in urine screening. [@1] The four suspects were described
+as unemployed, traders and a lorry driver. [@1] Police believe the 61-year-old
+suspect is the group's leader because he tried to flee with the drug package
+during the raid. [@1]
+
+One man in the living room tried to flee toward the back of the house when
+police identified themselves before being caught. [@1] He was carrying a
+black-red plastic package containing three taped plastic packages of compressed
+plant material suspected to be cannabis weighing 3.119 kg. [@1] In the same raid
+officers also found cannabis flower weighing 8.58 grams and another package of
+compressed suspected cannabis weighing 51.45 grams. [@1] Police put the total
+seizure at about 3.179 kg with an estimated value of RM9,600. [@1] Two other
+drug packages were found in the living room where the three other suspects had
+gathered, believed to be smoking and packing drugs. [@1]
+
+Preliminary intelligence indicated the supply came from a local dealer and was
+aimed at the market around Kubang Pasu. [@1] The case is investigated under
+Section 39B of the Dangerous Drugs Act 1952 while police trace the suspected
+supplier to complete the investigation. [@1] Police said cannabis flower has a
+higher market price than compressed cannabis, estimated at RM35,000 per kilogram
+compared with about RM2,500 per kilogram for compressed cannabis. [@1] Police
+said flower is more expensive because each plant yields only a limited quantity
+compared with leaves used for compressed cannabis. [@1]
+
