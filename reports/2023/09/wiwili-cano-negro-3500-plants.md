@@ -58,6 +58,11 @@ sources:
     publisher: El 19 Digital
     date: 2023-09-19
     language: es
+  - title: Ejército de Nicaragua realizó incautación e incineración de 3,500 plantas de marihuana
+    url: https://nuevaya.com.ni/destacadas/ejercito-de-nicaragua-realizo-incautacion-e-incineracion-de-3500-plantas-de-marihuana/
+    publisher: La Nueva Radio YA
+    date: 2023-09-19
+    language: es
 open_questions:
   - No figure for the weight of the plants or the area of the plot was published, only the count of 3,500 plants.
   - No court outcome was reported for Cristian de Jesús Poveda Tinoco after he was handed over to the authorities; TN8 said he was sent to Jinotega for prosecution.
@@ -72,13 +77,13 @@ open_questions:
 
 On 16 September 2023 soldiers of Nicaragua's 6th Regional Military Command
 seized and burned 3,500 marijuana plants in the community of Caño Negro, Wiwilí
-municipality, Jinotega department. [@1] The army said the plants were 1.5 metres
-tall and had been sown among a maize crop. [@1] During the operation troops
+municipality, Jinotega department. [@1,2] The army said the plants were 1.5 metres
+tall and had been sown among a maize crop. [@1,2] During the operation troops
 detained Nicaraguan citizen Cristian de Jesús Poveda Tinoco, 33, whom the army
-described as the person who cared for and maintained the plantation. [@1]
+described as the person who cared for and maintained the plantation. [@1,2]
 
 The army said the detainee was handed over to the corresponding authorities.
-[@1]
+[@1,2]
 
 The operation was carried out under the state strategy "Muro de Contención"
 (Containment Wall), the government's anti-drug campaign. [@1] The army said the
@@ -86,4 +91,3 @@ protective measures ordered by the Health Ministry (MINSA) against COVID-19 were
 followed during the seizure and burning. [@1] The army information note was
 dated 19 September 2023 at the headquarters of the 6th Regional Military
 Command, three days after the operation. [@1]
-
