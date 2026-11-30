@@ -64,23 +64,28 @@ sources:
     publisher: 中讯社
     date: 2026-11-29
     language: zh
+  - title: 油麻地毒品快餐車遇查斷正 警檢大麻拘客貨車司機
+    url: https://www.stheadline.com/breaking-news/3642180/%E6%B2%B9%E9%BA%BB%E5%9C%B0%E6%AF%92%E5%93%81%E5%BF%AB%E9%A4%90%E8%BB%8A%E9%81%87%E6%9F%A5%E6%96%B7%E6%AD%A3-%E8%AD%A6%E6%AA%A2%E5%A4%A7%E9%BA%BB%E6%8B%98%E5%AE%A2%E8%B2%A8%E8%BB%8A%E5%8F%B8%E6%A9%9F
+    publisher: 星島頭條
+    date: 2026-11-28
+    language: zh
 open_questions:
-  - No weight was published for the 29 boxes of suspected cannabis products.
-  - No market value for the seizure had been published.
-  - No charge beyond the arrest and detention, and no court outcome, was reported.
+    - No weight was published for the 29 boxes of suspected cannabis products.
+    - No market value for the seizure had been published.
+    - No charge beyond the arrest and detention, and no court outcome, was reported.
+    - The Sing Tao account reports 5 packs weighing about 600 grams while the earlier accounts report about 1.5 kg of cannabis flower, so the complete seized weight is unclear.
 ---
 
 Police patrolling in Yau Ma Tei stopped a van driver who was smoking at about
 8:17pm on 28 November after noticing a strong suspected cannabis smell from his
-vehicle near the Lai Cheung Road and Hau Cheung Street junction. [@1] The driver
+vehicle near the Lai Cheung Road and Hau Cheung Street junction. [@1,3] The driver
 was a 53-year-old man surnamed Yip. [@2] He was arrested on suspicion of
-trafficking in dangerous drugs and detained for investigation. [@1] The officers
+trafficking in dangerous drugs and detained for investigation. [@1,3] The officers
 belonged to the Kowloon West traffic enforcement and control group. [@2] The
 case was handed to the fourth team of the Yau Tsim criminal investigation squad
 for follow-up. [@2]
 
 Officers seized about 1.5 kilograms of suspected cannabis flower and 29 boxes of
 suspected cannabis products from the driver and his van. [@1] A sniffer dog was
-later brought in to search the van thoroughly but found nothing further. [@1]
+later brought in to search the van thoroughly but found nothing further. [@1,3]
 The total market value of the seized drugs was still being counted. [@1]
-
