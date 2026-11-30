@@ -58,6 +58,11 @@ sources:
     publisher: Daabaaru
     date: 2024-06-18
     language: fr
+  - title: 'Bénin: 43 individus interpellés pour détention et trafic de chanvre indien à Godomey'
+    url: https://beninwebtv.bj/benin-43-individus-interpelles-pour-detention-et-trafic-de-chanvre-indien-a-godomey/
+    publisher: Bénin Web TV
+    date: 2024-06-17
+    language: fr
 open_questions:
   - No weight was published for the chanvre indien seized in the ghetto; police called it a non-negligible quantity.
   - No charge, custody decision, hearing or court outcome has been reported; the Abomey-Calavi prosecutor ordered further investigation and OCERTID tests.
@@ -68,16 +73,16 @@ open_questions:
 
 Police from the Godomey arrondissement station arrested 43 people, one of them a
 woman, for possessing, using and trafficking chanvre indien, the French term for
-cannabis. [@2] The operation was carried out on 15 June 2024 by the Godomey
-arrondissement police station. [@4] Officers raided a large ghetto near the
+cannabis. [@2,5] The operation was carried out on 15 June 2024 by the Godomey
+arrondissement police station. [@4,5] Officers raided a large ghetto near the
 Hêvié Liklan junction in Godomey, in Abomey-Calavi commune, after complaints
-from residents about pickpocketing and extortion. [@2]
+from residents about pickpocketing and extortion. [@2,5]
 
 During the raid officers seized sachet liquors, a non-negligible quantity of
-chanvre indien and smoking accessories. [@3] The Abomey-Calavi prosecutor
-ordered that the investigation continue. [@2] The prosecutor also asked OCERTID,
+chanvre indien and smoking accessories. [@3,5] The Abomey-Calavi prosecutor
+ordered that the investigation continue. [@2,5] The prosecutor also asked OCERTID,
 the central anti-drug office, to test the detainees and analyse the seized
-products. [@2]
+products. [@2,5]
 
 The raid formed part of a wider operation by the Atlantique departmental police
 directorate against crime hotspots. [@3] Police described the sweep as part of
@@ -85,4 +90,3 @@ their drive against the proliferation of ghettos, the term used in Benin for
 drug-use spots. [@1] The police statement said the operation showed the
 commitment of police and local authorities to fighting drug trafficking and the
 crime that threatens residents' safety. [@2]
-
