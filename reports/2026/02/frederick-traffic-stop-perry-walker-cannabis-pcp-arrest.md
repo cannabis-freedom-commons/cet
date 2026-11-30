@@ -54,29 +54,32 @@ sources:
     url: https://www.frederickcosheriff.com/post/frederick-man-arrested-after-traffic-stop-leads-to-large-drug-seizure
     publisher: Frederick County Sheriff's Office
     date: 2026-02-20
+  - title: Jordan Perry-Walker Arrested For Drugs After MD Foot Chase
+    url: https://dailyvoice.com/article/jordan-perry-walker-arrested-for-drugs-after-md-foot-chase/
+    publisher: Daily Voice
+    date: 2026-02-20
 open_questions:
-  - The THC wax and moon rocks are counted in jars; the release gives no weight for them, so only the 70.6 grams of marijuana is in the cannabis weight.
-  - The release does not say whether the cannabis, wax or moon rocks were the product found on him or in the car.
-  - No court date, bail or charging documents are reported; no later court step was found.
-  - Two local outlets, Daily Voice and WFMD, appeared to report the same arrest but their pages could not be opened, so no second account is cited.
+    - The THC wax and moon rocks are counted in jars; the release gives no weight for them, so only the 70.6 grams of marijuana is in the cannabis weight.
+    - The release does not say whether the cannabis, wax or moon rocks were the product found on him or in the car.
+    - No court date, bail or charging documents are reported; no later court step was found.
+    - A local outlet, WFMD, appeared to report the same arrest but its page could not be opened, so no further account is cited.
 ---
 
 Frederick County sheriff's deputies stopped a car at about 2:54 a.m. on 19
 February 2026 near Taney Avenue and Homestead Avenue in Frederick, Maryland, for
-traffic violations. [@1] The driver and only occupant, Jordan Perry-Walker, 31,
+traffic violations. [@1,2] The driver and only occupant, Jordan Perry-Walker, 31,
 of Frederick, got out, refused the deputy's commands and ran; deputies caught
-him after a brief pursuit. [@1]
+him after a brief pursuit. [@1,2]
 
 Deputies found PCP and cannabis on him during the arrest. [@1] A search of the
 car produced psilocybin mushrooms. [@1] In total deputies reported seizing about
 361 grams of psychedelic mushrooms, 13.7 grams of PCP, 70.6 grams of marijuana,
 seven jars of THC wax, eight jars of marijuana moon rocks, three bottles of
-promethazine and cut OxyContin pills. [@1]
+promethazine and cut OxyContin pills. [@1,2]
 
-He was taken to the Frederick County Adult Detention Center for processing. [@1]
+He was taken to the Frederick County Adult Detention Center for processing. [@1,2]
 He was charged with misdemeanor possession of cannabis with intent to
 distribute, obstruction of law enforcement, and several felony and misdemeanor
-counts covering PCP, LSD or hallucinogens and other non-cannabis drugs. [@1]
+counts covering PCP, LSD or hallucinogens and other non-cannabis drugs. [@1,2]
 
 The sheriff's office named no other suspects and gave no court date. [@1]
-
