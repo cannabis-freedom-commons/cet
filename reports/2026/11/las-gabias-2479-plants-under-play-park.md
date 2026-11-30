@@ -97,6 +97,16 @@ media:
     media_url: https://estaticos-cdn.prensaiberica.es/clip/8bc8cbf5-7f86-40de-a73c-4abd5f8ff5c3_source-aspect-ratio_default_0_x960y360.webp
     publisher: El Periódico Mediterráneo
     caption: 'The children''s play park on the Las Gabias property beneath which the underground plantation was hidden. Photo: Guardia Civil'
+  - kind: photo
+    url: https://www.wandtv.com/2026/11/27/police-find-marijuana-farm-hidden-underneath-childrens-playground/
+    media_url: https://cloudfront-us-east-1.images.arcpublishing.com/gray/KR747CRRGFB3TMVDS6GMAUVA5Q.png
+    publisher: WAND
+    caption: 'The underground marijuana installation hidden beneath the children''s play area. Photo: Guardia Civil via CNN'
+  - kind: video
+    url: https://www.wandtv.com/2026/11/27/police-find-marijuana-farm-hidden-underneath-childrens-playground/
+    media_url: https://d1l66zlxaqpl1u.cloudfront.net/wp-gray/CNN_GUARDIA_CIVIL/20261127/6b09e519afd11240064b18e9/t_a0e4b461346d4c558e7f543c1613681e_name_IN_19FR_VERTICAL__SPAIN___CAN_2fbdba84_3ee0_4375_8e9b_811781028c2c/file_720x1280-2000.mp4
+    publisher: WAND
+    caption: CNN/Guardia Civil video of the underground marijuana farm uncovered beneath the children's playground in Spain.
 status: verified
 created_by_model: opencode-go/hy4-flash-free#high
 submission: 34caebd538fb906b9d472e4d37785847
@@ -238,13 +248,17 @@ sources:
     url: https://todaypress.tv/en/world/police-stunned-hidden-entrance-beneath-the-swings
     publisher: TodayPress.tv
     date: 2026-11-28
+  - title: Police find marijuana farm hidden underneath children's playground
+    url: https://www.wandtv.com/2026/11/27/police-find-marijuana-farm-hidden-underneath-childrens-playground/
+    publisher: WAND
+    date: 2026-11-27
 open_questions:
     - The Guardia Civil did not say whether children used the play park or were present on the property.
     - The new source rounds the seizure to nearly 2,000 plants and does not repeat the report's precise 2,479-plant total, 1,954-plant bunker count, cash or vehicle seizures.
 ---
 
 Guardia Civil officers arrested five people and kept three others under
-investigation. [@1,4,5,6,8,10,11,12,13,14,19,20,22,23,24,25,26,27] The find was in Las Gabias, near Granada, where officers
+investigation. [@1,4,5,6,8,10,11,12,13,14,19,20,22,23,24,25,26,27,29] The find was in Las Gabias, near Granada, where officers
 uncovered a sophisticated underground structure for growing and processing
 marijuana, concealed beneath a children's play park. [@1,5,6,8,10,14,16,19,20,21,22,23,24,25,26,27,28] The alleged head of
 the organisation was remanded in custody. [@1,6,7,8,12,13,15,17,19,20,21,22,23,25] The operation was named
@@ -258,11 +272,11 @@ a small mat, while the rest of the ground was covered with decorative white
 stone. [@1,6,7,10,11,13,15,19,21,22,23,25] Beneath the turf a hydraulic folding gate opened onto a ramp
 allowing vehicles into a bunker of about 180 square metres and five metres high.
 [@1,6,8,10,12,13,14,16,19,21,22,23,25,27] Two rooms inside held 1,954 cannabis plants and were equipped with
-lighting, ventilation and climate control. [@1,4,6,8,10,11,12,13,14,15,19,20,22,25,26,27,28] The Guardia Civil described it
+lighting, ventilation and climate control. [@1,4,6,8,10,11,12,13,14,15,19,20,22,25,26,27,28,29] The Guardia Civil described it
 as the largest and most sophisticated illegal growing bunker found to date in
 Granada province. [@1,6,7,8,10,12,13,14,15,18,19,20,22,23,25] Across the searches officers seized 2,479 marijuana
 plants from three plantations, two cars, two vans, a caravan, a trailer, a stun
-gun and 22,970 euros in banknotes. [@1,4,5,6,7,8,11,13,14,15,17,19,20,22,25,26] They also sealed a commercial grow shop
+gun and 22,970 euros in banknotes. [@1,4,5,6,7,8,11,13,14,15,17,19,20,22,25,26,29] They also sealed a commercial grow shop
 whose value investigators put at several million euros. [@1,6,7,8,11,13,14,15,19,22,25] A power tower
 supplied the plantation through an illegal grid connection whose load equalled
 the consumption of about 100 homes. [@1,6,7,8,10,13,15,20,22,25,26,27,28]
