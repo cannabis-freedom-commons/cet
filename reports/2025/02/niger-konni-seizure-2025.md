@@ -44,6 +44,11 @@ sources:
     publisher: L-Frii
     url: >-
       https://yop.l-frii.com/niger-saisie-exceptionnelle-de-80-briques-de-drogue-dun-poids-total-de-72325-kg/
+  - title: 'Lutte contre le trafic de drogue : 72,325 kg de cannabis saisis à Konni et trois individus interpellés'
+    url: https://www.actuniger.com/faits-divers/lutte-contre-le-trafic-de-drogue-72-325-kg-de-cannabis-saisis-a-konni-et-trois-individus-interpelles.html
+    publisher: ActuNiger
+    date: 2025-02-28
+    language: fr
 ---
 
-The Konni unit of the anti-drug office OCRTIS found 80 bricks of cannabis weighing 72.325 kg in sacks of peanuts at the Tchérassa checkpoint. [@1] The load had come from Kalmalo in Nigeria and was bound for Dan Issa and Maradi. [@1] Three people were arrested for international trafficking of high-risk drugs. [@1]
+The Konni unit of the anti-drug office OCRTIS found 80 bricks of cannabis weighing 72.325 kg in sacks of peanuts at the Tchérassa checkpoint. [@1,2] The operation was carried out jointly with the Konni departmental directorate of the National Police. [@2] The load had come from Kalmalo in Nigeria and was bound for Dan Issa and Maradi. [@1,2] Three people were arrested for international trafficking of high-risk drugs. [@1,2] The seized drugs and the suspects were presented to administrative, judicial and customary authorities and the press at the Konni police directorate on 27 February. [@2] Two of the three people arrested were Niger nationals and the third was Nigerian. [@2]
