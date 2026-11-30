@@ -120,17 +120,32 @@ sources:
     url: https://www.abs-cbn.com/news/nation/2026/11/26/customs-intercepts-p369-m-worth-of-marijuana-at-naia-0108
     publisher: ABS-CBN News
     date: 2026-11-26
+  - title: BOC chief inspects P661M worth of illegal drugs
+    url: https://portcalls.com/boc-chief-inspects-p661m-worth-of-illegal-drugs/
+    publisher: PortCalls Asia
+    date: 2026-11-28
+  - title: Customs seizes P661 million in illegal drugs at NAIA
+    url: https://factsonly.ph/2026/11/27/customs-seizes-p661-million-in-illegal-drugs-at-naia/
+    publisher: factsonly.ph
+    date: 2026-11-27
+  - title: Bureau of Customs seizes P661M worth of marijuana, shabu
+    url: https://www.gmanetwork.com/news/topstories/nation/1010982/bureau-of-customs-seize-p661m-worth-of-marijuana-shabu/story/
+    publisher: GMA News Online
+    date: 2026-11-27
 open_questions:
     - No arrests or charges were reported, and neither the shipper nor the consignees in Bulacan and Caloocan City were named.
     - The accounts reproduce official statements from the Bureau of Customs and PDEA rather than independent reporting; no independent second source was located.
     - The value was given as P369.44 million in the original account and P369.43 million in the Philstar and Philippine News Agency accounts, and the weight as 307.866 kilograms versus over 307 kilos.
+    - One account gives the Caloocan-bound shipment as 484 kilograms while other accounts give 253.484 kilograms; this report uses 253.484 kilograms.
+    - 'Left out, as its quotation was not found in PortCalls Asia: Customs Commissioner Charlito Martin Mendoza inspected the drugs at a warehouse in Pasay City on 27 November 2026.'
+    - 'Left out, as its quotation was not found in PortCalls Asia: He was joined at the inspection by PDEA Director Derrick Arnold Carreon and representatives of other partner agencies.'
 ---
 
 The Bureau of Customs–Ninoy Aquino International Airport (BOC-NAIA) seized
 307.866 kilograms of high-grade marijuana, known as kush, from two shipments
-from Thailand on 23 November 2026. [@1,2,3,4,5,6,9] Customs valued the seized marijuana at
-an estimated 369.44 million pesos. [@1,2,3,5,9] Customs Commissioner Charlito Martin Mendoza inspected the drugs at a warehouse in Pasay City on 27 November 2026. [@7] Both shipments were bound for consignees
-in Bulacan and Caloocan City. [@1,3,4,5,9] The Bulacan-bound shipment held 54.382 kg of kush worth an estimated 65.26 million pesos, and the Caloocan-bound shipment held 253.484 kg worth an estimated 304.18 million pesos. [@8] PDEA chief Isagani Nerez did not disclose the identities of the two consignees, who are being investigated for drug importation. [@2]
+from Thailand on 23 November 2026. [@1,2,3,4,5,6,9,10] Customs valued the seized marijuana at
+an estimated 369.44 million pesos. [@1,2,3,5,9,10] Customs Commissioner Charlito Martin Mendoza inspected the drugs at a warehouse in Pasay City on 27 November 2026. [@7] Both shipments were bound for consignees
+in Bulacan and Caloocan City. [@1,3,4,5,9,11] The Bulacan-bound shipment held 54.382 kg of kush worth an estimated 65.26 million pesos, and the Caloocan-bound shipment held 253.484 kg worth an estimated 304.18 million pesos. [@8] PDEA chief Isagani Nerez did not disclose the identities of the two consignees, who are being investigated for drug importation. [@2]
 
 BOC-NAIA District Collector Yasmin Mapa reported to Customs Commissioner
 Charlito Martin Mendoza that personnel flagged both shipments based on
@@ -139,4 +154,4 @@ revealed suspicious images, after which the Philippine Drug Enforcement Agency
 (PDEA) conducted a K9 inspection of the shipments. [@1,3,5,9] The drugs originated from Thailand and were found during an interdiction operation using narcotics detection dogs at the Pair-Pags Center, a commercial and logistics hub at the airport. [@2] During the physical
 examination, Customs personnel found kush in 164 boxes. [@1,3,5,9] The cargo
 declarations listed truck side mirrors and assorted children's plastic toys.
-[@1,2,3,4,5,9] The two cannabis shipments were among six inbound shipments examined at the warehouse; the others carried methamphetamine and acetylcodeine. [@6] The seized drug evidence was to be submitted to the PDEA Laboratory Service for forensic examination. [@4] Customs Commissioner Mendoza said the bureau would continue its case buildup and file charges against those responsible. [@6]
+[@1,2,3,4,5,9] The two cannabis shipments were among six inbound shipments examined at the warehouse; the others carried methamphetamine and acetylcodeine. [@6,12] A separate shipment from Canada yielded one gram of acetylcodeine valued at 1,508 pesos. [@10] The three shabu shipments comprised 39.418 kilograms from Kenya and 2.630 kilograms and 0.836 kilograms from Malaysia. [@10] The seized drug evidence was to be submitted to the PDEA Laboratory Service for forensic examination. [@4] Customs Commissioner Mendoza said the bureau would continue its case buildup and file charges against those responsible. [@6]
