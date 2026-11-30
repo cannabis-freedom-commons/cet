@@ -51,20 +51,25 @@ sources:
     publisher: Terra
     date: 2026-11-24
     language: pt
+  - title: Mais de 70 quilos de maconha são apreendidos após perseguição policial em Passo Fundo
+    url: https://gauchazh.clicrbs.com.br/passo-fundo/seguranca/noticia/2026/11/mais-de-70-quilos-de-maconha-sao-apreendidos-apos-perseguicao-policial-em-passo-fundo-cmwul6xqb00gt016ml5w3q83j.html
+    publisher: GZH
+    date: 2026-11-24
+    language: pt
 ---
 
 Federal Highway Police officers ordered the driver of a Volkswagen Polo with
 Chapeco plates to stop on ERS 324 near the junction with BR 285 in Passo Fundo.
-[@1,2] The driver disobeyed the order and fled at high speed toward Marau. [@1,2]
+[@1,2,3] The driver disobeyed the order and fled at high speed toward Marau. [@1,2,3]
 After being followed for a few kilometres, the man abandoned the vehicle at an
-access to a crop field beside the highway and fled on foot. [@1,2] Officers
+access to a crop field beside the highway and fled on foot. [@1,2,3] Officers
 carried out searches in the area with support from the Brigada Militar but did
-not locate the suspect. [@1,2]
+not locate the suspect. [@1,2,3]
 
 The drug was being transported in a car that fled a police approach. [@1] The
 Federal Highway Police seized 70.8 kg of maconha in Passo Fundo in the early
-hours of Tuesday. [@1,2] Officers found the drug as several marijuana tablets in
-the car's trunk during the vehicle inspection. [@1,2]
+hours of Tuesday. [@1,2,3] Officers found the drug as several marijuana tablets in
+the car's trunk during the vehicle inspection. [@1,2,3]
 
 The vehicle and the drug were seized and taken to the Civil Police in Passo
-Fundo for registration and continued investigation. [@1,2]
+Fundo for registration and continued investigation. [@1,2,3]
