@@ -12,27 +12,27 @@ title: Nine arrested after BSF attacked during ganja seizure in Tripura
 summary: >-
   Tripura police arrested nine people after a mob attacked BSF personnel at Ashabari village in Sepahijala district, injuring three troopers. Police said the clash followed a BSF anti-smuggling action in which personnel recovered packets of ganja.
 figures:
-    arrested: 18
+    arrested: 24
 details:
-  activity: [smuggling]
-  agencies: [in-bsf]
-  agency_types: [border-guard]
-  case_stage: investigation
-  date_precision: exact
-  force: [physical]
-  products:
-    - {product: flower}
-  setting: [border, home]
+    activity: [smuggling]
+    agencies: [in-bsf]
+    agency_types: [border-guard]
+    case_stage: investigation
+    date_precision: exact
+    force: [physical]
+    products:
+        - {product: flower}
+    setting: [border, home]
 data_sources:
-    details.activity: [2, 4, 1, 5, 3, 6]
-    details.agencies: [1, 3, 4, 5]
-    details.agency_types: [1, 3, 4, 5]
-    details.case_stage: [2, 4, 5]
+    details.activity: [15]
+    details.agencies: [15]
+    details.agency_types: [15]
+    details.case_stage: [15]
     details.date_precision: [2, 4, 5]
-    details.force: [2, 4, 1, 5, 3]
-    details.products: [1, 3, 4]
-    details.setting: [5, 1, 3, 4, 2]
-    figures.arrested: [7]
+    details.force: [15]
+    details.products: [15]
+    details.setting: [16, 15]
+    figures.arrested: [15]
 status: verified
 created_by_model: opencode-go/muse-spark-1.3-contributor#xhigh
 submission: 39d81fccd51892dea10d0d03fcfcdda5
@@ -95,32 +95,30 @@ sources:
     url: https://theprint.in/india/tripura-cops-arrest-8-from-border-village-after-bsf-jawans-attacked-with-iron-rods-bamboo-sticks/3088992/
     publisher: ThePrint
     date: 2026-11-03
+  - title: Tripura intensifies crackdown on border encroachments after BSF attack; 24 held, over 50 illegal structures removed
+    url: https://neherald.com/tripura/tripura-intensifies-crackdown-on-border-encroachments-after-bsf-attack-24-held-over-50-illegal-structures-removed
+    publisher: Northeast Herald
+    date: 2026-11-29
+  - title: Tripura Clears 50 Illegal Structures After Assault on BSF Personnel; 24 Arrested
+    url: https://enewstime.in/tripura-news/border-encroachments-tripura-50-illegal-structures-cleared-bsf-111112.html
+    publisher: ENewsTime
+    date: 2026-11-29
+  - title: 'Tripura: Over 50 encroachments cleared after attack on BSF personnel; 24 arrested'
+    url: https://tennews.in/tripura-over-50-encroachments-cleared-after-attack-on-bsf-personnel-24-arrested/
+    publisher: tennews.in
+    date: 2026-11-29
 open_questions:
-  - No weight, packet count or value for the recovered ganja was published, so no cannabis quantity can be recorded.
-  - The sources give no calendar date for the attack; Monday before the 3 November publications is used as 2 November 2026.
-  - The chief minister first reported eight arrests in the morning, while the district police chief later reported nine after an overnight operation; the report uses nine.
-  - Only the New Indian Express account names the recovered substance as ganja; the corroborating ANI account describes smuggling and illegal goods without naming cannabis.
-  - No court outcome beyond the planned production in court on 3 November was reported.
-  - 'Left out, as its quotation was not found in ANI: The assault took place on Monday morning in the Ashabari area under Boxanagar.'
-  - This source gives no weight, packet count or value for the recovered ganja, so no cannabis quantity can be recorded from it.
-  - The new account reports ten arrests out of 19 named accused, while the report records nine, so whether a tenth arrest occurred after the earlier publications remains unclear.
-  - The new account describes the injured as three jawans including the company commander and is summarised as the commander plus three jawans, so the exact number of injured personnel remains unclear.
-  - The new account says a pump-action gun was snatched, while the report says firearms were allegedly attempted to be snatched, so whether a weapon was taken or only an attempt occurred remains unclear.
-  - The eight new arrests are dated to Thursday night and early Friday morning, so the incident date is set to the 6 November publication date of this stage.
-  - The article does not say how many of the 18 arrested face the NDPS Act charge specifically, or whether any ganja was recovered in the BSF interception.
-  - No court outcome for the eight new arrests was reported beyond production before a Sepahijala court.
-  - No weight, packet count or value for the ganja the BSF intercepted on 2 November was published.
-  - The article identifies no specific NDPS Act section and reports no court outcome for the newly arrested woman.
-  - The article says the search parties also aim to seize contraband, but does not say whether any cannabis was found in the 7 November searches.
-  - This account puts the total at 21 accused, four of them women, while the report records 19 after the 7 November arrest of one woman, so the exact number held on that date differs between sources.
-  - The report says the 2 November interception recovered ganja, while this account describes the BSF stopping ganja smugglers without stating that any cannabis was seized in the interception.
-  - The page does not say whether the two main accused detained by the BSF on 7 November are counted inside the stated total of 21 arrested, or held separately.
-  - No weight, packet count or value for the ganja the BSF intercepted on 2 November is published.
-  - No charge under a specific section and no court outcome for the two newly detained main accused is reported.
-  - The article credits the story to IANS and reproduces the same police account as other outlets, so it is not independent reporting.
-  - The account gives the woman's remand until 13 November but no outcome for the other newly arrested accused beyond being handed to Kalamchaura police station.
-  - The report names a villager, Hefzur Rahman, as the person whose alleged beating by BSF personnel villagers say triggered the protest; the BSF and police accounts in other sources describe the sequence differently.
-  - The page's later passages beyond the captured text, including the FIR account of the attack and the claim about ganja smuggling, were not available for checking, so they are not recorded here.
+    - No weight, packet count or value was published for the ganja linked to the 2 November interception, so no cannabis quantity can be recorded.
+    - Published arrest totals differ across stages of the same case, rising from 8 or 9 to 18, 21 and now 24, without a full breakdown of who the latest additional arrests cover.
+    - No court outcome beyond remand and judicial custody has been reported for any of the arrested people.
+    - The specific NDPS Act sections invoked were not reported.
+    - Accounts differ on how many BSF personnel were injured and how seriously, with reports of three troopers, a commander plus three, and at least four including a commander with two seriously hurt.
+    - Accounts differ on what triggered the clash, with police describing an anti-smuggling interception and residents describing the beating and removal of a villager.
+    - Whether any additional ganja or other contraband was recovered in the later searches was not reported.
+    - No exact total for the cleared encroachments beyond more than 50 was published.
+    - No calendar date was published for the Saturday demolition drive.
+    - Whether the demolished structures belonged to people accused in the attack or to other occupants was not reported.
+    - What will follow from the further eviction notices already served was not reported.
 ---
 
 Tripura police arrested a growing number of people over an attack on Border Security Force (BSF)
@@ -155,12 +153,12 @@ arrested on Thursday night and early Friday, taking the total to 18 including th
 On 7 November a woman, Hasina Khatun, was arrested at Kalapania after being identified from video
 footage and was remanded to police custody until 13 November, taking the number held to 19.
 [@8,10,12] The same day police said three more, including a woman, had been arrested, bringing the
-total to 21, four of them women. [@9,12] Two of the main accused, named as Rabiul Hossain and Mahabul
+total to 21, four of them women. [@9,12] Police have now arrested 24 people, including five women, in connection with the incident and all 24 have been remanded to judicial custody. [@14] Two of the main accused, named as Rabiul Hossain and Mahabul
 Hossain, were detained by the BSF and handed to Kalamchaura police station; footage purportedly shows
 Rabiul snatching a service rifle and Mahabul beating troopers with a stick. [@9,11,12] The accused were
 booked under the Narcotic Drugs and Psychotropic Substances Act, the Bharatiya Nyaya Sanhita and the
 Prevention of Damage to Public Property Act. [@6,7,9] Police and the BSF were searching homes and shops
-for the rest of the accused and for contraband. [@8,10]
+for the rest of the accused and for contraband. [@8,10] In the latest Saturday drive at Boxanagar, a joint team demolished five houses and two shops built on encroached BSF land and two more houses built on forest land. [@16] The authorities have cleared more than 50 encroachments from border areas of Sonamura and Bishalgarh following the 2 November assault on BSF personnel at Ashabari village. [@15]
 
 ## Response
 
