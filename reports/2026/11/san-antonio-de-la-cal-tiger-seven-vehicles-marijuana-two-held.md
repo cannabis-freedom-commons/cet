@@ -50,6 +50,11 @@ sources:
     publisher: Azteca Laguna
     date: 2026-11-28
     language: es
+  - title: Aseguran tigre, ave exótica, siete vehículos y marihuana en operativo de Fiscalía de Oaxaca en San Antonio de la Cal
+    url: https://tiempodigital.mx/aseguran-tigre-ave-exotica-siete-vehiculos-y-marihuana-en-operativo-de-fiscalia-de-oaxaca-en-san-antonio-de-la-cal/
+    publisher: Tiempo Digital MX
+    date: 2026-11-27
+    language: es
 open_questions:
     - No weight was published for the three bags of suspected marijuana, so no cannabis kilograms are recorded.
     - The exact species of the exotic bird was pending specialist confirmation and no further detail on the tiger was given.
@@ -60,19 +65,19 @@ open_questions:
 
 Two men were detained at the scene. [@1,2] The Oaxaca State Prosecutor's Office
 intervened on 27 November 2026 in a house in the municipality of San Antonio de
-la Cal. [@1] The house stands between calles Sauces y Pinos. [@1,2] The two
+la Cal. [@1,3] The house stands between calles Sauces y Pinos. [@1,2,3] The two
 detainees, preliminarily identified as J. M. H. R., aged 29, and M. D. S. M.,
 aged 42, were placed at the disposal of the competent authority to verify their
-identity and determine their legal situation. [@1] The operation was led by the
+identity and determine their legal situation. [@1,3] The operation was led by the
 Vicefiscalía Regional de Valles Centrales with support from the Defence
-Ministry, the National Guard, the Navy and the State Police. [@1]
+Ministry, the National Guard, the Navy and the State Police. [@1,3]
 
 Inside the site the authorities found a tiger held in custody and an exotic bird
-whose exact species awaited specialist confirmation. [@1,2] Authorities said the social-media versions speculating that the feline had consumed human flesh were so far uncorroborated and that the investigation remained open on the basis of the findings collected at the scene. [@2] Officers secured seven
+whose exact species awaited specialist confirmation. [@1,2,3] Authorities said the social-media versions speculating that the feline had consumed human flesh were so far uncorroborated and that the investigation remained open on the basis of the findings collected at the scene. [@2] Officers secured seven
 vehicles inside the property: three cars, a white Chevrolet, a silver-grey Ford
-Escape and a wine-coloured Nissan, and four motorcycles, two of them BMW. [@1,2]
+Escape and a wine-coloured Nissan, and four motorcycles, two of them BMW. [@1,2,3]
 Officers also found three bags of dry herb with marijuana characteristics, which
-were packed and sent for official weighing and expert analysis. [@1,2] The
+were packed and sent for official weighing and expert analysis. [@1,2,3] The
 property was secured as part of the ongoing proceedings. [@1]
 
 The prosecutor's office said it will formally notify the competent local and
