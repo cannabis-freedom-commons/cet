@@ -43,22 +43,26 @@ sources:
     publisher: صحيفة عاجل
     date: 2026-11-28
     language: ar
+  - title: إلقاء القبض على مخالف إثيوبي يروج الحشيش والأقراص الطبية بالمدينة المنورة
+    url: https://alsaudi.news/local/2911/130316/
+    publisher: السعودية الإخبارية
+    date: 2026-11-29
+    language: ar
 open_questions:
-  - No separate date for the arrest was given; 28 November 2026 is the publication date and is used as the incident date.
-  - No quantity of hashish or count of regulated tablets was reported.
-  - The arrested man was identified only as an Ethiopian border-security violator, with no name, age or residency details reported.
-  - No charge, court date or outcome was reported; the case stood at referral to the competent authority.
-  - The whole account rests on one outlet's brief rewrite of a police statement, with no second report found.
+    - No separate date for the arrest was given; 28 November 2026 is the publication date and is used as the incident date.
+    - No quantity of hashish or count of regulated tablets was reported.
+    - The arrested man was identified only as an Ethiopian border-security violator, with no name, age or residency details reported.
+    - No charge, court date or outcome was reported; the case stood at referral to the competent authority.
 ---
 
 Officers of the Special Tasks and Duties Force of Medina Region Police arrested
 an Ethiopian national described as a violator of the border-security system in
-the Medina region. [@1,2] He was accused of promoting hashish, a cannabis resin,
-together with tablets subject to medical circulation controls. [@1,2]
+the Medina region. [@1,2,3] He was accused of promoting hashish, a cannabis resin,
+together with tablets subject to medical circulation controls. [@1,2,3]
 
 Officers said they stopped the suspect and completed the statutory procedures
 against him. [@1] He was then referred to the competent authority to complete
-the investigation. [@1] The announcement describes a single suspect and gives no
+the investigation. [@1,3] The announcement describes a single suspect and gives no
 quantity of hashish, no count of tablets and no arrest location beyond the
 Medina region. [@1]
 
