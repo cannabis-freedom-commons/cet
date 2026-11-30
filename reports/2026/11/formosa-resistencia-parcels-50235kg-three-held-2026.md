@@ -57,6 +57,11 @@ sources:
     publisher: Diario Exprés
     date: 2026-11-28
     language: es
+  - title: 'Encomiendas locas: incautan más de 50 kilos de droga con destino a Resistencia'
+    url: https://facundoquiroga.com/encomiendas-locas-incautan-mas-de-50-kilos-de-droga-con-destino-a-resistencia/
+    publisher: Facundo Quiroga
+    date: 2026-11-28
+    language: es
 media:
   - kind: photo
     url: https://www.elonce.com/policiales/incautaron-mas-de-50-kilos-de-marihuana-y-detuvieron-a-tres-personas.htm
@@ -66,20 +71,20 @@ media:
 ---
 
 Two men were detained when they arrived at the Resistencia branch of the parcel
-company to collect the drug parcels. [@1,2,3] Officers then carried out simultaneous
+company to collect the drug parcels. [@1,2,3,4] Officers then carried out simultaneous
 raids on the sender's and recipient's homes in Formosa city and Resistencia,
-Chaco. [@1,2] Officers detained a third man allegedly involved in the manoeuvre
-during those raids. [@1,3]
+Chaco. [@1,2,4] Officers detained a third man allegedly involved in the manoeuvre
+during those raids. [@1,3,4]
 
 Officers checking the cargo with a detector-dog team found packages with plant
 material in two parcels, and a primary field test was positive for cannabis
-sativa marijuana. [@1] The haul weighed 50 kilos 235 grams. [@1,2,3] The parcels had
-been sent from Formosa capital for delivery in Resistencia, Chaco. [@1,2,3] Officers
-also seized a vehicle, telephone devices and other items of interest. [@1,2]
+sativa marijuana. [@1] The haul weighed 50 kilos 235 grams. [@1,2,3,4] The parcels had
+been sent from Formosa capital for delivery in Resistencia, Chaco. [@1,2,3,4] Officers
+also seized a vehicle, telephone devices and other items of interest. [@1,2,4]
 
 In the early hours of 21 November, Tatane Section officers of Reinforced
 Squadron 15 Bajo Paraguay stopped a private parcel transport for inspection on
-Provincial Route 1 at kilometre 12. [@1,3] The Formosa prosecutor ordered the drug
+Provincial Route 1 at kilometre 12. [@1,3,4] The Formosa prosecutor ordered the drug
 seized and tasked the Formosa complex-crimes investigations unit, supported by
 Squadron 51 Fontana and Chaco criminal intelligence. [@1] Technical units then
 mounted a controlled-delivery operation to identify those involved. [@1]
