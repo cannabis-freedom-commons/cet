@@ -51,6 +51,11 @@ media:
     media_url: https://kallxo.com/wp-content/uploads/2026/11/Marihuana.png
     publisher: Kallxo.com
     caption: 'Marijuana that Kallxo.com captions as the marijuana seized in the case. Photo: Kallxo.com'
+  - kind: video
+    url: https://indeksonline.net/pamje-ekskluzive-momenti-kur-vetura-e-policise-se-kosoves-i-vihet-nga-pas-audi-se-me-narkotike/
+    media_url: https://www.facebook.com/reel/1175338421687678/
+    publisher: Indeksonline.net
+    caption: Indeksonline's exclusive video showing the Audi followed by a Kosovo Police car during the Doganaj-Kaçanik operation.
 status: verified
 created_by_model: swancloud/deepseek-v4.1-flash-1017#max
 submission: 8c3221baf3a4802bd00479ce07a9d341
@@ -89,24 +94,39 @@ sources:
     publisher: Indeksonline
     date: 2026-11-27
     language: de
+  - title: 136 kilogramë marihuanë sekuestrohen në Kaçanik, ky është polici që dyshohet se është përfshirë në rast
+    url: https://indeksonline.net/136-kilograme-marihuane-sekuestrohen-ne-kacanik-ky-eshte-polici-qe-dyshohet-se-eshte-perfshire-ne-rast/
+    publisher: Indeksonline.net
+    date: 2026-11-27
+    language: sq
+  - title: 'Pamje ekskluzive: Momenti kur vetura e Policisë së Kosovës i vihet nga pas Audi-së me narkotikë'
+    url: https://indeksonline.net/pamje-ekskluzive-momenti-kur-vetura-e-policise-se-kosoves-i-vihet-nga-pas-audi-se-me-narkotike/
+    publisher: Indeksonline.net
+    date: 2026-11-27
+    language: sq
+  - title: 'Weitere Beispiele: Momente, in denen Sie sich an die Polizei und die Polizei wenden müssen, um im Kosovo zu bleiben und keine Drogen zu nehmen – Indeksonline. Net'
+    url: https://indeksonline.net/de/Sie-m%C3%BCssen-sich-die-Zeit-nehmen--um-sich-zu-vergewissern-und-die-Kosovo-Albaner-zu-polizeilich-zu-%C3%BCberwachen/
+    publisher: Indeksonline.net
+    date: 2026-11-27
+    language: de
 open_questions:
-  - The 136 kilograms were described as suspected marijuana; no laboratory confirmation was reported.
-  - No official estimate of the value of the 136 kilograms was published.
-  - The role and identity of the police officer suspected of involvement were not disclosed.
-  - The condition of the two people injured in the traffic accident was not reported.
-  - The case was at the investigation stage; no indictment or trial date was reported.
-  - The fourth suspect remained at large and no further details about him were published.
-  - 'Left out, as its quotation was not found in Kallxo.com: T.E. drove the Audi A6 in which the marijuana was found.'
-  - One new account says the operation was carried out on Thursday while dated 27 November 2026, a Friday used in the report.
+    - The 136 kilograms were described as suspected marijuana; no laboratory confirmation was reported.
+    - No official estimate of the value of the 136 kilograms was published.
+    - IndeksOnline names the suspected police officer as Abdullah Shala, but his role in the case and official confirmation were not reported.
+    - The condition of the two people injured in the traffic accident was not reported.
+    - The case was at the investigation stage; no indictment or trial date was reported.
+    - The fourth suspect remained at large and no further details about him were published.
+    - '''Left out, as its quotation was not found in Kallxo.com: T.E. drove the Audi A6 in which the marijuana was found.'''
+    - One new account says the operation was carried out on Thursday while dated 27 November 2026, a Friday used in the report.
 ---
 
 Kosovo police found and seized about 136 kilograms of suspected marijuana on the
 Arbën Xhaferi highway near the Doganaj exit in Kaçanik on Friday 27 November
-2026. [@2,4,7] The operation was part of a tactical plan codenamed “Border 2” run by the Directorate for the Investigation of Drug Trafficking with the Ferizaj prosecution. [@6,7] Three suspects were detained for 48 hours on the state prosecutor's
+2026. [@2,4,7,8,10] The operation was part of a tactical plan codenamed “Border 2” run by the Directorate for the Investigation of Drug Trafficking with the Ferizaj prosecution. [@6,7] Three suspects were detained for 48 hours on the state prosecutor's
 order on suspicion of unauthorised purchase, possession, distribution and sale
-of narcotics, psychotropic substances and analogues. [@1,6,7] A fourth suspect is at
+of narcotics, psychotropic substances and analogues. [@1,6,7,9] A fourth suspect is at
 large, and the prosecution said a police officer was also suspected of
-involvement. [@1,5,6]
+involvement. [@1,5,6] IndeksOnline identifies the police officer suspected of involvement in the case as Abdullah Shala. [@8]
 
 The Basic Court in Ferizaj ordered one month of pre-trial detention for the
 three on 28 November. [@3] The court identified them only as A.N., T.E. and A.C.
