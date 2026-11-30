@@ -62,6 +62,11 @@ sources:
     publisher: Globovisión
     date: 2022-12-11
     language: es
+  - title: Une tonne et demie de cannabis saisie en mer des Caraïbes
+    url: https://www.martinique.franceantilles.fr/actualite/faitsdivers/une-tonne-et-demie-de-cannabis-saisie-en-mer-des-caraibes-914925.php
+    publisher: France-Antilles Martinique
+    date: 2022-12-14
+    language: fr
 media:
   - kind: photo
     url: https://www.martinique.franceantilles.fr/actualite/faitsdivers/une-tonne-et-demie-de-cannabis-saisie-en-mer-des-caraibes-914727.php
@@ -91,8 +96,8 @@ media:
 ---
 
 The French Navy vessel Ventôse crew seized 1.5 tons of cannabis from a
-suspicious vessel in the Caribbean sea. [@1,4,5,6] The Forces Armées Aux Antilles
-Facebook page said the seizure occurred on December 7, 2022. [@1] The French
+suspicious vessel in the Caribbean sea. [@1,4,5,6,7] The Forces Armées Aux Antilles
+Facebook page said the seizure occurred on December 7, 2022. [@1,7] The French
 authorities handed the 11-member crew, the vessel, and the drugs over to
 Venezuelan law enforcement officials. [@1,5,6] The Venezuelan-flagged fishing boat
 El Lirico, registration ARSH-PE-0357, was intercepted 100 nautical miles inside
