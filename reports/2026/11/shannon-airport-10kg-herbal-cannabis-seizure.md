@@ -62,6 +62,10 @@ sources:
     url: https://www.limerickpost.ie/2026/11/27/shipment-of-cannabis-from-usa-seized-at-shannon-airport/
     publisher: Limerick Post
     date: 2026-11-27
+  - title: Cannabis worth €14,000 seized at Shannon airport
+    url: https://www.limerickpost.ie/2026/11/28/cannabis-worth-e14000-seized-at-shannon-airport/
+    publisher: Limerick Post
+    date: 2026-11-28
 open_questions:
   - No arrests, charges or suspects were reported after the seizure.
   - Revenue's €140,000 valuation is its own estimate, not an independently verified price.
@@ -70,14 +74,14 @@ open_questions:
 ---
 
 Revenue officers at Shannon Airport seized 10 kg of herbal cannabis from a
-shipment on Friday 27 November 2026. [@1] The seizure was the result of routine
+shipment on Friday 27 November 2026. [@1,5] The seizure was the result of routine
 operations, and Revenue colleagues based in Galway assisted. [@1] The Limerick
 Post reported that Revenue Customs officers and Gardaí seized the shipment. [@4]
 Revenue described the drugs as illicit. [@1]
 
-Revenue estimated the value of the herbal cannabis at €140,000. [@1] The
+Revenue estimated the value of the herbal cannabis at €140,000. [@1,5] The
 shipment originated in the United States and was destined for an address in the
-west of Ireland. [@1]
+west of Ireland. [@1,5]
 
 Revenue said investigations were ongoing. [@2] Revenue said the seizure was part
 of its ongoing operations targeting the importation of illegal drugs. [@1]
@@ -87,4 +91,3 @@ smuggling to contact it in confidence on 1800 295 295. [@1]
 Clare FM reported that it was the second such seizure at Shannon Airport within
 a week, after 26 kg of herbal cannabis worth €364,000 was seized on 20 November
 2026. [@3]
-
