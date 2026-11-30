@@ -71,6 +71,11 @@ sources:
     publisher: RCI
     date: 2026-01-26
     language: fr
+  - title: Saisie en mer aux Antilles, plus de 100 kg de cigarettes et du cannabis interceptés près de la Martinique
+    url: https://www.zayactu.org/martinique/saisie-en-mer-aux-antilles-plus-de-100-kg-de-cigarettes-et-du-cannabis-interceptes-pres-de-la-martinique
+    publisher: ZayActu
+    date: 2026-02-06
+    language: fr
 open_questions:
     - The accounts place the interception on the evening of 25 January 2026 but do not say how far offshore it happened.
     - Whether the three people held in customs detention were charged, and any court outcome, were not reported.
@@ -83,18 +88,18 @@ open_questions:
 
 French customs coastguard officers, backed by the French armed forces in the
 Antilles, stopped a speedboat on 25 January 2026 close to the Martinique coast.
-[@1,4] The customs coastguard intercepted a boat at sea off Les Anses d'Arlet with 5 kilos of cannabis herb aboard. [@5] The boat had set out from Saint Lucia and was heading for Martinique when
-it was boarded close to the French coast. [@2]
+[@1,4,6] The customs coastguard intercepted a boat at sea off Les Anses d'Arlet with 5 kilos of cannabis herb aboard. [@5] The boat had set out from Saint Lucia and was heading for Martinique when
+it was boarded close to the French coast. [@2,6]
 
 Escorted ashore and searched together with land-based customs officers, the boat
-was found carrying cartons of cigarettes hidden in plastic bags. [@1,4] The
+was found carrying cartons of cigarettes hidden in plastic bags. [@1,4,6] The
 cartons held more than 500 cartons of cigarettes weighing a total of 105.8 kg, a
-tobacco seizure that falls outside the tracker's cannabis scope. [@3]
+tobacco seizure that falls outside the tracker's cannabis scope. [@3,6]
 
 More than 5 kg of cannabis herb was also found hidden in the passengers'
-luggage. [@1,4] Three people were placed in customs detention while the investigation continued. [@5] France-Antilles also reported five kilos of cannabis herb found
+luggage. [@1,4,6] Three people were placed in customs detention while the investigation continued. [@5] France-Antilles also reported five kilos of cannabis herb found
 hidden in the luggage on board. [@3] The investigation was handed to the
-territorial directorate of the national police. [@2,4]
+territorial directorate of the national police. [@2,4,6]
 
 France-Antilles reported that the seizure continued the French customs service's
 work in the Antilles against goods arriving illegally on the French Caribbean
