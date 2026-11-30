@@ -35,6 +35,11 @@ media:
     media_url: https://www.prensalibre.com/wp-content/uploads/2025/06/buque-3.jpg?resize=1360,768
     publisher: Prensa Libre
     caption: 'A ship at Puerto Santo Tomás de Castilla, the Guatemalan port named as where the Haina container was loaded. Photo: Empornac / Prensa Libre'
+  - kind: photo
+    url: https://quepasamedia.com/noticias/autoridades-dominicanas-decomisan-el-presunto-mayor-cargamento-de-marihuana-en-el-pais/
+    media_url: https://qpwebsite.s3.amazonaws.com/uploads/2025/05/rss-efeb4a9e5bc628f88620ab78b6e33789087d010c9few.jpg
+    publisher: Qué Pasa
+    caption: 'Members of the Dominican DNCD guard the seized 3,000-package marijuana load in a Santo Domingo province port. Photo: EFE/Orlando Barría via Qué Pasa'
 details:
   activity: [trafficking]
   agency_types: [customs, anti-narcotics, prosecutor]
@@ -77,23 +82,17 @@ sources:
     publisher: Prensa Libre
     date: 2025-05-13
     language: es
-open_questions:
-  - Diario Libre first described the drug as "marihuana creativa" mixed with psychotropic substances, while Guatemala's República reported INACIF confirmed marijuana of the cripy variant; the report follows the forensic finding and records no synthetic figure.
-  - República gives 6,740 pounds as the total weight, while first-day reporting said the load would go to INACIF to establish its exact weight, so net versus gross weight is unclear.
-  - República says the container left Guatemala on 16 March, passed Panama on 25 March and reached Haina on 22 April, while the DNCD on 1 May reported the 22 April arrival; the 1 May detention is the seizure date and the packing date is not precisely established.
-  - Guatemala's interior minister and the Dominican DNCD publicly disagreed over whether the container was loaded with the marijuana in Guatemala or contaminated on the way; no conclusion was reported.
-  - Outlet spellings of the four arrested people differ (Marlon Darío Marzán / David Darío Marzan, Jazmín Siveón Llena / Simeón Yena), and no charges, custody rulings or court outcomes were reported.
-  - Published values around Q19-20 million and USD 2.5 million come from unnamed sources close to the investigation and are not recorded.
-  - The Prensa Libre page attributes the 1,190 kg cocaine find to Spain but places the container arrival in Barcelona; that is a separate, non-cannabis event.
-  - The article gives no separate date for the start of Guatemala's port-staff inquiry; 4 June 2025 is its publication date.
-  - Coordinates mark the Haina Oriental port area, not the container's exact position.
-  - 'Left out, as its quotation was not found in Prensa Libre: Dominican officials said DNCD investigators explained the 3,004 packages were packed by a company in Guatemala and bought by a Dominican citizen who owned the import.'
+  - title: Impactante decomiso de 3.000 paquetes de marihuana en Santo Domingo
+    url: https://quepasamedia.com/noticias/autoridades-dominicanas-decomisan-el-presunto-mayor-cargamento-de-marihuana-en-el-pais/
+    publisher: Qué Pasa
+    date: 2025-05-01
+    language: es
 ---
 
 Dominican prosecutors and agents found 3,004 packages of suspected marijuana
 wrapped in aluminium foil in 115 boxes inside a container at the Port of Haina
-Oriental on 1 May 2025. [@2] The DNCD called it the largest plant-drug haul ever
-seized in the country. [@2] The cargo manifest described the container's
+Oriental on 1 May 2025. [@2,5] The DNCD called it the largest plant-drug haul ever
+seized in the country. [@2,5] The cargo manifest described the container's
 contents as cat litter, and DNCD spokesman Carlos Devers said intelligence
 alerts led to an X-ray inspection that showed suspicious images. [@2] The load
 weighed 6,740 pounds, about 3,057 kilograms. [@3]
@@ -129,4 +128,3 @@ importer had bought in Guatemala, while the other 118 were full of marijuana.
 [@4] Guatemala's interior minister, Francisco Jiménez, rejected the claim that
 the drug had left Guatemala and called the Dominican statements irresponsible.
 [@4]
-
