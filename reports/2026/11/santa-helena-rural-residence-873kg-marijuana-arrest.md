@@ -43,30 +43,33 @@ sources:
     publisher: Rádio União de Toledo
     date: 2026-11-28
     language: pt
+  - title: PF, PM e Polícia Civil apreendem maconha e prendem dois suspeitos em Santa Helena/PR
+    url: https://www.gov.br/pf/pt-br/assuntos/noticias/2026/11/pf-pm-e-policia-civil-apreendem-maconha-e-prendem-dois-suspeitos-em-santa-helena-pr
+    publisher: Polícia Federal
+    date: 2026-11-28
+    language: pt
 open_questions:
-  - No separate date for the operation was given; 28 November 2026 is the publication date used as the incident date.
-  - The two arrested men were described only as Brazilians; no names, ages or charges were published.
-  - No court outcome, detention measure or later procedural step was reported.
-  - No value estimate for the 873.4 kilograms was published.
-  - The account rests on a single opened report republishing the Catve.com item; no agency statement or second independent account was found.
+    - No separate date for the operation was given; 28 November 2026 is the publication date used as the incident date.
+    - The two arrested men were described only as Brazilians; no names, ages or charges were published.
+    - No court outcome, detention measure or later procedural step was reported.
+    - No value estimate for the 873.4 kilograms was published.
 ---
 
 Two Brazilian men were found inside a house in the rural area of Santa Helena
-and arrested in the act. [@1] The two suspects and the 873.4 kilograms of seized
-marijuana were taken to the Federal Police station in Foz do Iguaçu. [@1]
+and arrested in the act. [@1,2] The two suspects and the 873.4 kilograms of seized
+marijuana were taken to the Federal Police station in Foz do Iguaçu. [@1,2]
 
 The operation in the rural area of Santa Helena, in western Paraná, seized 873.4
-kilograms of pressed marijuana. [@1] The marijuana was stored as several bales
+kilograms of pressed marijuana. [@1,2] The marijuana was stored as several bales
 of pressed marijuana inside the residence located during the searches. [@1] The
 joint action brought together teams from the Federal Police, the Military Police
-and the Civil Police. [@1]
+and the Civil Police. [@1,2]
 
 During checks near Lago de Itaipu, officers identified a boat coming from
-Paraguay unloading several volumes on the Brazilian shore. [@1] As they checked
+Paraguay unloading several volumes on the Brazilian shore. [@1,2] As they checked
 the situation, the teams saw a vehicle leaving a trail in the riparian forest at
 high speed toward the São Clemente district. [@1] Following the suspicious
 movement, officers searched the surrounding area and located the residence
 holding the bales. [@1] The drugs had been stored in that rural residence in the
 municipality, close to Lago de Itaipu. [@1] São Clemente is the district toward
 which the vehicle was heading when it left the forest trail. [@1]
-
