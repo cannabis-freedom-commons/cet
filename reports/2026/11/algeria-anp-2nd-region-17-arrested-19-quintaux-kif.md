@@ -104,18 +104,22 @@ sources:
     publisher: Euronews Arabic
     date: 2026-11-21
     language: ar
+  - title: L’ANP déjoue des tentatives de trafic de drogue et d’armes de guerre
+    url: https://www.horizons.dz/2026/11/lanp-dejoue-des-tentatives-de-trafic-de-drogue-et-darmes-de-guerre/
+    publisher: Horizons
+    language: fr
 ---
 
 Algeria's defence ministry said army security services in the 2nd Military
 Region dismantled a network of 17 drug traffickers that was trying to bring kif
-traité into the country from Morocco. [@2,4,5,7,9,12,13] The ministry said the consignment was
+traité into the country from Morocco. [@2,4,5,7,9,12,13,14] The ministry said the consignment was
 estimated at 19 quintals, about 1.9 tonnes, of kif traité, processed cannabis
-from Morocco. [@1,4,5,7,10,12,13] The statement was issued on Saturday 21 November 2026 and
+from Morocco. [@1,4,5,7,10,12,13,14] The statement was issued on Saturday 21 November 2026 and
 said the network was broken up during the week. [@1,7,10]
 
 Seventeen people were arrested and the services seized 50 utility vehicles, five
 motorcycles, a jet-ski and mobile phones. [@1,4,6,7,8,11] Officers also seized about 273
-million centimes, which is 2.73 million dinars. [@1,4,6,7] Algerian outlets describe
+million centimes, which is 2.73 million dinars. [@1,4,6,7,14] Algerian outlets describe
 the networks as operating on the country's western borders, the route for
 Moroccan kif. [@3] The ministry described the operation as part of efforts to
 tighten the net around drug traffickers. [@1,4,6]

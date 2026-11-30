@@ -129,6 +129,10 @@ sources:
     publisher: Le12.ma
     date: 2026-11-26
     language: ar
+  - title: L’ANP déjoue des tentatives de trafic de drogue et d’armes de guerre
+    url: https://www.horizons.dz/2026/11/lanp-dejoue-des-tentatives-de-trafic-de-drogue-et-darmes-de-guerre/
+    publisher: Horizons
+    language: fr
 open_questions:
     - Morocco's government has not stated an official position on the killings; its spokesman said on 26 November that he had no information and did not name the bodies he said could answer.
     - No independent account of the shooting has been published; the circumstances and the 50-kilogram figure rest on the Algerian Defence Ministry's statement.
@@ -136,16 +140,16 @@ open_questions:
 
 Algeria's Defence Ministry said a border-guard detachment killed two Moroccan
 drug traffickers near the western frontier on Friday 20 November 2026 after they
-refused to comply. [@2,4,5,6,7,8,9,11,12,14,15,16] The encounter happened in the military sector of Naâma,
+refused to comply. [@2,4,5,6,7,8,9,11,12,14,15,16,17] The encounter happened in the military sector of Naâma,
 part of Algeria's 2nd Military Region, close to the country's western border
 strip. [@1,4,5,10,11,13] According to the communiqué, the two men ignored an order to stop
 given by the border guards. [@2,4,5,6,8,9,13,14]
 
 They were trying to bring more than 50 kilograms of kif traité, the local term
-for processed cannabis, into Algeria. [@1,4,5,7,8,9,11,12,14,15] The 50-kilogram estimate was
+for processed cannabis, into Algeria. [@1,4,5,7,8,9,11,12,14,15,17] The 50-kilogram estimate was
 attributed to the Defence Ministry's communiqué. [@3] The ministry said the
 identity of one of the dead men was established from an identity document found
-in his possession. [@2,4,5,7,8,12,14,15] The ministry identified one of them as Khalifi El-Eid, born in the Ouled Sidi Abdel Hakim area of Jerada, Morocco. [@5,8,11,14] The ministry did not disclose the identity of the second man. [@7] Government spokesman Samir Belfkih said on 26 November 2026 that he had no information about the killings and referred questions to other bodies empowered to answer them. [@15]
+in his possession. [@2,4,5,7,8,12,14,15,17] The ministry identified one of them as Khalifi El-Eid, born in the Ouled Sidi Abdel Hakim area of Jerada, Morocco. [@5,8,11,14] The ministry did not disclose the identity of the second man. [@7] Government spokesman Samir Belfkih said on 26 November 2026 that he had no information about the killings and referred questions to other bodies empowered to answer them. [@15]
 
 The army framed the operation as part of its continuing efforts to secure
 national borders and combat drug-trafficking networks and organised crime. [@2,4,8] The Moroccan outlet Assahifa questioned the justification for using live ammunition in the operation. [@9,14] The killing came days after President Abdelmadjid Tebboune said Algeria could go as far as the source of drug production, in legitimate self-defence. [@6,14] Speaking at the opening of the judicial year, Tebboune said flooding Algeria with drugs had become a real war on its people and youth. [@14]
