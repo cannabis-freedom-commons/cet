@@ -56,36 +56,32 @@ sources:
     publisher: Madhyamam
     date: 2026-11-01
     language: ml
-open_questions:
-  - The appeal hearing date is not stated separately from the 31 October 2026 publication date.
-  - The arrest is dated only to January 2024, with no day given.
-  - Police weighed the first wrap at 1,085 grams including its contents, while the laboratory later reported 1,091.1 grams of cannabis-linked narcotics; the 559.60-gram wrap was cut from that seizure, not a second quantity.
-  - Neither defendant is named, and the appeal-fee amount is not stated.
-  - No independent second report was opened. The only picture on the page is labelled an AI-generated illustration, so it is not included.
-  - The Malayalam report describes the 1,085-gram yellow roll as suspected cannabis rather than hashish, and gives no separate wrap weight, laboratory total, controlled-delivery figure or methamphetamine weight.
-  - 'Left out, as its quotation was not found in Madhyamam: At the first defendant''s home, officers seized a substance suspected to be crystal meth, three electronic scales and tools bearing drug residue.'
+  - title: Sharjah man gets life sentence for intent to traffic drugs, second jailed for drug use
+    url: https://www.khaleejtimes.com/uae/crime/sharjah-man-life-sentence-traffic-drugs-jailed-drug-use
+    publisher: Khaleej Times
+    date: 2026-11-28
 ---
 
 The Federal Court of Appeal in Abu Dhabi upheld the acquittal of a second
 defendant on two charges of possessing narcotics and psychotropic substances
 with intent to traffic, after Sharjah police caught him picking up a hashish
-wrap at a watched site. [@1,2,3] It also upheld a three-month jail term for using a
+wrap at a watched site. [@1,2,3,4] It also upheld a three-month jail term for using a
 psychotropic substance and rejected the prosecution appeal that sought
-convictions on both trafficking charges. [@1,2,3]
+convictions on both trafficking charges. [@1,2,3,4]
 
 The case began in January 2024, when the Sharjah Anti-Narcotics Department was
-told that a man was using drugs and promoting them for money. [@1,3] After a
+told that a man was using drugs and promoting them for money. [@1,3,4] After a
 prosecution warrant, officers arrested him near a shop with a bag holding a
 yellow wrap of suspected hashish weighing 1,085 grams including the wrap. [@1,3]
 At his home they seized a crystalline substance suspected to be crystal
 methamphetamine, three electronic scales and tools bearing dark residue, plus
-items suspected of being used to prepare and use drugs. [@1] In custody he took
+items suspected of being used to prepare and use drugs. [@1,4] In custody he took
 a call from a man in Pakistan named in the file as Shaheen, who asked him to
 leave drugs at a mapped point, photograph them and send the picture on WhatsApp
 so someone in the country could collect them. [@1] Officers put a wrap of 559.60
 grams of hashish, cut from the seizure, at the point in Al Nahda and watched it.
-[@1] Early that morning the second man stepped from his vehicle, picked up the
-wrap and was arrested; a shisha suspected of drug use was in the vehicle. [@1] A
+[@1,4] Early that morning the second man stepped from his vehicle, picked up the
+wrap and was arrested; a shisha suspected of drug use was in the vehicle. [@1,4] A
 forensic laboratory found the first man's seizures included 1,091.1 grams of
 narcotics linked to Indian hemp, the local term for cannabis, and 2.9 grams of
 methamphetamine. [@1] Urine tests showed both men had used methamphetamine. [@1]
