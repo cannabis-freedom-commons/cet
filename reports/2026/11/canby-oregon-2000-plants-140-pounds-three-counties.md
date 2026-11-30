@@ -151,6 +151,10 @@ sources:
     publisher: KPIC
     date: 2026-11-19
     language: en
+  - title: Marijuana, guns, gold, cash found during ‘illegal’ grow investigation near Canby
+    url: https://www.fox8live.com/video/2026/11/19/marijuana-guns-gold-cash-found-during-illegal-grow-investigation-near-canby/
+    publisher: Fox 8 Live
+    date: 2026-11-19
 ---
 
 Canby police interviewed five suspects in connection with an illegal marijuana
@@ -164,7 +168,7 @@ two in Multnomah County and one in Yamhill County. [@2,4,5,6,9,14,16,19]
 Investigators seized approximately 2,000 marijuana plants, approximately 140
 pounds (about 63.5 kilograms) of processed marijuana, eight firearms, two
 firearm suppressors, $191,384 in cash, two luxury watches and approximately
-$20,000 in gold. [@2,4,5,7,8,9,10,11,12,14,15,17,19] Canby Police released three search-warrant photographs with the account of the multi-county raid. [@13,18]
+$20,000 in gold. [@2,4,5,7,8,9,10,11,12,14,15,17,19,20] Canby Police released three search-warrant photographs with the account of the multi-county raid. [@13,18]
 
 The Canby Police Department was assisted by the Clackamas County Interagency
 Task Force, the Clackamas County SWAT team and the Yamhill County Street Crimes
