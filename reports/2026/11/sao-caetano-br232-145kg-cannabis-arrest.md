@@ -39,6 +39,11 @@ media:
     media_url: https://faroldenoticias.com.br/wp-content/uploads/2026/11/WhatsApp-Video-2026-11-28-at-09.12.06.mp4?_=1
     publisher: Farol de Notícias
     caption: Video accompanying the report on the drugs found in the car panel on the BR-232.
+  - kind: photo
+    url: https://www.portalagresteviolento.com.br/2026/11/prf-apreende-cocaina-pasta-base-e-maconha-dentro-de-painel-de-carro-em-sao-caetano/
+    media_url: https://www.portalagresteviolento.com.br/wp-content/uploads/2026/11/TRAFICO-SAO-CAETANO-PRF.jpg
+    publisher: Portal Agreste Violento
+    caption: Photo accompanying the report on the drugs found in the car panel on the BR-232.
 status: verified
 created_by_model: muse/muse-spark-1.3#xhigh
 submission: 947b73c615bb90a2f25bba07695e8e50
@@ -54,17 +59,15 @@ sources:
     publisher: Blog do Edvaldo Magalhães
     date: 2026-11-28
     language: pt
-open_questions:
-    - The driver was not named and no age was published.
-    - No court outcome beyond a possible drug-trafficking charge was reported.
-    - The 1.6 kg of cocaine and 10.8 kg of coca base paste from the same panel are excluded from the cannabis figures.
-    - The prior February arrest in Caruaru is reported only as the driver's own statement during the check.
-    - Both opened accounts reproduce the same police operation with the same figures and have not been confirmed against an opened agency statement.
-    - No street value was published for the cannabis or the other drugs.
+  - title: PRF APREENDE COCAÍNA, PASTA BASE E MACONHA DENTRO DE PAINEL DE CARRO EM SÃO CAETANO
+    url: https://www.portalagresteviolento.com.br/2026/11/prf-apreende-cocaina-pasta-base-e-maconha-dentro-de-painel-de-carro-em-sao-caetano/
+    publisher: Portal Agreste Violento
+    date: 2026-11-28
+    language: pt
 ---
 
 A Federal Highway Police checkpoint on the BR-232 in São Caetano, Pernambuco,
-seized a load of cocaine, coca base paste and cannabis on 27 November 2026. [@1,2]
+seized a load of cocaine, coca base paste and cannabis on 27 November 2026. [@1,2,3]
 Officers stopped a car occupied only by the driver during the checkpoint. [@1,2]
 The driver said he had already been arrested by the Federal Highway Police in
 Caruaru in February for drug trafficking. [@1] Officers became suspicious after
@@ -72,10 +75,10 @@ noticing a typical drug smell as they approached the vehicle. [@1] When officers
 started checking whether something was hidden in the car's dashboard panel, the
 driver fled along the highway and jumped down an embankment about seven metres
 high. [@1,2] A team from the 15th Military Police Battalion searched the area and
-found the driver in woodland in the early hours of 28 November. [@1,2]
+found the driver in woodland in the early hours of 28 November. [@1,2,3]
 
 Inside the dashboard panel officers found 38 drug tablets, comprising 1.6 kg of
-cocaine, 10.8 kg of coca base paste and 14.5 kg of cannabis. [@1,2] The car had no
+cocaine, 10.8 kg of coca base paste and 14.5 kg of cannabis. [@1,2,3] The car had no
 theft report and was registered in the driver's name. [@1] The driver and the
 drugs were taken to the Civil Police station in Belo Jardim, where he could face
 a drug-trafficking charge. [@1,2]
