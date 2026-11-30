@@ -307,15 +307,21 @@ sources:
     publisher: Cannabis.se
     date: 2026-11-25
     language: en
-open_questions:
-  - The CNN/WDBJ7 account describes the seized cash as more than $25,000 while the report records 22,970 euros in banknotes.
-  - The CNN/WDBJ7 account attributes the several-million-euro estimate to the farm while the report attributes it to the sealed grow-shop establishment.
+  - title: Espanha encontra bunker com 1.954 pés de maconha | Jornal Diário do Povo
+    url: https://diario.dopovo.com.br/2026/11/28/espanha-encontra-bunker-com-1954-pes-de-maconha-sob-parquinho/
+    publisher: Diário do Povo
+    date: 2026-11-28
+    language: pt
+  - title: Granada cannabis ring hid a grow bunker beneath a play area
+    url: https://russpain.com/news/granada-cannabis-ring-hid-a-grow-bunker-beneath-a-play-area-124885/
+    publisher: RUSSPAIN.com
+    date: 2026-11-26
 ---
 
 Guardia Civil officers arrested five people and kept three others under
-investigation. [@1,4,5,6,8,10,11,12,13,14,19,20,22,23,24,25,26,27,29,30,32,33,34,36,38,39] The find was in Las Gabias, near Granada, where officers
+investigation. [@1,4,5,6,8,10,11,12,13,14,19,20,22,23,24,25,26,27,29,30,32,33,34,36,38,39,41] The find was in Las Gabias, near Granada, where officers
 uncovered a sophisticated underground structure for growing and processing
-marijuana, concealed beneath a children's play park. [@1,5,6,8,10,14,16,19,20,21,22,23,24,25,26,27,28,30,31,32,33,35,39] The alleged head of
+marijuana, concealed beneath a children's play park. [@1,5,6,8,10,14,16,19,20,21,22,23,24,25,26,27,28,30,31,32,33,35,39,42] The alleged head of
 the organisation was remanded in custody. [@1,6,7,8,12,13,15,17,19,20,21,22,23,25,37] One of the five arrested people was already in prison, while the other four remained at the disposal of the judicial authorities. [@37] The operation was named
 Nazarí-Sabika 04. [@1,4,6,7,10,11,13,15,17,19,21,22,25,38,39] It was carried out on 17 November after more than a year
 of investigation and comprised 13 searches at properties in Granada city,
@@ -326,12 +332,12 @@ The entrance was camouflaged under artificial turf with a swing, a playhouse and
 a small mat, while the rest of the ground was covered with decorative white
 stone. [@1,6,7,10,11,13,15,19,21,22,23,25,30,31,32,38,39] Beneath the turf a hydraulic folding gate opened onto a ramp
 allowing vehicles into a bunker of about 180 square metres and five metres high.
-[@1,6,8,10,12,13,14,16,19,21,22,23,25,27,30,32,33,34,38] Two rooms inside held 1,954 cannabis plants and were equipped with
+[@1,6,8,10,12,13,14,16,19,21,22,23,25,27,30,32,33,34,38,42] Two rooms inside held 1,954 cannabis plants and were equipped with
 lighting, ventilation and climate control. [@1,4,6,8,10,11,12,13,14,15,19,20,22,25,26,27,28,29,32,34,36,39] The Guardia Civil described it
 as the largest and most sophisticated illegal growing bunker found to date in
 Granada province. [@1,6,7,8,10,12,13,14,15,18,19,20,22,23,25] Across the searches officers seized 2,479 marijuana
 plants from three plantations, two cars, two vans, a caravan, a trailer, a stun
-gun and 22,970 euros in banknotes. [@1,4,5,6,7,8,11,13,14,15,17,19,20,22,25,26,29,30,34,36,37,38,40] They also sealed a commercial grow shop
+gun and 22,970 euros in banknotes. [@1,4,5,6,7,8,11,13,14,15,17,19,20,22,25,26,29,30,34,36,37,38,40,42] They also sealed a commercial grow shop
 whose value investigators put at several million euros. [@1,6,7,8,11,13,14,15,19,22,25,30] A power tower
 supplied the plantation through an illegal grid connection whose load equalled
 the consumption of about 100 homes. [@1,6,7,8,10,13,15,20,22,25,26,27,28,30,32,33,36,40]
