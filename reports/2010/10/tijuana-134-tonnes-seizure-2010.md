@@ -55,10 +55,6 @@ media:
     media_url: https://media.npr.org/images/ap//AP_News_Wire:_Latest_Headlines/4_Mexico_Drug_War.sff.jpg?s=1100&c=50&f=jpeg
     publisher: AP via NPR
     caption: Soldiers and police guard detainees and packages of seized marijuana at Morelos army base in Tijuana.
-open_questions:
-  - The reports give the Mexican street value only; no separate figure for the shipment's value north of the border was published.
-  - The reports do not name the 11 people arrested or say what charges or sentences followed.
-  - First accounts put the haul at 105 tonnes before the official weighing concluded at 134 tonnes; this report uses the final figure.
 sources:
   - title: Mexico says final weight of marijuana haul 134 tonnes
     publisher: BBC News
@@ -70,6 +66,11 @@ sources:
     url: https://www.npr.org/sections/thetwo-way/2010/10/18/130660868/mexican-police-find-pot-worth-340-million-in-tijuana-raids
     archived: https://web.archive.org/web/20241227223244/https://www.npr.org/sections/thetwo-way/2010/10/18/130660868/mexican-police-find-pot-worth-340-million-in-tijuana-raids
     date: 2010-10-19
+  - title: 'México: decomisan 105 toneladas de marihuana en Tijuana'
+    url: https://www.bbc.com/mundo/noticias/2010/10/101018_0307_mexico_decomiso_marihuana_tijuana_jg
+    publisher: BBC News Mundo
+    date: 2010-10-19
+    language: es
 ---
 
 Heavily armed soldiers and police seized a record marijuana haul from three homes in Tijuana
@@ -80,9 +81,9 @@ exchanged fire and were subdued, they told officers where the rest of the drugs 
 arrested. [@1,2]
 
 The marijuana, wrapped in more than 15,000 packages and held in shipping containers, was bound
-for the United States across the border near San Diego. [@1,2] Army Gen. Alfonso Duarte Mujica
+for the United States across the border near San Diego. [@1,2,3] Army Gen. Alfonso Duarte Mujica
 put its Mexican street value at 4.2 billion pesos, about $340 million, a figure that would have
-risen had the drugs crossed the border. [@2] The first estimate of 105 tonnes grew as counting
-continued, and on 20 October the authorities gave a final weight of 134 tonnes. [@1,2]
+risen had the drugs crossed the border. [@2,3] The first estimate of 105 tonnes grew as counting
+continued, and on 20 October the authorities gave a final weight of 134 tonnes. [@1,2,3]
 Government security spokesman Alejandro Poire called it the biggest seizure of marijuana packed
 for sale in the country's history and said it probably belonged to the Sinaloa cartel. [@1]
