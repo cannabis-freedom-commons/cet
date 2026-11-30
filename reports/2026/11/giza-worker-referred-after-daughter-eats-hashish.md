@@ -66,13 +66,10 @@ sources:
     publisher: الدليل المصري
     date: 2026-11-28
     language: ar
-open_questions:
-    - No weight was published for the hashish piece the child ate.
-    - No separate date was given for the verdict; 28 November 2026 is the sentencing report's publication date and is used as the incident date.
-    - The home was identified only as in the Atfih district; the exact address was not named.
-    - The child's age, current condition and medical outcome were not reported.
-    - The father was identified only by the initials M.A., with no age reported.
-    - The sentencing accounts reproduce the same court account and have no independent corroboration beyond repeated outlet reports.
+  - title: «افتكرتها شوكولاتة».. السجن 3 سنوات لأب عرّض حياة طفلته للخطر بعد تناولها قطعة حشيش في الجيزة
+    url: https://twaslnews1.twaslnews.com/8457974/
+    publisher: شبكة تواصل الإخبارية
+    language: ar
 also: [prosecution]
 ---
 
@@ -80,16 +77,16 @@ Egypt's Public Prosecution referred a worker to the Criminal Court on charges of
 possessing hashish for personal use and endangering his young daughter's life
 through negligence. [@1,2] The prosecution papers identify the accused father only as M.A. and his daughter only as Kh. [@3] Investigators found that the father had left a piece of
 hashish in his bedroom without securing it or keeping it out of his daughter's
-reach. [@1] The family home was in the Atfih district. [@4] The little girl reached the piece without understanding what it was
-and ate part of it believing it was candy or a piece of chocolate. [@1,2,4] After
+reach. [@1] The family home was in the Atfih district. [@4,5] The little girl reached the piece without understanding what it was
+and ate part of it believing it was candy or a piece of chocolate. [@1,2,4,5] After
 eating the drug, she developed severe illness that required emergency transfer
 to hospital for medical care amid serious risk to her health. [@1]
 
 Police inquiries said she was taken to hospital after symptoms of illness
 appeared and that doctors carried out the necessary medical examinations. [@1]
-Laboratory analysis of her sample tested positive for hashish. [@1,2,4]
+Laboratory analysis of her sample tested positive for hashish. [@1,2,4,5]
 Investigations confirmed the father possessed the drug for personal use and that
-leaving it unsecured in the room caused the danger to his daughter. [@1,2] After
+leaving it unsecured in the room caused the danger to his daughter. [@1,2,5] After
 completing the investigations, First Attorney General Ahmed Qayed of the South
 Giza prosecution ordered the worker's referral to the Criminal Court on the same
-two charges. [@1,2] Giza Criminal Court Circuit 1 sentenced the father to three years of rigorous imprisonment and a 20,000-pound fine for negligently endangering his daughter after she ate hashish. [@3,4]
+two charges. [@1,2] Giza Criminal Court Circuit 1 sentenced the father to three years of rigorous imprisonment and a 20,000-pound fine for negligently endangering his daughter after she ate hashish. [@3,4,5]
