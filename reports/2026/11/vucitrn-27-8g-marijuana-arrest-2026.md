@@ -52,6 +52,11 @@ sources:
     publisher: KoSSev
     date: 2026-11-28
     language: zh
+  - title: U podezřelých byly nalezeny zbraně a drogy, marihuana a více než 3 000 eur
+    url: https://kossev.info/cs/kosovska-policija-oruzje-droga-saobracajne-nezgode/
+    publisher: KoSSev
+    date: 2026-11-28
+    language: cs
 open_questions:
   - No name, age or other personal details of the arrested man were published.
   - No charge or court outcome beyond detention was reported.
@@ -64,13 +69,12 @@ Kosovo police recorded several cases of unauthorised possession of weapons and
 narcotics during the previous day. [@1] The daily roundup highlighted the
 recovery of drugs and money in Vučitrn alongside an attempted shooting near Peć
 and a weapons seizure in Priština. [@1] In Vučitrn a man was arrested on 27
-November after officers searched his apartment. [@1]
+November after officers searched his apartment. [@1,3]
 
-Officers searching the apartment found 27.8 grams of marijuana. [@1] The same
-apartment search also yielded a scale and 3,155 euros in cash. [@1] Police in
+Officers searching the apartment found 27.8 grams of marijuana. [@1,3] The same
+apartment search also yielded a scale and 3,155 euros in cash. [@1,3] Police in
 the Vučitrn area seized marijuana and more than 3,000 euros in cash. [@2]
 
 After questioning, the suspect was placed in detention on the prosecutor's
-order. [@1] The search that produced the marijuana and cash took place inside
+order. [@1,3] The search that produced the marijuana and cash took place inside
 the suspect's own apartment. [@1]
-
