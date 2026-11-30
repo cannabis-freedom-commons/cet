@@ -81,17 +81,11 @@ sources:
     publisher: DIALEKSIS
     date: 2026-11-08
     language: id
-open_questions:
-  - RRI and earlier reporting list four people detained in the 27 October Sawang phase with one later released, while this press conference says only three suspects were held there.
-  - The 43-hectare total is a police-briefing figure that adds the 27 October 18 hectares, already recorded in the campaign report, to the 30-31 October 25 hectares; it is not a new area of destruction.
-  - Neither account says whether the Sawang fields were destroyed or only measured during these disclosures.
-  - No plant count, weight or street value was published for the fields, and no court outcome beyond detention and questioning was reported.
-  - The new account gives the village only as Desa Teupin Rusep and does not say whether the Sawang fields were destroyed or only measured in these disclosures.
-  - The same article reports three methamphetamine cases and a vape case, which are separate events left out of this cannabis record.
-  - The six cases, including three methamphetamine cases and one vape case, are not broken down by disclosure date within the 9 October to 4 November 2026 window.
-  - Other outlets and BNNP Aceh reporting give four men held after the 27 October Teupin Rusep operation and describe it as an eradication with plants burned, while this account gives three suspects and does not say whether the fields were destroyed or only measured.
-  - The 41 vapes are described only as suspected to contain narcotic substances, so they are not counted as a cannabis product.
-  - Three methamphetamine cases (216.18 grams) and the vape case in this disclosure are separate events left out of this cannabis record.
+  - title: 'Jejak Tegas AKBP Ahzan: Pembunuhan Alue Lim Terungkap, Ladang Ganja 43 Hektare Dibongkar'
+    url: https://tribrata.tv/28/11/kabar-polisi/188496/jejak-tegas-akbp-ahzan-pembunuhan-alue-lim-terungkap-ladang-ganja-43-hektare-dibongkar/
+    publisher: TRIBRATA TV
+    date: 2026-11-28
+    language: id
 media:
   - kind: photo
     url: https://liputanesia.com/polres-lhokseumawe/polisi-bongkar-enam-kasus-narkoba-40-kg-ganja-dan-216-gram-sabu-disita
@@ -102,7 +96,7 @@ media:
 
 Lhokseumawe police presented nine detainees and about 40.3 kilograms of dried
 cannabis at a press conference at the Lhokseumawe police headquarters on 5
-November 2026. [@1,3,4,5,6] The nine detainees were eight men and one woman, held over
+November 2026. [@1,3,4,5,6,8] The nine detainees were eight men and one woman, held over
 narcotics cases spread across Banda Sakti, Muara Dua and Sawang district. [@1,4,7]
 
 Two ganja cases accounted for 40,312.128 grams of dried cannabis, the only
@@ -114,7 +108,7 @@ cannabis sites at Dusun Alue Garot, Dusun Alue Ie Mudek and Desa Teupin Rusep in
 Sawang with a combined area of about 25 hectares. [@1,3,4,6,7] No one had been
 identified for the three late-October sites, which police said were still under
 investigation. [@1,4] RRI put the cannabis fields found in the series of
-disclosures at about 43 hectares in total. [@2,4] RRI reported that the 27 October
+disclosures at about 43 hectares in total. [@2,4,8] RRI reported that the 27 October
 find at Teupin Rusep was accompanied by 282 grams of cannabis seeds and 29 grams
 of dried cannabis seized at the site. [@2] RRI said the two ganja cases involved
 four suspects and that the 27 October Teupin Rusep site yielded three men
