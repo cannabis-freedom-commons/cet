@@ -117,11 +117,15 @@ sources:
     url: https://periskopi.com/en/2026/11/month-pre-trial-detention-suspects-border-2-136-kilograms-marijuana-seized
     publisher: Periskopi
     date: 2026-11-28
+  - title: Prosecution seeks pretrial detention for three suspects in “Border 2” case, in which 136 kilograms of marijuana were seized
+    url: https://periskopi.com/en/2026/11/prosecution-seeks-pretrial-detention-suspects-border-2-136-kilograms-marijuana-seized
+    publisher: Periskopi
+    date: 2026-11-28
 ---
 
 Kosovo police found and seized about 136 kilograms of suspected marijuana on the
 Arbën Xhaferi highway near the Doganaj exit in Kaçanik on Friday 27 November
-2026. [@2,4,7,8,10] The operation was part of a tactical plan codenamed “Border 2” run by the Directorate for the Investigation of Drug Trafficking with the Ferizaj prosecution. [@6,7] Three suspects were detained for 48 hours on the state prosecutor's
+2026. [@2,4,7,8,10,13] The operation was part of a tactical plan codenamed “Border 2” run by the Directorate for the Investigation of Drug Trafficking with the Ferizaj prosecution. [@6,7] Three suspects were detained for 48 hours on the state prosecutor's
 order on suspicion of unauthorised purchase, possession, distribution and sale
 of narcotics, psychotropic substances and analogues. [@1,6,7,9,11] A fourth suspect is at
 large, and the prosecution said a police officer was also suspected of
@@ -130,13 +134,13 @@ involvement. [@1,5,6] IndeksOnline identifies the police officer suspected of in
 The Basic Court in Ferizaj ordered one month of pre-trial detention for the
 three on 28 November. [@3,12] An appeal against the detention ruling does not suspend its enforcement. [@12] Pre-trial judge Fitore Daci of the Department for Serious Crimes found the prosecution request well-founded and ordered one month of pre-trial detention for the three defendants. [@12] The court identified them only as A.N., T.E. and A.C.
 [@3,12] Prosecutors say A.N. and A.C. drove a VW Tiguan ahead of the Audi A6
-carrying the drugs. [@3,11] J.B., suspected of driving a VW Arteon, is suspected of traveling ahead of the other vehicles to monitor the terrain and road and warn of obstacles or police checks. [@12] T.E. ignored police orders to stop and fled at high
+carrying the drugs. [@3,11,13] J.B., suspected of driving a VW Arteon, is suspected of traveling ahead of the other vehicles to monitor the terrain and road and warn of obstacles or police checks. [@12] T.E. ignored police orders to stop and fled at high
 speed, causing a traffic accident in which two people were injured. [@3,11,12] The driver of the VW Tiguan stopped, while T.E. in the Audi A6 did not obey and continued fleeing. [@12] Police identified the vehicles on the highway at around 09:50 and attempted to stop them. [@12] Police fired weapons to stop a fleeing vehicle. [@4] The car
 lost control near the Milenium venue, where police stopped and arrested him.
-[@3,11] During the pursuit near the Great Bridge in Ferizaj T.E. is suspected of causing the accident, then continued toward Kacanik before losing control near the locality of “M” and going off the road. [@12] Police seized three cars, a quad bike and 680 euros in cash. [@3,4] T.E. is
+[@3,11,13] During the pursuit near the Great Bridge in Ferizaj T.E. is suspected of causing the accident, then continued toward Kacanik before losing control near the locality of “M” and going off the road. [@12] Police seized three cars, a quad bike and 680 euros in cash. [@3,4] T.E. is
 also suspected of causing general danger. [@3,11,12]
 
 The prosecution said the suspects are citizens of Kosovo and North Macedonia and
 planned to move the marijuana from Albania through Kosovo to North Macedonia and
-on to Turkey. [@2,6,7] The marijuana had been procured in advance by A.Sh., and its destination was initially Hani i Elezit and then North Macedonia. [@12] It said the investigation would continue until all the facts
+on to Turkey. [@2,6,7] A.N. is a citizen of North Macedonia, while T.E. and A.C. are citizens of Kosovo. [@13] The marijuana had been procured in advance by A.Sh., and its destination was initially Hani i Elezit and then North Macedonia. [@12] It said the investigation would continue until all the facts
 were established and all suspects identified. [@2]
