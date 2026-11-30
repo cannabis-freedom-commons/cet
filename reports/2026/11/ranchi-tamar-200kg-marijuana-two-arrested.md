@@ -48,24 +48,22 @@ sources:
     url: https://newswebsite.in/major-drug-bust-in-ranchi-ncb-and-police-seize-200-kg-of-cannabis-two-smugglers-arrested-in-joint-operation/
     publisher: News Website
     date: 2026-11-28
-open_questions:
-  - The reports give the interception only as around 1 am early Saturday; 28 November 2026 is used as the incident date from the 28 November evening publication.
-  - The arrested people were not named and no charges, court production or custody outcome was reported.
-  - The source and destination of the consignment and the other alleged network members were still under investigation with no outcome reported.
-  - Doreya More and Dodeya Mor spellings differ between the two outlets; both refer to the same Tamar checkpoint.
-  - Both online accounts appear to rest on the same police and NCB briefing and are not independent reporting.
+  - title: 'Jharkhand: Ganja worth over Rs 1 crore seized in Ranchi, 2 held'
+    url: https://www.thesamaja.com/en/science-technology/jharkhand-ganja-worth-over-rs-1-crore-seized-in-ranchi-2-held
+    publisher: The Samaja
+    date: 2026-11-28
 ---
 
 Two people, including the driver of a pickup van, were arrested in the joint
-operation. [@1] Tamar police station officer-in-charge Dulal Mahto said the
+operation. [@1,3] The accused are residents of Jharkhand. [@3] Tamar police station officer-in-charge Dulal Mahto said the
 joint team started a vehicle checking drive at Doreya More after a tip about a
 marijuana transaction and seized the marijuana from the pickup van at around 1
-am. [@1]
+am. [@1,3]
 
 The Narcotics Control Bureau, in coordination with local police, seized 200 kg
 of marijuana from the pickup van at Doreya More under Tamar police station
 limits early Saturday. [@1] Police valued the seized marijuana at around Rs 1
-crore. [@1] The van bore an Odisha registration number. [@1]
+crore. [@1,3] The van bore an Odisha registration number. [@1] Ranchi Rural SP Gaurav Goswami said the contraband had been brought from Odisha. [@3]
 
 The NCB questioned the accused about the source and destination of the
 contraband and the other members of the alleged drug trafficking gang. [@1] The
@@ -74,5 +72,4 @@ alleged smugglers during a late-night operation in the Tamar area of Ranchi
 district. [@2] The joint team launched the coordinated operation near Dodeya Mor
 under the Tamar Police Station area after receiving confidential intelligence.
 [@2] Officials intercepted a suspicious pickup van and recovered cannabis
-concealed inside the vehicle. [@2]
-
+concealed inside the vehicle. [@2] The seized contraband was wrapped in multiple plastic packets. [@3]
