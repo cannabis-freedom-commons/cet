@@ -48,22 +48,17 @@ sources:
     url: https://english.onlinekhabar.com/3-arrested-at-tribhuvan-international-airport-with-7-kg-of-thai-cannabis.html
     publisher: OnlineKhabar English News
     date: 2026-11-29
-open_questions:
-  - 28 November 2026 is inferred as the Saturday before the 29 November 2026 publications; no calendar date for the arrest was stated.
-  - Ratopati spells Sunar's home as Baren Rural Municipality-3 while Onlinekhabar gives Bareng Rural Municipality, Ward No. 3.
-  - No charge, remand, court production or other case outcome was reported beyond further investigation.
-  - No value or price estimate was published for the 7 kg.
-  - The sources do not state how the 7 kg was divided among the three bags or travellers.
-  - The sources do not state whether 7 kg is the net cannabis weight or includes packaging.
-  - The city in Bangladesh where flight BG-371 boarded was not reported.
-  - Both accounts appear to derive from the same Narcotics Control Bureau briefing rather than independent reporting.
+  - title: Three arrested with 7 kg Thai marijuana at Tribhuvan International Airport
+    url: https://www.hamropatro.com/en/news/detail/1795942642768990220-three-arrested-with-7-kg-thai-marijuana-at-tribhuvan-international
+    publisher: Hamro Patro
+    date: 2026-11-29
 ---
 
 Three people were arrested with 7 kg of Thai marijuana at Tribhuvan
-International Airport in Kathmandu. [@1] Those arrested were 28-year-old Sachin
+International Airport in Kathmandu. [@1,3] Those arrested were 28-year-old Sachin
 Dubey from Uttar Pradesh in India, 27-year-old Ramu Sarki from Chandrakot Rural
 Municipality in Gulmi, and 28-year-old Sandesh Sunar from Baren Rural
-Municipality-3 in Baglung. [@1] Onlinekhabar gave Dubey's home as Gorakhpur in
+Municipality-3 in Baglung. [@1,3] Onlinekhabar gave Dubey's home as Gorakhpur in
 Uttar Pradesh and Sunar's home as Ward No. 3 of Bareng Rural Municipality in
 Baglung. [@2] A Narcotics Control Bureau team arrested them at the airport while
 monitoring people engaged in suspicious activity. [@2]
@@ -76,7 +71,6 @@ national and two Nepali citizens travelling on the same flight from Bangladesh.
 [@2] A search of their bags found seven kilogrammes of cannabis concealed inside
 an air dryer and a cookie biscuit box. [@2]
 
-The cannabis had been brought into Nepal from Thailand via Bangladesh. [@2] The
+The cannabis had been brought into Nepal from Thailand via Bangladesh. [@2,3] The
 Narcotics Control Bureau said further investigation into the case was under way.
 [@2]
-
