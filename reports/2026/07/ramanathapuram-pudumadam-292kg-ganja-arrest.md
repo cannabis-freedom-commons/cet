@@ -20,6 +20,11 @@ media:
     media_url: https://media.assettype.com/dt-next%2F2026-07-31%2Fidg8riu3%2F1-15.jpg?w=768&auto=format%2Ccompress&fit=max
     publisher: DT Next
     caption: Photo of the arrested trio, Thangaraj, Sekar and Senthilvelan.
+  - kind: photo
+    url: https://www.thehindu.com/news/cities/Madurai/police-seize-292-kg-of-ganja-headed-for-sri-lanka-arrest-three/article71291085.ece
+    media_url: https://th-i.thgim.com/public/incoming/5398rz/article71291385.ece/alternates/LANDSCAPE_1200/10217_31_7_2026_19_33_36_1_IMG_20260731_WA0338.JPG
+    publisher: The Hindu
+    caption: 'Q Branch police personnel with the seized ganja near Pudumadam in Ramanathapuram district. Photo: The Hindu'
 details:
   activity: [smuggling]
   agency_types: [police]
@@ -55,13 +60,10 @@ sources:
     publisher: The Times of India
     date: 2026-07-31
     language: en
-open_questions:
-    - No separate incident date is given; 31 July 2026 is the publication date and the seizure is described only as occurring in the early hours of Friday, with surveillance reported at about 3.15am.
-    - Police gave the seizure value only as several crore rupees, so no exact value is recorded.
-    - The Rs 1 lakh per-kilogram price is an officer's account of the Sri Lankan street price, not a valuation of this seizure.
-    - The reported 7,660 kg seized since January, including heroin and methamphetamine, covers a different period and mixed narcotics and is excluded from this event's figures.
-    - No charges, custody decision or court outcome was reported; police said further investigation was under way.
-    - 'The parcel count differs: DT Next counts 140 parcels, while the Daily Mirror and the Times of India count 146 for the same 292 kg; the 292 kg total and the existing 140-parcel count are retained.'
+  - title: Police seize 292 kg of ganja headed for Sri Lanka, arrest three
+    url: https://www.thehindu.com/news/cities/Madurai/police-seize-292-kg-of-ganja-headed-for-sri-lanka-arrest-three/article71291085.ece
+    publisher: The Hindu
+    date: 2026-07-31
 ---
 
 Tamil Nadu Q Branch police arrested three men during a vehicle check near
@@ -88,4 +90,4 @@ shifted to boats within minutes of reaching the coast. [@1] The officer said the
 Sri Lankan receivers would send a Sri Lankan Rs 50 note serial number over
 WhatsApp and verify it at sea before taking delivery of the consignment. [@1]
 
-The Q Branch police handed over the 292 kg of ganja and the three arrested persons to the Ramanathapuram Anti-Narcotics Intelligence Unit. [@2] During further inquiry, it was revealed that they had procured the ganja from a gang in Madurai and then loaded vegetables from the Paravai market. [@2,3] Based on a tip-off, a team led by Q Branch Inspector Jeevamani Dharmaraj, with head constables Rajendran, Senthilkumar, Raju and Raja, was conducting surveillance early Friday morning. [@2]
+The Q Branch police handed over the 292 kg of ganja and the three arrested persons to the Ramanathapuram Anti-Narcotics Intelligence Unit. [@2,4] During further inquiry, it was revealed that they had procured the ganja from a gang in Madurai and then loaded vegetables from the Paravai market. [@2,3,4] Based on a tip-off, a team led by Q Branch Inspector Jeevamani Dharmaraj, with head constables Rajendran, Senthilkumar, Raju and Raja, was conducting surveillance early Friday morning. [@2,4]
