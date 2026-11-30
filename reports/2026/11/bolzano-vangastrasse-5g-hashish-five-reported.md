@@ -41,33 +41,36 @@ sources:
     publisher: UnserTirol24
     date: 2026-11-28
     language: de
+  - title: Im Bozen hat die Staatspolizei den Täter festgenommen, der drei Diebstähle aus Pkw begangen hat, und fünf Personen wegen Drogenhandels angezeigt.
+    url: https://questure.poliziadistato.it/de/Bolzano/articolo/18036b0ac3e71ef0f507220739
+    publisher: Questura di Bolzano, Polizia di Stato
+    date: 2026-11-28
+    language: de
 open_questions:
-  - 27 November 2026 is inferred from Friday references and the 28 November 2026 publication; no calendar date is stated for the drug checks.
-  - No amount was published for the cash seized in the car check.
-  - The 0.79 grams, four grams and 2.30 grams of cocaine are excluded from the cannabis total; no combined weight is stated.
-  - The hashish was described only as Haschisch with no laboratory confirmation reported.
-  - No detention, charge details beyond the report of suspected dealing, or court outcome was reported; the cases were at the investigation stage.
-  - The same article reports a car-break-in arrest and a fight investigation, different events left out here.
-  - The account rests on a single local report with no agency statement found; no independent confirmation was available.
+    - 27 November 2026 is inferred from Friday references and the 28 November 2026 publication; no calendar date is stated for the drug checks.
+    - No amount was published for the cash seized in the car check.
+    - The 0.79 grams, four grams and 2.30 grams of cocaine are excluded from the cannabis total; no combined weight is stated.
+    - The hashish was described only as Haschisch with no laboratory confirmation reported.
+    - No detention, charge details beyond the report of suspected dealing, or court outcome was reported; the cases were at the investigation stage.
+    - The same article reports a car-break-in arrest and a fight investigation, different events left out here.
 ---
 
 Several suspected drug dealers were also caught in the checks. [@1] Police
 reported five people during intensified checks conducted against drug
-trafficking. [@1] In Vangastraße officers checked a parked car with three
+trafficking. [@1,2] In Vangastraße officers checked a parked car with three
 occupants, two Italians and a Pakistani. [@1] The men behaved noticeably
 nervously. [@1] Two further foreign nationals were caught with drugs in separate
-independent checks on the same day. [@1] Both were reported on suspicion of drug
-dealing. [@1]
+independent checks on the same day. [@1,2] Both were reported on suspicion of drug
+dealing. [@1,2]
 
 In the car search officers found 0.79 grams of cocaine and two packets of
-hashish weighing 2.28 and 1.26 grams. [@1] Officers also seized cash during the
+hashish weighing 2.28 and 1.26 grams. [@1,2] Officers also seized cash during the
 checks. [@1] One of the other two men had four grams of cocaine, 1.69 grams of
-hashish, blister packs of medication and pepper spray. [@1] Officers found five
+hashish, blister packs of medication and pepper spray. [@1,2] Officers found five
 sealed packets with a combined total of 2.30 grams of cocaine on the other man.
-[@1]
+[@1,2]
 
 The weights given are the amounts officers reported finding during the searches.
 [@1] The cocaine found in the same searches alongside the hashish is excluded
 from the cannabis weight. [@1] The five reports were the drug-related outcome of
 the intensified controls. [@1]
-
