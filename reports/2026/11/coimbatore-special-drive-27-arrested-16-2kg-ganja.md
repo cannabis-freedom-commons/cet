@@ -41,16 +41,20 @@ sources:
     url: https://www.mirrornow.in/coimbatore-news/coimbatore-police-arrest-27-anti-drug-prohibition-drive-article-156580672
     publisher: Mirror Now
     date: 2026-11-28
+  - title: 'மாவட்டத்தில் போலீஸாா் சிறப்புச் சோதனை: 8 கிலோ கஞ்சா பறிமுதல்'
+    url: https://www.dinamani.com/amp/story/all-editions/edition-coimbatore/coimbatore/2026/Nov/28/%E0%AE%AE%E0%AE%BE%E0%AE%B5%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%B2%E0%AF%8D-%E0%AE%AA%E0%AF%8B%E0%AE%B2%E0%AF%80%E0%AE%B8%E0%AE%BE%E0%AE%BE%E0%AF%8D-%E0%AE%9A%E0%AE%BF%E0%AE%B1%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%9A%E0%AF%8D-%E0%AE%9A%E0%AF%8B%E0%AE%A4%E0%AE%A9%E0%AF%88-8-%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AF%8B-%E0%AE%95%E0%AE%9E%E0%AF%8D%E0%AE%9A%E0%AE%BE-%E0%AE%AA%E0%AE%B1%E0%AE%BF%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AE%B2%E0%AF%8D
+    publisher: Dinamani
+    date: 2026-11-29
+    language: ta
 open_questions:
-  - The 500 g figure is the seized weight of ganja-infused chocolates, not the cannabis content alone.
-  - The reports do not break down all 27 arrests by offence beyond 15 held over the tobacco seizure.
-  - No charges or court outcome beyond remand to judicial custody were reported.
-  - 'Left out, as its quotation was not found in BozokMedia: Superintendent of Police Pavan K. Reddy oversaw the operation, which deployed 500 personnel in 100 teams across six sub-divisions.'
+    - The 500 g figure is the seized weight of ganja-infused chocolates, not the cannabis content alone.
+    - The reports do not break down all 27 arrests by offence beyond 15 held over the tobacco seizure.
+    - No charges or court outcome beyond remand to judicial custody were reported.
 ---
 
 Coimbatore district police arrested 27 people in a coordinated special drive on
-Saturday 28 November 2026. [@1] The drive focused on areas under frequent
-monitoring, including places housing migrant workers and students. [@1] All 27
+Saturday 28 November 2026. [@1] The operation was ordered by District Superintendent of Police Pavankumar K. Reddy, with 100 teams of five officers each, totalling 500 personnel, deployed on Saturday. [@2] The drive focused on areas under frequent
+monitoring, including places housing migrant workers and students. [@1,2] Officers searched houses of people previously accused in ganja cases and their neighbourhoods, checked petty and grocery shops for tobacco sales, and intensively searched college hostels, rooms and rooms housing out-of-state students and workers. [@2] All 27
 people taken into custody were remanded to judicial custody. [@1]
 
 Officers seized 16.2 kilograms of ganja and 500 grams of ganja-infused
@@ -66,4 +70,3 @@ police arrested one person after finding 14 opioid painkiller tablets and an
 injection. [@1] Police registered three lottery cases in Kinathukadavu, Perur
 and Valparai and executed three non-bailable warrants in Mettupalayam and
 Sirumugai. [@1]
-
