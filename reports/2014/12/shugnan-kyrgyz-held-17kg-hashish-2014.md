@@ -45,6 +45,11 @@ sources:
     publisher: Azattyq Asia
     date: 2014-12-03
     language: ru
+  - title: В Таджикистане с крупной партией наркотиков задержан гражданин Кыргызстана
+    url: https://www.azattyqasia.org/a/26722904.html
+    publisher: Azattyq Asia
+    date: 2014-12-03
+    language: ru
 open_questions:
   - No separate date for the operation was given; 3 December 2014 is the publication date used as the incident date.
   - The hashish weight was reported only as about or almost 17 kg, with no precise figure.
@@ -55,19 +60,18 @@ open_questions:
 
 Officers of Tajikistan's Drug Control Agency detained a 52-year-old citizen of
 Kyrgyzstan in Shugnan district in the east of the country on suspicion of
-unlawful drug trafficking. [@1] The agency's public-relations department said
+unlawful drug trafficking. [@1,2] The agency's public-relations department said
 the detention was made in a joint operation with the Interior Ministry
 directorate for Gorno-Badakhshan Autonomous Oblast. [@1]
 
 Officers found and seized 16 briquettes of pressed plant material with a
-distinctive smell in the detainee's sports bag. [@1] The agency identified the
-seized substance as hashish, with a total weight of about 17 kg. [@1]
+distinctive smell in the detainee's sports bag. [@1,2] The agency identified the
+seized substance as hashish, with a total weight of about 17 kg. [@1,2]
 
 Investigators said that during the preliminary inquiry the detainee was found to
 have intended to move the drugs from Gorno-Badakhshan to the city of Osh in
-Kyrgyzstan and onward to the Russian Federation. [@1] The report described the
+Kyrgyzstan and onward to the Russian Federation. [@1,2] The report described the
 case as an attempted smuggling of almost 17 kg of drugs from Afghanistan toward
 Russia. [@1] A criminal case was opened over the seizure, and operational and
 investigative measures were under way to establish the source from which the
-drugs had been obtained. [@1]
-
+drugs had been obtained. [@1,2]
