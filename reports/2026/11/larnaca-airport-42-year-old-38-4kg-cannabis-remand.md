@@ -91,20 +91,28 @@ sources:
     url: https://en.philenews.com/local/woman-arrested-larnaca-airport-38kg-cannabis-luggage/
     publisher: Philenews
     date: 2026-11-27
+  - title: Woman remanded after 38.4kg cannabis discovered at Larnaca airport
+    url: https://cyprus-mail.com/2026/11/27/woman-remanded-after-38-4kg-cannabis-discovered-at-larnaca-airport
+    publisher: Cyprus Mail
+    date: 2026-11-27
+  - title: Police seize 38.4kg of cannabis at Larnaca Airport
+    url: https://oloi.cy/police-seize-38-4kg-of-cannabis-at-larnaca-airport-en-41144/
+    publisher: OLOI.CY
+    date: 2026-11-27
 ---
 
 A 42-year-old woman was arrested at Larnaca airport on 26 November 2026 after
-cannabis with a total gross weight of 38.4kg was found in her luggage. [@1,4,5]
+cannabis with a total gross weight of 38.4kg was found in her luggage. [@1,4,5,7]
 Police said the seizure was part of cooperation between the drug squad (Ykan)
 and the customs department to identify people trying to import drugs into the
-Republic. [@1,5] Acting on information assessed by Ykan, a customs officer stopped
-the woman for inspection at about 6pm after her arrival from abroad. [@1,4,5]
+Republic. [@1,5,6] Acting on information assessed by Ykan, a customs officer stopped
+the woman for inspection at about 6pm after her arrival from abroad. [@1,4,5,6]
 
 A search of her two suitcases found four plastic packages believed to hold
-cannabis, with a total gross weight of about 38.4kg. [@1,4,5] She was arrested for a
-flagrant offence and taken into custody to help the investigation. [@3,4,5]
+cannabis, with a total gross weight of about 38.4kg. [@1,4,5,6] She was arrested for a
+flagrant offence and taken into custody to help the investigation. [@3,4,5,7]
 Philenews reported that she was a Greek national who had arrived in Cyprus on a
 flight from Milan. [@2,5]
 
 On 27 November 2026 the Larnaca district court remanded her in custody for eight
-days. [@3] The Larnaca drug squad is continuing its investigation. [@1,4,5]
+days. [@3] The Larnaca drug squad is continuing its investigation. [@1,4,5,7]
