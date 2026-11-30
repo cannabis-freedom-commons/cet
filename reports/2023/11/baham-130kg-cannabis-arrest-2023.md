@@ -52,13 +52,11 @@ sources:
     url: https://cameroonnewsagency.com/west-over-100kg-of-cannabis-intercepted/
     publisher: Cameroon News Agency
     date: 2023-11-22
-open_questions:
-  - 'Accounts disagree on the man''s age: Actu Cameroun and Mimi Mefo Info say 70, while Cameroon News Agency says 64; the title follows the submitted source''s figure of 70.'
-  - The arrest is dated only as 'last week'; the man was presented to the public on 20 November 2023 and the submitted article was published on 24 November.
-  - Mimi Mefo Info says the man's identity was not revealed, while Cameroon News Agency names him as Awa Tongoua Joseph.
-  - The gendarmerie valued the cannabis only at 'several million FCFA', with no exact figure given.
-  - No charge, trial or court outcome was reported.
-  - The articles also describe a separate police drug-network operation on 2 November 2023 in the North Region (a truck intercepted at Yelwa, Garoua), which is a different event and is not covered here.
+  - title: 'Cameroun - 130 kg de Cannabis Saisis : Arrestation d''un Septuagénaire dans un Trafic de Drogue Majeur.'
+    url: https://www.camer.be/actualites/societe/cameroun-130-kg-de-cannabis-saisis-arrestation-dun-septuagenaire-dans-un-trafic-de-drogue-majeur-cameroon.html
+    publisher: Camer.be
+    date: 2023-11-23
+    language: fr
 ---
 
 A 70-year-old man was arrested with more than 130 kg of cannabis in Baham, in
@@ -69,11 +67,10 @@ Joseph, 64, who was placed under custody and presented to the public on Monday
 on a tip-off passed to the commander of the West Gendarmerie legion. [@3]
 
 The man was apprehended with 12 sacks of cannabis by the Hauts Plateaux company
-commander and his men. [@1] The gendarmerie valued the 130 kg of cannabis at
+commander and his men. [@1,4] The gendarmerie valued the 130 kg of cannabis at
 several million CFA francs. [@2] Mebouinz said the stock was stopped after a
 thorough check of the vehicle transporting the drugs. [@3]
 
 The man told gendarmes the cannabis was destined for sale in several localities
 of the West Region. [@2] The governor of the West Region ordered the destruction
-of the cargo after the man was presented to the press. [@1]
-
+of the cargo after the man was presented to the press. [@1,4]
