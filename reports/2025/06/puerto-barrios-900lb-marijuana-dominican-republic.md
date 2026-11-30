@@ -67,6 +67,11 @@ sources:
     publisher: Ensegundos
     date: 2025-06-25
     language: es
+  - title: Guatemala decomisa 900 libras de marihuana que venían para República Dominicana
+    url: https://hoy.com.do/el-mundo/guatemala-decomisa-900-libras-de-marihuana-que-venian-para-republica-dominicana_1045094.html
+    publisher: HOY
+    date: 2025-06-25
+    language: es
 open_questions:
   - No arrests were reported, so it is unknown whether anyone was detained, charged, or investigated as the consignor.
   - The weight was reported only as approximately 900 pounds, so no exact measured figure is available.
@@ -77,20 +82,19 @@ open_questions:
 
 Guatemala's National Civil Police said on 24 June 2025 that investigators had
 seized about 900 pounds of marijuana intended for shipment to the Dominican
-Republic. [@1] The seizure took place at the commercial port of Santo Tomás de
-Castilla in Puerto Barrios, Izabal, on Guatemala's Atlantic coast. [@4] Officers
-found the drug in 30 cardboard boxes at the port facility. [@1] Each box held
-about 30 pounds of marijuana. [@1] The load was detected during a scanner
+Republic. [@1,5] The seizure took place at the commercial port of Santo Tomás de
+Castilla in Puerto Barrios, Izabal, on Guatemala's Atlantic coast. [@4,5] Officers
+found the drug in 30 cardboard boxes at the port facility. [@1,5] Each box held
+about 30 pounds of marijuana. [@1,5] The load was detected during a scanner
 inspection, after which investigators coordinated with the anti-narcotics
-prosecution office to verify the contents. [@1]
+prosecution office to verify the contents. [@1,5]
 
 The boxes were declared as electronic spare parts, according to the shipping
-policy. [@1] Police valued the seizure at about 3 million quetzals, almost
-390,000 US dollars. [@2] Anti-narcotics analysis officers detected the drug,
+policy. [@1,5] Police valued the seizure at about 3 million quetzals, almost
+390,000 US dollars. [@2,5] Anti-narcotics analysis officers detected the drug,
 packed in blocks, during a routine review. [@2]
 
 The anti-narcotics prosecution office was notified and is coordinating further
 steps to expand the investigation and establish responsibility. [@3] The
 proceedings were still under way when the accounts were published, with no
 arrests reported. [@2]
-
