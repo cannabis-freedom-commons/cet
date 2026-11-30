@@ -43,6 +43,11 @@ sources:
     url: https://newsleb.org/en/article/4925/
     publisher: NewsLeb
     date: 2026-11-29
+  - title: في عيناتا البقاعية... إتلاف ثلاث خيم مزروعة بنباتات الماريجوانا
+    url: https://www.vdlnews.com/news/646249
+    publisher: VDL News
+    date: 2026-11-29
+    language: ar
 open_questions:
   - No plant count for the marijuana in the three tents was published, so no plants_destroyed figure is recorded.
   - The about two kilograms of seeds are kept out of kg_seized, which records only the about 1.2 kg of marijuana.
@@ -53,18 +58,17 @@ open_questions:
 
 The Information Branch had received information that a wanted individual was
 cultivating marijuana inside plastic tents in the town of Ainata in the Bekaa.
-[@1] On 18 November 2026, a force from the branch raided the site and found
-three plastic tents containing marijuana plants. [@1] The tents were linked to
-R. H., born in 1994 and Lebanese, who was wanted and had gone into hiding. [@1]
+[@1,3] On 18 November 2026, a force from the branch raided the site and found
+three plastic tents containing marijuana plants. [@1,3] The tents were linked to
+R. H., born in 1994 and Lebanese, who was wanted and had gone into hiding. [@1,3]
 
 The force destroyed the crops and seized about 200 grams of ready-for-sale
 marijuana, about one kilogram of unprocessed marijuana and about two kilograms
-of its seeds, plus a hunting rifle and binoculars. [@1] The seized items were
+of its seeds, plus a hunting rifle and binoculars. [@1,3] The seized items were
 deposited with the competent authority on the judiciary's instruction while
-efforts continued to arrest the wanted man. [@2]
+efforts continued to arrest the wanted man. [@2,3]
 
 The operation was part of the Internal Security Forces' daily follow-up against
 drug cultivation and trafficking across Lebanese regions. [@1] The Internal
 Security Forces said its units carried out the raid in the Bekaa town of Ainata.
 [@2]
-
