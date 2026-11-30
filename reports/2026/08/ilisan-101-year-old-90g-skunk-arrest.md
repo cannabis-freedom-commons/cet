@@ -44,28 +44,24 @@ sources:
     url: https://verify247news.com/2026/08/23/ogun-101-year-old-great-grandma-arrested-for-selling-drugs-in-sachets/
     publisher: Verify247News
     date: 2026-08-23
-open_questions:
-  - The claimed age of 101 rests on the NDLEA account, with no independent confirmation reported.
-  - The 90 grams was described as skunk, with no laboratory confirmation reported.
-  - The daughter was reported as arrested but was not named, and no charge or bail outcome for her was reported.
-  - No value estimate for the 90 grams was published.
-  - No later charge, trial or sentence for Ogunmabo was reported; the case stood at bail and possible charge.
-  - Both accounts reproduce the same NDLEA statement, so they are not independent reporting.
-  - The same NDLEA roundup also reported a maritime seizure of over 42 kg and a Thailand-origin seizure; those are separate events left out here.
+  - title: Idosa de 101 anos detida por tráfico de droga na Nigéria
+    url: https://cnnportugal.iol.pt/esther-ogunmabo/canabis/idosa-de-101-anos-detida-por-trafico-de-droga-na-nigeria/20260825/6a8d5d63d34ed0733ba81b3c
+    publisher: CNN Portugal
+    date: 2026-08-25
+    language: pt
 ---
 
 National Drug Law Enforcement Agency operatives arrested 101-year-old
 great-grandmother Esther Ogunmabo in Ilisan, Ogun State, on Saturday 15 August
-2026. [@2] Officers found her with retail sachets of skunk, a strain of cannabis
-weighing 90 grams, which she said she sells to locals. [@1] NDLEA chief
+2026. [@2,3] Officers found her with retail sachets of skunk, a strain of cannabis
+weighing 90 grams, which she said she sells to locals. [@1,3] NDLEA chief
 executive Mohamed Marwa directed that the suspect be granted bail and given
-counselling because of her advanced age. [@1] She was released on bail. [@1]
+counselling because of her advanced age. [@1,3] She was released on bail. [@1]
 
 Ogunmabo told investigators she turned to the illicit drug trade after her
-provisions shop was destroyed by fire. [@1] One of her daughters, who lives in
+provisions shop was destroyed by fire. [@1,3] One of her daughters, who lives in
 Lagos, supplied the cannabis to her every four days, which she then sold in
-small quantities. [@2] Her daughter has also been arrested. [@1]
+small quantities. [@2,3] Her daughter has also been arrested. [@1,3]
 
 Ogunmabo's bail means she could still be charged. [@1] The authorities described
 her as 101, with no independent confirmation of her age in these reports. [@1]
-
