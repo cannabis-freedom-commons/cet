@@ -58,13 +58,18 @@ sources:
     url: https://www.thehawk.in/news/states-and-uts/chhattisgarh/chhattisgarh-police-bust-interstate-ganja-network-arrest-two-masterminds
     publisher: The Hawk
     date: 2026-11-28
+  - title: छत्तीसगढ़ पुलिस ने अंतरराज्यीय गांजा नेटवर्क का किया पर्दाफाश, दो मुख्य सरगना गिरफ्तार
+    url: https://www.lokmatnews.in/india/chhattisgarh-police-bust-interstate-ganja-network-arrest-two-masterminds-a001-w02/
+    publisher: LokmatNews
+    date: 2026-11-28
+    language: hi
 ---
 
 Mahasamund Police arrested Vohra Javed Bhoi (43) and Malik Zakir Hussain alias
-Mantri (62), both residents of Borsad in Anand district, Gujarat. [@1,3] Police
+Mantri (62), both residents of Borsad in Anand district, Gujarat. [@1,3,4] Police
 allege the pair procured ganja from Odisha and arranged its delivery in Gujarat.
 [@1,3] The two were arrested on 26 November and brought to Singhoda Police Station
-in Mahasamund, then sent to judicial custody. [@1,3] The operation was conducted
+in Mahasamund, then sent to judicial custody. [@1,3,4] The operation was conducted
 jointly by the Anti-Narcotic Task Force and Singhoda Police under Operation
 Nishchay. [@1]
 
@@ -72,16 +77,16 @@ The case is registered at Singhoda Police Station under Section 20(B)(ii)(C) of
 the Narcotic Drugs and Psychotropic Substances Act. [@1] The case began on 11
 September 2026, when police intercepted a suspicious container vehicle following
 a tip-off. [@1,3] Officers recovered 120.060 kg of ganja concealed in four plastic
-sacks in the rear section of the vehicle. [@1,3] Police valued the seized ganja at
+sacks in the rear section of the vehicle. [@1,3,4] Police valued the seized ganja at
 around Rs 60.03 lakh. [@1] The container driver Wasim Shah (38) and conductor
-Ayyub Khan (56), both from Gujarat, were arrested at the time. [@1,3] The two
+Ayyub Khan (56), both from Gujarat, were arrested at the time. [@1,3,4] The two
 allegedly disclosed that the consignment had been transported from Sambalpur in
 Odisha to Gujarat. [@1] Police also seized the container vehicle and two mobile
 phones, putting the total property seized at Rs 70,08,500. [@1]
 
 Further investigation led to the arrest of the alleged main supplier Rajesh
 Behera alias Rahul Behera (36) from Devgarh district in Odisha on 11 November.
-[@1,3] Investigators used information from questioning and technical analysis of
+[@1,3,4] Investigators used information from questioning and technical analysis of
 data from the seized mobile phones to identify the two Anand-district
 masterminds. [@1] With these arrests, police claim to have acted against all
 three links of the illegal supply chain — the source, transporters and final
