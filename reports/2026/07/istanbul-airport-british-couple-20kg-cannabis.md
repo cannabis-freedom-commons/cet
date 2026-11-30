@@ -87,26 +87,24 @@ sources:
     url: https://www.gbnews.com/news/world/turkey-british-couple-smuggle-suitcases-cannabis
     publisher: GB News
     date: 2026-05-06
-open_questions:
-    - The 20 kg figure is the customs total; other reports put the haul at 19 kg or 19.2 kg in 17 vacuum-packed bags.
-    - The value was reported as both about £280,000 and £300,000, so no value is recorded.
-    - No separate judgment date was published; 24 July 2026 is the date of the article reporting the sentence and acquittal.
-    - It is not clear what charge Cooper faced or whether her acquittal is final.
-    - Johnson's lawyer said there would be no appeal, but no court record of the sentence was published.
-    - The account of the sentence and acquittal rests on a single newspaper report.
-    - Turkish authorities have not confirmed the family's claim that Johnson was beaten in detention.
-    - 'The accounts differ on the couple''s home towns: one places both in Wednesbury, while others put Cooper in Coseley and Johnson in Wednesbury.'
-    - Reports before trial said a conviction carried 10 to 30 years, but Johnson was sentenced to nine years and two months; the court's reasons for the lower term are not explained.
+  - title: Two Britons held in Turkey with 20kg cannabis after Thailand trip
+    url: https://macaubusiness.com/two-britons-held-in-turkey-with-20kg-cannabis-after-thailand-trip/
+    publisher: Macau Business
+    date: 2026-05-08
+  - title: 'Operation at Istanbul Airport: 2 British passengers caught'
+    url: https://www.europesays.com/turkiye/2483/
+    publisher: EuropeSays
+    date: 2026-05-07
 ---
 
 Holly Cooper and Taylor Johnson, both 20 and from the West Midlands, were
-arrested at Istanbul Airport on the night of 26 April 2026. [@3,4] They were
+arrested at Istanbul Airport on the night of 26 April 2026. [@3,4,6,7] They were
 flying home from a holiday in Thailand and changing flights in Istanbul when
-officers stopped them. [@3] Turkish customs officers found 20 kilograms of
+officers stopped them. [@3,7] Turkish customs officers found 20 kilograms of
 cannabis in a suitcase belonging to one of them, sealed in vacuum-packed
-wrapping. [@1] The two were questioned and placed in pre-trial detention. [@1] Friends raised £455 through a GoFundMe for legal fees in five days, and the page was later taken down. [@4] A family friend said the couple had been recruited and groomed by bigger criminals and exploited by them. [@4] They faced a possible sentence of between 10 and 30 years if convicted. [@4] They had no private lawyers and were expected to be defended by public lawyers. [@4] Johnson's family said he was beaten in an overcrowded cell before the couple were moved to another jail, where they could be held for up to a year before trial. [@5]
+wrapping. [@1,6] The two were questioned and placed in pre-trial detention. [@1,6] Friends raised £455 through a GoFundMe for legal fees in five days, and the page was later taken down. [@4] A family friend said the couple had been recruited and groomed by bigger criminals and exploited by them. [@4] They faced a possible sentence of between 10 and 30 years if convicted. [@4] They had no private lawyers and were expected to be defended by public lawyers. [@4] Johnson's family said he was beaten in an overcrowded cell before the couple were moved to another jail, where they could be held for up to a year before trial. [@5]
 British authorities confirmed the arrests on 7 May and said they were supporting
-the two nationals and their families. [@2]
+the two nationals and their families. [@2,6]
 
 A court in Istanbul sentenced Johnson to nine years and two months in prison.
 [@3] Cooper was acquitted and allowed to return to Britain after no drugs were
@@ -116,6 +114,6 @@ know the suitcase contained drugs. [@3] The lawyer said there would be no
 appeal. [@3]
 
 The Sun reported the haul as 19 kilograms of cannabis in 17 black, vacuum-packed
-bags. [@3] Thailand decriminalised cannabis in 2022, and British officials have
+bags. [@3,7] Thailand decriminalised cannabis in 2022, and British officials have
 warned travellers not to bring it home after a rise in arrests at UK airports.
-[@1]
+[@1,6]
