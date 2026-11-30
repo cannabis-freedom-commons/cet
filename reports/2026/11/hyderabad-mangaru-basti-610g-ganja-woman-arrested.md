@@ -43,24 +43,30 @@ sources:
     publisher: Vaartha
     date: 2026-11-28
     language: te
+  - title: Excise officials seize marijuana, 1,000 kgs of black jaggery and 68 liquor bottles in separate raids
+    url: https://www.thehindu.com/news/national/telangana/excise-officials-seize-marijuana-1000-kgs-of-black-jaggery-and-68-liquor-bottles-in-separate-raids/article71755023.ece
+    publisher: The Hindu
+    date: 2026-11-28
+  - title: 'Hyderabad: Woman arrested with 610 grams of ganja, Rs 3,300 cash'
+    url: http://safirnews.in/2026/11/28/hyderabad-woman-arrested-with-610-grams-of-ganja-rs-3300-cash/
+    publisher: Safir News
+    date: 2026-11-28
 open_questions:
-  - 27 November 2026 is inferred as the Friday night before the 28 November 2026 publication; no calendar date for the raid was stated.
-  - No name or age for the arrested woman was published in the opened account.
-  - No court outcome, detention measure or next procedural step was reported.
-  - No value estimate for the seized ganja was published.
-  - The whole account rests on a single opened report; no second accessible account could be opened for corroboration.
+    - 27 November 2026 is inferred as the Friday night before the 28 November 2026 publications; no calendar date for the raid was stated.
+    - No court outcome, detention measure or next procedural step was reported.
+    - No value estimate for the seized ganja was published.
 ---
 
 Officials of the Prohibition and Excise Department conducted raids in Mangaru
 Basti, a locality in Hyderabad city. [@1] Excise Department officials carried
 out special checks in Mangaru Basti in Hyderabad late on Friday night. [@1]
 During those searches, officials arrested a woman on allegations that she had
-illegally kept ganja in her possession. [@1]
+illegally kept ganja in her possession. [@1,3] The arrested woman was identified as 50-year-old Sarala. [@3]
 
 Officials found a total of 610 grams of ganja during the search conducted inside
-the woman's house. [@1] Officials also seized Rs 3,300 in cash together with the
-ganja during the same search operation. [@1] Officials reportedly conducted the
-searches after receiving information about illegal ganja stocks and sales. [@1]
+the woman's house. [@1,2] Officials also seized Rs 3,300 in cash together with the
+ganja during the same search operation. [@1,3] Sarala and the seized ganja and cash were handed over to the Dhoolpet Excise Station for further action. [@3] Officials reportedly conducted the
+searches after receiving information about illegal ganja stocks and sales. [@1,2] The search team was led by Inspector Bharat Bhushan. [@2]
 
 Excise officials have intensified checks across Hyderabad to curb the illegal
 sale and transport of ganja. [@1] Through checks in suspected areas across the
@@ -68,4 +74,3 @@ city, officials are focusing attention on ganja stocks and supply networks. [@1]
 Excise officials are also maintaining special surveillance in Hyderabad to curb
 illegal drug sales and use. [@1] Excise officials are now investigating the
 incident reported in Mangaru Basti in greater depth. [@1]
-
