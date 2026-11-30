@@ -74,16 +74,25 @@ sources:
     publisher: 有線新聞
     date: 2026-11-28
     language: zh
+  - title: Van driver arrested in Yau Ma Tei after police smell cannabis while stopped at traffic lights
+    url: https://www.dimsumdaily.hk/van-driver-arrested-in-yau-ma-tei-after-police-smell-cannabis-while-stopped-at-traffic-lights/
+    publisher: Dimsum Daily
+    date: 2026-11-29
+  - title: Van driver held in Yau Ma Tei cannabis bust
+    url: https://www.hki.zone/article/94a23e4b-3e9a-4be0-8fca-e901d1947fd4
+    publisher: HKI
+open_questions:
+    - Accounts differ on the amount seized, with some reporting roughly 600 grammes of suspected cannabis and others reporting about 1.5 kg of suspected cannabis flower plus 29 boxes of suspected cannabis products.
 ---
 
 Police patrolling in Yau Ma Tei stopped a van driver who was smoking at about
 8:17pm on 28 November after noticing a strong suspected cannabis smell from his
-vehicle near the Lai Cheung Road and Hau Cheung Street junction. [@1,3,4] The van was travelling on Lai Cheung Road towards Ho Man Tin when officers stopped it near Hau Cheung Street. [@4] The driver
+vehicle near the Lai Cheung Road and Hau Cheung Street junction. [@1,3,4,5] The van was travelling on Lai Cheung Road towards Ho Man Tin when officers stopped it near Hau Cheung Street. [@4] The driver
 was a 53-year-old man surnamed Yip. [@2] He was arrested on suspicion of
-trafficking in dangerous drugs and detained for investigation. [@1,3,4] The officers
-belonged to the Kowloon West traffic enforcement and control group. [@2] The
+trafficking in dangerous drugs and detained for investigation. [@1,3,4,6] The driver was handcuffed and fitted with a black hood while assisting officers with inquiries. [@5] The officers
+belonged to the Kowloon West traffic enforcement and control group. [@2,5] The
 case was handed to the fourth team of the Yau Tsim criminal investigation squad
-for follow-up. [@2]
+for follow-up. [@2,5]
 
 Officers seized about 1.5 kilograms of suspected cannabis flower and 29 boxes of
 suspected cannabis products from the driver and his van. [@1] A sniffer dog was
