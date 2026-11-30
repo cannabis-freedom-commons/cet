@@ -69,23 +69,23 @@ sources:
     publisher: 星島頭條
     date: 2026-11-28
     language: zh
-open_questions:
-    - No weight was published for the 29 boxes of suspected cannabis products.
-    - No market value for the seizure had been published.
-    - No charge beyond the arrest and detention, and no court outcome, was reported.
-    - The Sing Tao account reports 5 packs weighing about 600 grams while the earlier accounts report about 1.5 kg of cannabis flower, so the complete seized weight is unclear.
+  - title: 油麻地客貨車檢約600克懷疑大麻　司機被捕
+    url: https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/529101/%E6%B2%B9%E9%BA%BB%E5%9C%B0%E5%AE%A2%E8%B2%A8%E8%BB%8A%E6%AA%A2%E7%B4%84600%E5%85%8B%E6%87%B7%E7%96%91%E5%A4%A7%E9%BA%BB-%E5%8F%B8%E6%A9%9F%E8%A2%AB%E6%8D%95
+    publisher: 有線新聞
+    date: 2026-11-28
+    language: zh
 ---
 
 Police patrolling in Yau Ma Tei stopped a van driver who was smoking at about
 8:17pm on 28 November after noticing a strong suspected cannabis smell from his
-vehicle near the Lai Cheung Road and Hau Cheung Street junction. [@1,3] The driver
+vehicle near the Lai Cheung Road and Hau Cheung Street junction. [@1,3,4] The van was travelling on Lai Cheung Road towards Ho Man Tin when officers stopped it near Hau Cheung Street. [@4] The driver
 was a 53-year-old man surnamed Yip. [@2] He was arrested on suspicion of
-trafficking in dangerous drugs and detained for investigation. [@1,3] The officers
+trafficking in dangerous drugs and detained for investigation. [@1,3,4] The officers
 belonged to the Kowloon West traffic enforcement and control group. [@2] The
 case was handed to the fourth team of the Yau Tsim criminal investigation squad
 for follow-up. [@2]
 
 Officers seized about 1.5 kilograms of suspected cannabis flower and 29 boxes of
 suspected cannabis products from the driver and his van. [@1] A sniffer dog was
-later brought in to search the van thoroughly but found nothing further. [@1,3]
+later brought in to search the van thoroughly but found nothing further. [@1,3,4]
 The total market value of the seized drugs was still being counted. [@1]
