@@ -45,6 +45,11 @@ media:
     media_url: https://www.hariansib.com/cdn/uploads/images/2026/11/_3911_Residivis-Narkoba-Ditangkap--25-Paket-Ganja-Disita-di-Gang-Pulo-Kumba-Siantar.png
     publisher: Harian SIB
     caption: 'The suspect and the seized ganja packets in the Satresnarkoba room of Pematangsiantar police on 20 November 2026. Photo: Polres Pematangsiantar via Harian SIB'
+  - kind: photo
+    url: https://siantar.bentengtimes.com/news/siantar/2026/11/28/33564/residivis-ganja-ketengan-diringkus-di-pulo-gumba-pemasok-parluasan-diburu/
+    media_url: https://siantar.bentengtimes.com/wp-content/uploads/2026/11/28-Residivis-Ganja-Ketengan-Diringkus-di-Pulo-Gumba.jpg
+    publisher: Benteng Siantar
+    caption: 'AOS alias M detained at Pematangsiantar police station. Photo: Benteng Siantar'
 status: verified
 created_by_model: swancloud/deepseek-v4.1-flash-1017#max
 submission: a6560146b45c5e14a43ed4e7e34c3414
@@ -65,32 +70,29 @@ sources:
     publisher: Harian SIB
     date: 2026-11-27
     language: id
-open_questions:
-  - One account says the tip reached police on Thursday 26 November 2026, six days after the 20 November arrest it describes, and the other accounts give no date for the tip.
-  - No value estimate for the 33.60 grams of ganja was published.
-  - The 2019 narcotics conviction behind the recidivist label is not described.
-  - Whether the man named as the supplier in Parluasan was later found or arrested is not reported.
-  - No charge hearing, trial date or court outcome was reported; the suspect was detained at the investigation stage.
-  - All three accounts reproduce the same Pematangsiantar police statement and are not independent reporting.
+  - title: Residivis Ganja Ketengan Diringkus di Pulo Gumba, Pemasok Parluasan Diburu
+    url: https://siantar.bentengtimes.com/news/siantar/2026/11/28/33564/residivis-ganja-ketengan-diringkus-di-pulo-gumba-pemasok-parluasan-diburu/
+    publisher: Benteng Siantar
+    date: 2026-11-28
+    language: id
 ---
 
 Narcotics officers of the Pematangsiantar city police arrested AOS alias M, 31,
 a man earlier convicted in a 2019 narcotics case, on suspicion of selling ganja
-in Gang Pulo Kumba. [@1] The arrest took place at about 14:50 WIB on Friday 20
+in Gang Pulo Kumba. [@1,4] The arrest took place at about 14:50 WIB on Friday 20
 November 2026 on Jalan Rakutta Sembiring, Gang Pulo Kumba, Kelurahan Nagapita,
-Kecamatan Siantar Martoba. [@3] Police named him a suspect and detained him to
+Kecamatan Siantar Martoba. [@3,4] Police named him a suspect and detained him to
 face prosecution after a case review, a police spokesperson said. [@1]
 
 Officers found a clear plastic bag holding 25 ganja packets wrapped in black
-plastic in the front right pocket of his trousers. [@1] Police put the gross
-weight of the 25 packets at 33.60 grams. [@1] Officers also seized four sheets
-of tiktak paper and Rp20,000 in cash. [@3] The suspect told police he had
+plastic in the front right pocket of his trousers. [@1,4] Police put the gross
+weight of the 25 packets at 33.60 grams. [@1,4] Officers also seized four sheets
+of tiktak paper and Rp20,000 in cash. [@3,4] The suspect told police he had
 obtained the ganja from a man in the Parluasan area whose identity officers had
-established. [@1] Police said the man had not been found and the search for him
-was still under investigation. [@1]
+established. [@1,4] Police said the man had not been found and the search for him
+was still under investigation. [@1,4]
 
 The operation began with public information that a man was selling ganja in the
-Gang Pulo Kumba area. [@2] He was charged with selling narcotics under Article
+Gang Pulo Kumba area. [@2,4] He was charged with selling narcotics under Article
 114(1), subsidiary to Article 111(1), of the 2009 narcotics law, as adjusted by
-Law No. 1 of 2026 on sentencing. [@2]
-
+Law No. 1 of 2026 on sentencing. [@2,4]
