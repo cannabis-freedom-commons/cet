@@ -60,13 +60,17 @@ sources:
     publisher: Jagarantripura.com
     date: 2026-11-29
     language: bn
+  - title: Police destroy 1.15 lakh cannabis plants in joint anti-drug operation
+    url: https://tripuratimes.com/ttimes/police-destroy-1-15-lakh-cannabis-plants-in-joint-anti-drug-operation-43475.html
+    publisher: Tripura Times
+    date: 2026-11-29
 ---
 
 A joint force of Sidhai police, the Central Reserve Police Force and the Tripura
 State Rifles destroyed an estimated 1.10 lakh to 1.15 lakh cannabis plants in
-West Tripura district on a Sunday operation. [@2,4] The operation ran from 4:00 am
+West Tripura district on a Sunday operation. [@2,4,5] The operation ran from 4:00 am
 to 7:30 am on 29 November in Bargacherra ADC Village under Rangachhara Gram
-Panchayat, within the jurisdiction of Sidhai police station. [@2,4] Sub-Divisional
+Panchayat, within the jurisdiction of Sidhai police station. [@2,4,5] Sub-Divisional
 Police Officer Ashish Dasgupta led the drive, which involved Sidhai police
 station personnel, troops from the 124 Battalion of the CRPF and TSR jawans.
 [@2,4] Police acted following a tip-off before moving into the village. [@3]
