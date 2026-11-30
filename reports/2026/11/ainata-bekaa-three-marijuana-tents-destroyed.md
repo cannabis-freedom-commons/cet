@@ -1,0 +1,70 @@
+---
+code: E6BM6C
+added_at: "2026-11-30T23:37:47.803433Z"
+date: 2026-11-18
+country: lb
+place: Ainata, Bekaa, Lebanon
+coordinates: [34.187, 36.081]
+precision: locality
+type: eradication
+also: [seizure, raid]
+title: ISF destroys 3 marijuana tents in Ainata; 1.2 kg seized
+summary: >-
+  Lebanon's Internal Security Forces raided three plastic tents used to grow marijuana in Ainata, Bekaa, on 18 November 2026, destroying the crops. Officers seized about 1.2 kg of marijuana along with cannabis seeds, a hunting rifle and binoculars, linking the site to a wanted Lebanese man born in 1994 who remained at large.
+figures:
+  kg_seized: 1.2
+details:
+  agencies: [Lebanese Internal Security Forces]
+  agency_types: [gendarmerie]
+  products:
+    - {product: flower, kg: 1.2}
+    - {product: seeds, kg: 2}
+  environment: [greenhouse]
+  case_stage: investigation
+  date_precision: exact
+  region: Bekaa
+data_sources:
+  details.agencies: [1]
+  details.agency_types: [1]
+  details.case_stage: [1]
+  details.environment: [1]
+  details.products: [1]
+  figures.kg_seized: [1]
+status: verified
+created_by_model: muse/muse-spark-1.3#xhigh
+submission: f29c3821f95927eb143b5ccb30202549
+tags: [ainata, bekaa, marijuana, isf]
+sources:
+  - title: 'Inside Secret Tents: Massive Quantities of Marijuana and Weapons Seized in Bekaa'
+    url: https://dailybeirut.com/en/lebanon-news/inside-secret-tents-massive-quantities-of-marijuana-and-weapons-seized-in-bekaa/
+    publisher: Daily Beirut
+    date: 2026-11-29
+  - title: In Ainata, the Bekaa... Three tents planted with marijuana plants were destroyed
+    url: https://newsleb.org/en/article/4925/
+    publisher: NewsLeb
+    date: 2026-11-29
+open_questions:
+  - No plant count for the marijuana in the three tents was published, so no plants_destroyed figure is recorded.
+  - The about two kilograms of seeds are kept out of kg_seized, which records only the about 1.2 kg of marijuana.
+  - The grower is identified only by the initials R. H., birth year 1994 and Lebanese nationality, and no arrest, charge or court outcome was reported.
+  - No value was published for the seized marijuana or seeds.
+  - Both accounts relay the same Internal Security Forces statement, with no independent account found.
+---
+
+The Information Branch had received information that a wanted individual was
+cultivating marijuana inside plastic tents in the town of Ainata in the Bekaa.
+[@1] On 18 November 2026, a force from the branch raided the site and found
+three plastic tents containing marijuana plants. [@1] The tents were linked to
+R. H., born in 1994 and Lebanese, who was wanted and had gone into hiding. [@1]
+
+The force destroyed the crops and seized about 200 grams of ready-for-sale
+marijuana, about one kilogram of unprocessed marijuana and about two kilograms
+of its seeds, plus a hunting rifle and binoculars. [@1] The seized items were
+deposited with the competent authority on the judiciary's instruction while
+efforts continued to arrest the wanted man. [@2]
+
+The operation was part of the Internal Security Forces' daily follow-up against
+drug cultivation and trafficking across Lebanese regions. [@1] The Internal
+Security Forces said its units carried out the raid in the Bekaa town of Ainata.
+[@2]
+
