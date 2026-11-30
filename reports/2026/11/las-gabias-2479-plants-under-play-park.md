@@ -112,6 +112,11 @@ media:
     media_url: https://i0.wp.com/newspack-yucatan.s3.amazonaws.com/uploads/2026/11/Plantacion-subterranea-de-marihuana.jpg?fit=1200%2C675&ssl=1
     publisher: Diario de Yucatán
     caption: 'Underground marijuana plantation discovered beneath the children''s playground in Las Gabias, Granada. Photo: Guardia Civil de España via EFE'
+  - kind: video
+    url: https://www.ndtv.com/shorts/spanish-police-uncover-underground-cannabis-plantation-beneath-playground-1199694
+    media_url: https://ndtvod.pc.cdn.bitgravity.com/23372/ndtv/spainweedfarmvertical_201861.mp4
+    publisher: NDTV
+    caption: Video of the underground cannabis plantation hidden beneath the children's play area in Las Gabias, Granada.
 status: verified
 created_by_model: opencode-go/hy4-flash-free#high
 submission: 34caebd538fb906b9d472e4d37785847
@@ -345,6 +350,11 @@ sources:
     publisher: Folha de S.Paulo
     date: 2026-11-28
     language: pt
+  - title: Spanish Police Uncover Underground Cannabis Plantation Beneath Playground
+    url: https://www.ndtv.com/shorts/spanish-police-uncover-underground-cannabis-plantation-beneath-playground-1199694
+    publisher: NDTV
+    date: 2026-11-28
+    archived: https://web.archive.org/web/20261128215234id_/https://www.ndtv.com/shorts/spanish-police-uncover-underground-cannabis-plantation-beneath-playground-1199694
 open_questions:
   - The submitted account mentions both 25 November and 17 November; the report uses 17 November, the day of the searches, with 25 November as the announcement timing.
   - The submitted account says 'near 2,000 plants' in the bunker; the report uses the Guardia Civil totals of 1,954 plants in the bunker and 2,479 plants across three plantations.
@@ -353,7 +363,7 @@ open_questions:
 Guardia Civil officers arrested five people and kept three others under
 investigation. [@1,4,5,6,8,10,11,12,13,14,19,20,22,23,24,25,26,27,29,30,32,33,34,36,38,39,41,43,44,45,46,47] The find was in Las Gabias, near Granada, where officers
 uncovered a sophisticated underground structure for growing and processing
-marijuana, concealed beneath a children's play park. [@1,5,6,8,10,14,16,19,20,21,22,23,24,25,26,27,28,30,31,32,33,35,39,42,43,44,46] The alleged head of
+marijuana, concealed beneath a children's play park. [@1,5,6,8,10,14,16,19,20,21,22,23,24,25,26,27,28,30,31,32,33,35,39,42,43,44,46,49] The alleged head of
 the organisation was remanded in custody. [@1,6,7,8,12,13,15,17,19,20,21,22,23,25,37] One of the five arrested people was already in prison, while the other four remained at the disposal of the judicial authorities. [@37] The operation was named
 Nazarí-Sabika 04. [@1,4,6,7,10,11,13,15,17,19,21,22,25,38,39,47] It was carried out on 17 November after more than a year
 of investigation and comprised 13 searches at properties in Granada city,
@@ -362,9 +372,9 @@ searches to 17 November and lists the same five municipalities. [@3]
 
 The entrance was camouflaged under artificial turf with a swing, a playhouse and
 a small mat, while the rest of the ground was covered with decorative white
-stone. [@1,6,7,8,10,11,13,15,19,21,22,23,25,30,31,32,38,39] Beneath the turf a hydraulic folding gate opened onto a ramp
+stone. [@1,6,7,8,10,11,13,15,19,21,22,23,25,30,31,32,38,39,49] Beneath the turf a hydraulic folding gate opened onto a ramp
 allowing vehicles into a bunker of about 180 square metres and five metres high.
-[@1,6,8,10,12,13,14,16,19,21,22,23,25,27,30,32,33,34,38,42,45,48] The gate also had a small square hatch for manually operating its opening mechanism. [@47] Two rooms inside held 1,954 cannabis plants and were equipped with
+[@1,6,8,10,12,13,14,16,19,21,22,23,25,27,30,32,33,34,38,42,45,48,49] The gate also had a small square hatch for manually operating its opening mechanism. [@47] Two rooms inside held 1,954 cannabis plants and were equipped with
 lighting, ventilation and climate control. [@1,4,6,8,10,11,12,13,14,15,19,20,22,25,26,27,28,29,32,34,36,39,45,46] The Guardia Civil described it
 as the largest and most sophisticated illegal growing bunker found to date in
 Granada province. [@1,6,7,8,10,12,13,14,15,18,19,20,22,23,25,46] Across the searches officers seized 2,479 marijuana
