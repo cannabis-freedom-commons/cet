@@ -64,11 +64,20 @@ sources:
     publisher: الموقف العربي
     date: 2026-11-27
     language: ar
+  - title: കുവൈത്തിൽ മയക്കുമരുന്ന് വേട്ട; രാജകുടുംബാംഗം ഉൾപ്പെടെ രണ്ടുപേർ അറസ്റ്റിൽ | Kuwait drug bust | Times Kerala
+    url: https://timeskerala.com/world/kuwait-drug-bust-royal-family-member-two-arrested/
+    publisher: Times Kerala
+    date: 2026-11-27
+    language: ml
+  - title: Kuwait arrests two, including ruling family member, for drug possession
+    url: https://palsawa.com/en/arab/2026/11/27/kuwait-arrests-two-individuals-including-ruling-family-member-with-narcotics
+    publisher: Sawa news agency
+    date: 2026-11-27
 ---
 
 Kuwait's Interior Ministry said its General Department for Drug Control arrested
 two people, one of them a member of the ruling family, who had quantities of
-narcotics and psychotropic substances with them. [@1,4,5,6] The ministry said the
+narcotics and psychotropic substances with them. [@1,4,5,6,7] The authorities did not release the names of those arrested or any personal details of the ruling-family member. [@7] The ministry announced the arrests through its official X account. [@7] The ministry said the
 arrests were made by its Criminal Security Sector through the drug-control
 department. [@3]
 
@@ -78,7 +87,7 @@ and four precision scales. [@2,4,6]
 
 The ministry said the suspects and the seized items were going through the
 necessary legal procedures before being referred to the Drug Prosecution, the
-authority competent to act against them. [@1,4,5,6] It said the law would be applied
+authority competent to act against them. [@1,4,5,6,8] It said the law would be applied
 to everyone with the same yardstick, including members of the ruling family,
 without discrimination or exception. [@1,5] The ministry described the operation
 as part of its continuing efforts to strengthen the rule of law. [@3] It added
