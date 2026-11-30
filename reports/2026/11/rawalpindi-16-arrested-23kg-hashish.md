@@ -42,21 +42,25 @@ sources:
     url: https://www.urdupoint.com/en/pakistan/police-arrest-four-drug-suppliers-seize-over-2300046.html
     publisher: UrduPoint
     date: 2026-11-28
+  - title: 16 drug suppliers arrested, Over 23kg drugs seized in Rawalpindi
+    url: https://www.app.com.pk/punjab/16-drug-suppliers-arrested-over-23kg-drugs-seized-in-rawalpindi/
+    publisher: Associated Press of Pakistan
+    date: 2026-11-28
 ---
 
 Police arrested 16 alleged drug suppliers in Rawalpindi during a crackdown
-ordered by City Police Officer Dr Sardar Ghias Gul. [@1] The operation was a
+ordered by City Police Officer Dr Sardar Ghias Gul. [@1,3] The operation was a
 citywide crackdown with seizures reported across several stations, including
 Taxila, Jatli, Waris Khan and Cantt. [@1]
 
-Officers seized more than 23 kilogrammes of hashish in the operation. [@1]
+Officers seized more than 23 kilogrammes of hashish in the operation. [@1,3]
 Taxila police arrested three drug suppliers and recovered 4.52kg of hashish,
-while Jatli police arrested two suspects and seized 3.5kg. [@1,2] Waris Khan
+while Jatli police arrested two suspects and seized 3.5kg. [@1,2,3] Waris Khan
 police arrested two suspects and recovered 2.7kg of hashish, while Cantt police
-arrested two alleged suppliers and seized 2.6kg. [@1] Rawat police arrested one
+arrested two alleged suppliers and seized 2.6kg. [@1,3] Rawat police arrested one
 suspect and recovered 1.7kg of hashish, while Saddar Bairooni police seized
 1.6kg, Saddar Wah police 1.4kg, Airport and Naseerabad police 1.3kg each,
-Ganjmandi police 1.28kg and Sadiqabad police 1.25kg. [@1] In a separate operation, Wah police arrested one alleged drug supplier and seized 1.4kg of cannabis. [@2]
+Ganjmandi police 1.28kg and Sadiqabad police 1.25kg. [@1,3] In a separate operation, Wah police arrested one alleged drug supplier and seized 1.4kg of cannabis. [@2]
 
 A police spokesperson said all possible measures were being taken to eliminate
-the menace of drugs from society. [@1]
+the menace of drugs from society. [@1,3]
