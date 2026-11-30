@@ -182,6 +182,10 @@ sources:
     url: https://srilanka.factcrescendo.com/english/a-misleading-post-labeling-the-katunayake-monk-drug-arrest-as-sri-lankas-largest-ever-trafficking-case
     publisher: Fact Crescendo Sri Lanka
     date: 2026-04-28
+  - title: Sri Lanka Detains 22 Monks Over Cannabis Smuggling From Thailand
+    url: https://laotimes.com/sri-lanka-detains-22-monks-over-cannabis-smuggling-from-thailand/
+    publisher: The Lao Times
+    date: 2026-04-28
 media:
   - kind: photo
     url: https://www.bbc.com/news/articles/cn4v4nzwj94o
@@ -203,15 +207,11 @@ media:
     media_url: https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2272655605.jpg?c=original&q=w_860,c_fill/f_avif
     publisher: CNN
     caption: 'Sri Lankan monks arriving to appear before a court after their arrest in Negombo on 26 April 2026. Photo: Ishara S. Kodikara/AFP/Getty Images via CNN'
-open_questions:
-  - The consignment is given as more than 110 kg in customs statements, about 112 kg in other reports and as 101.768 kg of kush plus 10.812 kg of hashish (about 112.6 kg) in the police account.
-  - Estimates of the haul's value differ, from over US$3.38 million to about US$3.5 million (Rs 1.1 billion), and no official breakdown of the valuation was published.
-  - The suspects' ages are given as 19 to 28 in early reports and 20 to 30 in the police account.
 ---
 
 On the night of 25–26 April 2026 police arrested 22 Sri Lankan monks returning from Thailand at
 Bandaranaike International Airport with 110 kg of kush hidden in their luggage, valued at about US$3.5
-million; it was reported as the country's largest single cannabis seizure. [@1,23,24,26,27,29,30,31,32,33] The Police Narcotics
+million; it was reported as the country's largest single cannabis seizure. [@1,23,24,26,27,29,30,31,32,33,37] The Police Narcotics
 Bureau's airport unit acted on intelligence [@4,5,10,12], and the monks were arrested at about 10.10 pm.
 [@20] Customs called it the largest single detection of kush at the airport.
 [@3,6,7,9,11,12,13,14,16,17,19,20,23,33,34]
@@ -219,20 +219,20 @@ Bureau's airport unit acted on intelligence [@4,5,10,12], and the monks were arr
 ## The luggage
 
 Each monk carried about 5 kg of kush, a particularly potent form of cannabis, behind false walls in
-identical luggage, among school supplies and sweets. [@2,3,6,8,9,10,11,13,15,16,17,18,19,20,23,26,27,30,31,32,33] A Police Narcotics Bureau account put the consignment at 101.768 kg of kush and 10.812 kg of hashish, about 112.6 kg in all. [@36] Customs gave
+identical luggage, among school supplies and sweets. [@2,3,6,8,9,10,11,13,15,16,17,18,19,20,23,26,27,30,31,32,33,37] A Police Narcotics Bureau account put the consignment at 101.768 kg of kush and 10.812 kg of hashish, about 112.6 kg in all. [@36] Customs gave
 the total as 242 pounds [@3,6,9,10,11,13,15,16,17,20,23]; one account found about 112 kilograms. [@12] The
 government news portal put the value at over US$3.45 million (1.1 billion rupees). [@5,10,15,22,26,27,28]
 
 The monks, aged 19 to 28 and mostly students from remote areas, had left for Thailand on 22 April on an
 all-expenses-paid four-day trip to Bangkok paid for by a sponsor. [@2,3,5,11,13,14,15,16,17,18,19,20,21,27,30,32] The monks were reportedly young men and based in Sri Lanka for higher education. [@26,28,35] Reports questioned whether all 22 were ordained, and a local outlet described them as men disguised as Buddhist monks, raising concern that criminal networks may be exploiting religious identity. [@34]
-Phones showed them enjoying the holiday in casual clothes. [@2,7,32] It was the first time monks had been
+Phones showed them enjoying the holiday in casual clothes. [@2,7,32,37] It was the first time monks had been
 arrested at the airport carrying drugs, the state-owned Daily News said. [@5,15,20,26,27,28,32,34]
 
 ## The organisers
 
 A 23rd monk, believed to have organised the trip, was later arrested in a Colombo suburb; police said he
 had told the others the parcels were "a donation" and that a van would collect them, and that they
-potentially did not know what they were carrying. [@2,18,31,32] Other investigators said three monks from a
+potentially did not know what they were carrying. [@2,18,31,32,37] Other investigators said three monks from a
 temple in Jamburaliya may have recruited 19 others through Facebook, that an alleged mastermind had been
 arrested at Meegahamulla in Gampaha, and that the group might have run a similar trip with 12 monks
 before. [@12] Investigators said an earlier group of monks had brought narcotics to Sri Lanka on a previous trip and hidden them at a house in Athurugiriya, where the owner was arrested. [@24] Police later named the organiser as a monk, Amithananda Thera, arrested after hiding in a
