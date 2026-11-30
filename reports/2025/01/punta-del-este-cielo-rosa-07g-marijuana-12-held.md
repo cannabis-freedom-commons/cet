@@ -66,27 +66,26 @@ sources:
     publisher: la diaria
     date: 2025-01-06
     language: es
-open_questions:
-  - 'It is unclear how many of the 12 detained were released: Infobae reported three, while eight of the 12 were charged and jailed.'
-  - The prosecutor's office is named as the second turn by Cadena del Mar and the third turn by Infobae; both name Jessica Pereira as the prosecutor.
-  - No value or laboratory confirmation was reported for the 0.7 grams of marijuana, which was one item in a mixed seizure.
-  - No final court outcome was reported; eight detainees began 120 days of pre-trial detention while the investigation continued.
-  - The hotel searches have no separate calendar date in the submitted article; the operation began on 4 January 2025.
+  - title: Cómo atraparon a los 12 argentinos acusados de vender tusi y LSD en fiestas de Punta del Este
+    url: https://www.infobae.com/sociedad/policiales/2025/01/05/como-atraparon-a-los-12-argentinos-acusados-de-vender-tusi-y-lsd-en-fiestas-de-punta-del-este/
+    publisher: Infobae
+    date: 2025-01-05
+    language: es
 ---
 
 The operation began in the early hours of Saturday 4 January 2025, when
 Maldonado's Departmental Anti-Drug Brigade stopped an Argentine couple on
 Avenida Aparicio Saravia. [@3] Twelve Argentine nationals were detained in the
-operation at resorts in the department of Maldonado. [@1] The couple was found
+operation at resorts in the department of Maldonado. [@1,4] The couple was found
 with four nylon wrappings of pink powder known as tusi, a synthetic drug. [@2]
 Police then searched rooms at two luxury hotels where the group was staying, the
-Barradas Park and the Park Hotel. [@1]
+Barradas Park and the Park Hotel. [@1,4]
 
 The police report recorded 0.7 grams of marijuana among the items seized in the
-searches. [@2] The same haul included 20 ecstasy tablets, 194 grams of tusi,
+searches. [@2,4] The same haul included 20 ecstasy tablets, 194 grams of tusi,
 20.6 grams of MDMA, six grams of a white crystalline substance, two
 Argentine-registered vehicles, phones and cash. [@2] Investigators said the
-drugs were intended for sale at electronic-music parties in Punta del Este. [@1]
+drugs were intended for sale at electronic-music parties in Punta del Este. [@1,4]
 
 Eight of the detainees, seven men and one woman, were charged with negotiating
 in narcotic substances and ordered to serve 120 days of pre-trial detention.
@@ -94,4 +93,3 @@ in narcotic substances and ordered to serve 120 days of pre-trial detention.
 of Buenos Aires province; several members were trap and freestyle musicians.
 [@1] Sources to the case said the evidence could bring prison terms of between
 two and a half and seven years. [@1]
-
