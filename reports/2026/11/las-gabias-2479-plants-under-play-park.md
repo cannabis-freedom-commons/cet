@@ -281,12 +281,16 @@ sources:
     url: https://www.ktiv.com/2026/11/27/police-find-marijuana-farm-hidden-underneath-childrens-playground/
     publisher: KTIV
     date: 2026-11-27
+  - title: Police find marijuana farm hidden underneath children’s playground
+    url: https://www.weau.com/video/2026/11/27/police-find-marijuana-farm-hidden-underneath-childrens-playground/
+    publisher: WEAU
+    date: 2026-11-27
 ---
 
 Guardia Civil officers arrested five people and kept three others under
 investigation. [@1,4,5,6,8,10,11,12,13,14,19,20,22,23,24,25,26,27,29,30,32,33,34] The find was in Las Gabias, near Granada, where officers
 uncovered a sophisticated underground structure for growing and processing
-marijuana, concealed beneath a children's play park. [@1,5,6,8,10,14,16,19,20,21,22,23,24,25,26,27,28,30,31,32,33] The alleged head of
+marijuana, concealed beneath a children's play park. [@1,5,6,8,10,14,16,19,20,21,22,23,24,25,26,27,28,30,31,32,33,35] The alleged head of
 the organisation was remanded in custody. [@1,6,7,8,12,13,15,17,19,20,21,22,23,25] The operation was named
 Nazarí-Sabika 04. [@1,4,6,7,10,11,13,15,17,19,21,22,25] It was carried out on 17 November after more than a year
 of investigation and comprised 13 searches at properties in Granada city,
