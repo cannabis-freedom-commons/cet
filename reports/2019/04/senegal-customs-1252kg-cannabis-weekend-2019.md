@@ -65,17 +65,15 @@ sources:
     publisher: SeneNews
     date: 2019-04-22
     language: fr
-open_questions:
-  - 'Accounts disagree on the Tambacounda seizure: KOACI reported more than 930 kg on Sunday 21 April, while customs reported 915 kg on Saturday 20 April; the customs figure is used.'
-  - Values for the 915 kg load differ between 64 million and 65 million CFA francs; the figure attributed to the customs chief is used.
-  - The article also mentions an 85 kg police seizure hidden in smoked fish with five arrests, which is a separate case and is not counted here.
-  - No charges or court outcome were reported for the person arrested in Kolda.
-  - The material was described as chanvre indien without laboratory confirmation.
-  - The Kolda patrol is dated only to the night of 19–20 April.
+  - title: 'Kolda : 337 kg de chanvre indien saisis par la Douane'
+    url: https://www.koldanews.com/2019/04/22/kolda-la-douane-met-la-main-sur-337-kg-de-chanvre-indien-a953966.html
+    publisher: KoldaNews
+    date: 2019-04-22
+    language: fr
 ---
 
 One person was arrested in Kolda and two motorcycles abandoned by suspected
-traffickers were seized. [@1] The truck's couriers fled when officers searched
+traffickers were seized. [@1,4] The truck's couriers fled when officers searched
 the vehicle. [@3]
 
 Customs reported 1,252 kg of chanvre indien (cannabis) seized that weekend along
@@ -84,11 +82,10 @@ seized by customs at Gouloumbou, a record for the region in years. [@2] The 915
 kg was hidden in a false bottom at the front of a refrigerated truck registered
 in Mali that had come from Guinea. [@3] The customs chief valued that load at 64
 million CFA francs. [@3] Customs valued the 337 kg seized in Kolda at more than
-20 million CFA francs. [@1] The Kolda seizure was made during a patrol on the
+20 million CFA francs. [@1,4] The Kolda seizure was made during a patrol on the
 night of 19–20 April at Bérécolon, in Médina El hadji commune at the
-Guinea-Bissau border, and at Thiéty near the Gambian border. [@1]
+Guinea-Bissau border, and at Thiéty near the Gambian border. [@1,4]
 
 The customs chief said steps were being taken with the prosecutor to find the
 presumed traffickers. [@3] He said he would ask the Tambacounda court to
 confiscate the truck. [@3]
-
