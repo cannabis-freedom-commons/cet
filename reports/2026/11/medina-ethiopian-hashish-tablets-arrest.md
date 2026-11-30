@@ -38,6 +38,11 @@ sources:
     publisher: صحيفة سبق
     date: 2026-11-28
     language: ar
+  - title: القبض على مخالف إثيوبي لترويجه الحشيش وأقراص مخدرة بالمدينة المنورة
+    url: https://ajel.sa/local/4k6gllx9d
+    publisher: صحيفة عاجل
+    date: 2026-11-28
+    language: ar
 open_questions:
   - No separate date for the arrest was given; 28 November 2026 is the publication date and is used as the incident date.
   - No quantity of hashish or count of regulated tablets was reported.
@@ -48,8 +53,8 @@ open_questions:
 
 Officers of the Special Tasks and Duties Force of Medina Region Police arrested
 an Ethiopian national described as a violator of the border-security system in
-the Medina region. [@1] He was accused of promoting hashish, a cannabis resin,
-together with tablets subject to medical circulation controls. [@1]
+the Medina region. [@1,2] He was accused of promoting hashish, a cannabis resin,
+together with tablets subject to medical circulation controls. [@1,2]
 
 Officers said they stopped the suspect and completed the statutory procedures
 against him. [@1] He was then referred to the competent authority to complete
@@ -62,4 +67,3 @@ Makkah, Medina, Riyadh and the Eastern Province and 999 in the rest of the
 kingdom. [@1] It also listed the General Directorate of Narcotics Control number
 995 and an email address, saying all reports are treated in strict confidence
 with no liability on the informant. [@1]
-
