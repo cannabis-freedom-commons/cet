@@ -31,6 +31,11 @@ sources:
     url: https://www.mallorca.com/en/magazin/news/hashish-taxi-stop-ibiza
     publisher: Mallorca.com
     date: 2026-11-27
+  - title: Detenido en Ibiza un menor de 16 años sorprendido con hachís
+    url: https://cadenaser.com/baleares/2026/11/27/detenido-en-ibiza-un-menor-de-16-anos-sorprendido-con-hachis-radio-ibiza/
+    publisher: Cadena SER
+    date: 2026-11-27
+    language: es
 open_questions:
   - The year 2026 is inferred because the stop on the night of 23 November was published on 27 November 2026.
   - The 100-gram weight was reported as approximate.
@@ -42,22 +47,21 @@ open_questions:
 
 The Guardia Civil detained a 16-year-old in Sant Josep de sa Talaia after
 finding about 100 grams of hashish hidden among his belongings while he was
-travelling in a taxi. [@1]
+travelling in a taxi. [@1,3]
 
 Officers of the Guardia Civil Sant Josep main post stopped the taxi during a
-citizen-security check on the night of 23 November. [@1] After inspecting the
+citizen-security check on the night of 23 November. [@1,3] After inspecting the
 vehicle and identifying its occupants, the officers noted that the passengers
-were very nervous. [@1] During the search they found several pieces of a brown
-substance of different sizes among one passenger's belongings. [@1]
+were very nervous. [@1,3] During the search they found several pieces of a brown
+substance of different sizes among one passenger's belongings. [@1,3]
 
 Tests determined that the substance was hashish weighing about 100 grams. [@1]
 Officers seized the substance and detained the minor as the suspected
-perpetrator of a drug offence against public health. [@1] The minor was
-subsequently placed at the disposal of the competent judicial authority. [@1]
+perpetrator of a drug offence against public health. [@1,3] The minor was
+subsequently placed at the disposal of the competent judicial authority. [@1,3]
 
 Officers from the Sant Josep de Sa Talaia station stopped the taxi on the night
 of 23 November. [@2]
 
 The Civil Guard seized the hashish and handed the teenager over to the judicial
 authorities. [@2]
-
