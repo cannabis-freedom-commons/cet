@@ -96,19 +96,21 @@ sources:
     publisher: Haberler.com
     date: 2026-11-26
     language: tr
-open_questions:
-    - No separate calendar date for the vehicle searches was published; 26 November 2026 is the article's publication date.
-    - The suspects are identified only by the initials A.D., İ.E. and A.K.; their ages and places of residence were not published.
+  - title: Antalya’da 9 kilo esrar ele geçirildi
+    url: https://www.medyagazete.com/haber/antalyada-9-kilo-esrar-ele-gecirildi
+    publisher: Medya Gazete
+    date: 2026-11-26
+    language: tr
 ---
 
 Antalya police detained three suspects, identified only as A.D., I.E. and A.K.,
 in connection with a vehicle search in Fettahlı Mahallesi in the Aksu district.
-[@1,2,3,5,6,7,8] The three were detained on suspicion of trading in and supplying narcotic
+[@1,2,3,5,6,7,8,9] The three were detained on suspicion of trading in and supplying narcotic
 or stimulant substances, the Turkish charge of uyuşturucu veya uyarıcı madde
-ticareti yapmak ve sağlamak. [@1,3,5,6,7,8]
+ticareti yapmak ve sağlamak. [@1,3,5,6,7,8,9]
 
 Officers searching two vehicles in Fettahlı Mahallesi seized 9 kilograms of
-esrar, the cannabis seized in this event. [@1,2,3,4,5,6,7,8] The search was carried out by
+esrar, the cannabis seized in this event. [@1,2,3,4,5,6,7,8,9] The search was carried out by
 teams of the Antalya Police Directorate anti-narcotics branch, the Narkotik
 Suçlarla Mücadele Şube Müdürlüğü, as part of its province-wide enforcement work.
 [@1,2,3,4,5,6,7,8] The provincial governor's office announced the operation in an official statement. [@6,8]
