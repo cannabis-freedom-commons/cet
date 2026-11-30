@@ -49,6 +49,11 @@ sources:
     publisher: RCI
     date: 2023-01-25
     language: fr
+  - title: 320 kilos d'herbe de cannabis saisis par les forces armées aux Antilles
+    url: https://www.martinique.franceantilles.fr/actualite/faitsdivers/320-kilos-dherbe-de-cannabis-saisis-par-les-forces-armees-aux-antilles-921228.php
+    publisher: France-Antilles Martinique
+    date: 2023-01-27
+    language: fr
 open_questions:
   - The number of crew members taken into custody was not published, so no arrested figure is recorded.
   - The vessel's provenance and flag were not publicly disclosed, so the map point is an approximate high-seas location west of the Grenadines.
@@ -59,10 +64,10 @@ open_questions:
 ---
 
 The French surveillance frigate Ventôse intercepted a suspect fishing boat on
-the high seas west of the Grenadines on 23 January 2023. [@2] The interception
+the high seas west of the Grenadines on 23 January 2023. [@2,3] The interception
 occurred during a Caribbean maritime surveillance patrol when the frigate closed
 on the suspicious vessel. [@2] French sailors recovered 12 bales holding a total
-of 320 kg of cannabis herb that tested positive after recovery. [@1] The French
+of 320 kg of cannabis herb that tested positive after recovery. [@1,3] The French
 sailors took the fishing vessel's crew into custody. [@1]
 
 The fishing boat had no identification marks and did not respond to radio
@@ -74,4 +79,3 @@ The seized cannabis was to be destroyed in the presence of French authorities
 under international law. [@1] The vessel's identification documents established
 its provenance and links to a cross-border trafficking network, but the ministry
 did not publicly disclose that provenance. [@2]
-
