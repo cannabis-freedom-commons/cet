@@ -61,6 +61,10 @@ sources:
     url: https://timesofindia.indiatimes.com/city/bengaluru/4-arrested-for-growing-selling-ganja-in-villa/articleshow/86595832.cms
     publisher: The Times of India
     date: 2021-09-29
+  - title: 'Bengaluru: Gang which grew Hydro Ganja using artificial lights arrested, drugs worth Rs 1 crore seized'
+    url: https://indianexpress.com/article/cities/bangalore/bengaluru-hydro-ganja-gang-police-7538657/
+    publisher: The Indian Express
+    date: 2021-09-28
 open_questions:
     - The Times of India says Aldin was arrested on a Sunday, which would be 26 September 2021, while the other two outlets reported the arrests on 28-29 September, so the exact day is uncertain.
     - The accused men's names are spelled differently across the three outlets, and this report follows The New Indian Express spellings.
@@ -72,6 +76,8 @@ open_questions:
     - A separate Hennur police case in the same article about two Nigerian nationals with 31 kg of marijuana is a different event and is left out here.
     - A Times of India account of the same arrests says police seized 130 hydroponic ganja plants and 12.8 kg of dry hydroponic ganja, while the report uses 13 plants and 12.85 kg from other outlets.
     - That Times of India account prices hydroponic ganja at over Rs 5,000 for 10 grams, while another cited outlet gives Rs 4,000 to Rs 5,000 per gram.
+    - Plant counts of 130 and 13 have both been published for the same arrests, so no plant figure is given.
+    - No calendar date was given for the Sunday 1.30 pm arrests; 26 September 2021 is inferred from the 28 September 2021 publication date.
 media:
   - kind: photo
     url: https://timesofindia.indiatimes.com/city/bengaluru/4-arrested-for-growing-selling-ganja-in-villa/articleshow/86595832.cms
@@ -81,24 +87,24 @@ media:
 ---
 
 Bengaluru's Central Crime Branch arrested four men, including two Iranian
-nationals, for growing and selling hydroponic ganja. [@2,4] A police team headed by inspectors Deepak R and BS Ashok made the arrests. [@4] Police named the
+nationals, for growing and selling hydroponic ganja. [@2,4,5] A police team headed by inspectors Deepak R and BS Ashok made the arrests. [@4] Police named the
 Iranians as 34-year-old Javad Rostampour Ghotb Aldin and 35-year-old Shir
 Mohammadi Barogh, both from Tehran, and the other two as Mohammed Mohsin Uz
 Zaman, 31, and Mohsin Khan, 30. [@2] Officers picked up the four after a tip-off
-that they had come by car to sell drugs at Kaveri Nagar in DJ Halli. [@2] Police
+that they had come by car to sell drugs at Kaveri Nagar in DJ Halli. [@2,5] Police
 said the two Iranians were staying illegally in the city after their visas had
 expired. [@2] Aldin had previously been arrested once by Narcotics Control
 Bureau sleuths and twice by Yeshwantpur police for peddling, and he continued
 the racket after being granted bail. [@1]
 
 Police said they seized 12.85 kg of hydro ganja along with LSD strips, valuing
-the haul at Rs 1 crore. [@2] Officers also recovered 13 hydroponic ganja plants
+the haul at Rs 1 crore. [@2,5] Officers also recovered 13 hydroponic ganja plants
 and growing equipment including LED lights, heaters and temperature regulators.
-[@3] Officers also recovered bushweed ganja, container jars, vacuum packing containers, a weighing machine, a car and mobile phones. [@4] The gang sold hydro ganja at Rs 4,000 to Rs 5,000 per gram. [@3] They sold
+[@3,5] Officers also recovered bushweed ganja, container jars, vacuum packing containers, a weighing machine, a car and mobile phones. [@4] The gang sold hydro ganja at Rs 4,000 to Rs 5,000 per gram. [@3] They sold
 the contraband to students, businessmen and IT professionals. [@2]
 
 The accused had ordered the seeds and equipment on the dark web and grown the
-crop in a rented villa in Bidadi using UV lights and LED lamps. [@2] Police said the main suspect grew hydroponic ganja at a villa in a golf village off Bidadi, about 30 km from Bengaluru. [@4] Aldin had
+crop in a rented villa in Bidadi using UV lights and LED lamps. [@2,5] Police said the main suspect grew hydroponic ganja at a villa in a golf village off Bidadi, about 30 km from Bengaluru. [@4] Aldin had
 first grown hydroponic weed on a trial basis in a fish tank at his rented house
 in Kammanahalli. [@1] He had learned the method from a ‘Marijuana Bible’ bought
 on an e-commerce portal, police said. [@1] Aldin had come from Tehran to
