@@ -59,10 +59,10 @@ sources:
     url: https://local12.com/news/nation-world/gary-crain-arrested-drug-charges-narcotics-team-search-warrant-hickory-grove-road-marijuana-plants-seized-schedule-controlled-substances-uv-grow-lights-paraphernalia-cultivation-maintaining-dwelling-police-investigation-evidence-cincinnati-law-enforcemen
     publisher: WKRC
     date: 2026-08-10
-open_questions:
-    - The plants were described only as believed to be marijuana, with no laboratory confirmation reported.
-    - The suspected Schedule II and Schedule III substances were not identified by type or weight, so they are excluded from the cannabis figures.
-    - No court outcome beyond the charges was reported, and no date was given for the next court appearance.
+  - title: 'Man arrested after suspected marijuana grow operation discovered in home: deputies'
+    url: https://bakersfieldnow.com/news/nation-world/gary-crain-arrested-drug-charges-narcotics-team-search-warrant-hickory-grove-road-marijuana-plants-seized-schedule-controlled-substances-uv-grow-lights-paraphernalia-cultivation-maintaining-dwelling-police-investigation-evidence-cincinnati-law-enforcemen
+    publisher: Bakersfield Now
+    date: 2026-08-10
 media:
   - kind: photo
     url: https://local12.com/news/nation-world/gary-crain-arrested-drug-charges-narcotics-team-search-warrant-hickory-grove-road-marijuana-plants-seized-schedule-controlled-substances-uv-grow-lights-paraphernalia-cultivation-maintaining-dwelling-police-investigation-evidence-cincinnati-law-enforcemen
@@ -72,7 +72,7 @@ media:
 ---
 
 Franklin County sheriff's deputies arrested Gary Crain after searching his home
-on Hickory Grove Road in Huntland, Tennessee. [@1,3] He was charged with five
+on Hickory Grove Road in Huntland, Tennessee. [@1,3,6] He was charged with five
 offences, including manufacture, sale and delivery of a Schedule 6 controlled
 substance. [@2,3,4,5] The other charges were possession of a Schedule II substance,
 possession of a Schedule III substance, felony possession of drug paraphernalia
@@ -82,11 +82,11 @@ The Franklin County Sheriff's Office Narcotics Team carried out the search under
 a warrant at a home in the 1600 block of Hickory Grove Road. [@1,4] Both outlets
 say the search took place on a Wednesday in Huntland, which the sheriff's office
 attributes to its Narcotics Team. [@2] The search warrant was executed on 29 July 2026. [@4,5] During the search deputies found 246
-plants believed to be marijuana. [@1,3,4,5] Deputies also found a substance believed
+plants believed to be marijuana. [@1,3,4,5,6] Deputies also found a substance believed
 to be a Schedule II controlled substance and another believed to be a Schedule
-III controlled substance, with no type or weight given. [@2,4] They also seized
+III controlled substance, with no type or weight given. [@2,4,6] They also seized
 multiple UV grow lights and other items described as paraphernalia linked to the
-cultivation of marijuana. [@2,3,4,5]
+cultivation of marijuana. [@2,3,4,5,6]
 
 The sheriff's office said the investigation remains ongoing. [@2] The sheriff's
 office presented the plants and equipment as an indoor home grow operation, but
