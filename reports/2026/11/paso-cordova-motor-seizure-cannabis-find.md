@@ -39,6 +39,11 @@ sources:
     publisher: Policía de Río Negro
     date: 2026-11-28
     language: es
+  - title: Un sospechoso de robo se refugió en su casa y la policía le encontró marihuana
+    url: https://www.anroca.com.ar/noticias/2026/11/28/234759-un-sospechoso-de-robo-se-refugio-en-su-casa-y-la-policia-le-encontro-marihuana
+    publisher: ANR
+    date: 2026-11-28
+    language: es
 open_questions:
   - No weight, plant count or other quantity was published for the cannabis-like substance, so no cannabis quantity is recorded.
   - The substance was described only as plant material similar to marijuana with leaves and roots, with no laboratory or field-test confirmation reported.
@@ -49,20 +54,19 @@ open_questions:
 ---
 
 Officers of the Destacamento 166° de Paso Córdova carried out the investigative
-tasks that led to a court-ordered search. [@1] The investigation had begun after
-a motorcycle was stolen on 22 November. [@1] Days later the victim expanded the
+tasks that led to a court-ordered search. [@1,2] The investigation had begun after
+a motorcycle was stolen on 22 November. [@1,2] Days later the victim expanded the
 complaint after identifying the alleged perpetrator while he was riding the
-stolen vehicle. [@1] According to the complaint, after a pursuit the man
+stolen vehicle. [@1,2] According to the complaint, after a pursuit the man
 abandoned the motorcycle and continued his flight on foot, allegedly pointing a
-firearm at the victim. [@1]
+firearm at the victim. [@1,2]
 
 During the afternoon of that Friday officers carried out the judicial procedure
 at a house on Calle Cabo de Hornos in Paso Córdova, where they located and
-seized a motorcycle motor whose identification number had been removed. [@1]
+seized a motorcycle motor whose identification number had been removed. [@1,2]
 
 While continuing the inspection of the property officers found a bag inside a
 refrigerator containing plant material similar to marijuana, with leaves and
-roots. [@1] After the find the Federal Prosecutor's Office intervened and opened
+roots. [@1,2] After the find the Federal Prosecutor's Office intervened and opened
 the corresponding proceedings for a suspected violation of the Narcotics Law.
-[@1] A 17-year-old adolescent was listed as involved in those proceedings. [@1]
-
+[@1,2] A 17-year-old adolescent was listed as involved in those proceedings. [@1,2]
