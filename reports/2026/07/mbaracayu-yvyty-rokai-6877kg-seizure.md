@@ -52,6 +52,12 @@ sources:
     publisher: Hoy
     date: 2026-07-19
     language: es
+  - title: Incautan en Paraguay casi 7 toneladas de marihuana que tenían Brasil como destino
+    url: https://proceso.hn/incautan-en-paraguay-casi-7-toneladas-de-marihuana-que-tenian-brasil-como-destino/
+    publisher: Proceso Digital
+    date: 2026-07-18
+    language: es
+    archived: https://web.archive.org/web/20260720150522id_/https://proceso.hn/incautan-en-paraguay-casi-7-toneladas-de-marihuana-que-tenian-brasil-como-destino/
 open_questions:
   - The initial find was reported the day before the 18 July 2026 removal amid bad weather; 18 July is used as the incident date because it is the announcement date.
   - No suspects were named, detained or charged; the reports say the investigation continues to identify those responsible.
@@ -62,8 +68,8 @@ open_questions:
 
 Members of Paraguay's Armed Forces and National Police seized almost seven
 tonnes of marijuana stored in a nature reserve administered by the Itaipu
-hydroelectric plant for shipment to Brazil. [@1] Those guarding the cache fled
-into dense woods when forces reached the site, so no arrests were made. [@1]
+hydroelectric plant for shipment to Brazil. [@1,3] Those guarding the cache fled
+into dense woods when forces reached the site, so no arrests were made. [@1,3]
 Anti-drug prosecutor Luis Escobar took charge of the case and ordered the whole
 load moved to the naval base at Ciudad del Este, while the investigation
 continues to identify those responsible for the stockpile. [@2]
@@ -75,13 +81,12 @@ northern Alto Paraná. [@2] The find was made in the area of Colonia Yvytu Roká
 also identified as the perimeter of Colonia Guaraní, following intelligence work
 by the Alto Paraná police. [@2] The drugs lay inside the protection fringe of
 the Yvyty Rokai Nature Reserve, which is managed by the hydroelectric plant
-shared by Brazil and Paraguay. [@1] The load of pressed marijuana was ready to
+shared by Brazil and Paraguay. [@1,3] The load of pressed marijuana was ready to
 be sent by speedboats to Brazilian territory as part of a transfer planned by a
 criminal group. [@2]
 
 Officials ruled out laboratories or marijuana plantations in the reserve, saying
 the difficult-to-access protected area of more than 4,800 hectares had served
-only as a storage place before the planned move to Brazil. [@1] Strong winds and
+only as a storage place before the planned move to Brazil. [@1,3] Strong winds and
 dangerous waves on the lake prevented the use of small boats, so larger naval
 vessels were brought in to remove the bulky load. [@2]
-
