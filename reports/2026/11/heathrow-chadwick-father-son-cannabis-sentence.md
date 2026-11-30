@@ -83,6 +83,10 @@ sources:
     url: https://www.thegazellenews.com/father-son-jailed-for-smuggling-500000-cannabis-into-uk/
     publisher: The Gazelle News
     date: 2026-11-26
+  - title: Father and son jailed for smuggling 50kg of cannabis into UK from Thailand
+    url: https://uk.news.yahoo.com/father-son-jailed-smuggling-50kg-102130580.html
+    publisher: Yahoo News UK
+    date: 2026-11-25
 media:
   - kind: photo
     url: https://www.bbc.com/news/articles/cqn4e1dm3dk8o
@@ -118,15 +122,15 @@ media:
 
 Alec Peter Chadwick, 39, and Riley Peter Emerson-Chadwick, 20, were arrested by
 Border Force officers at Heathrow Airport after boarding a plane from Bangkok,
-Thailand, in July. [@1,2,3,4,5,6,7,8] Officers found 33.5 kg of cannabis in Emerson-Chadwick's
-luggage and 16.75 kg in his father's luggage. [@1,2,3,4,5,6,7,8] The pair appeared at
+Thailand, in July. [@1,2,3,4,5,6,7,8,9] Officers found 33.5 kg of cannabis in Emerson-Chadwick's
+luggage and 16.75 kg in his father's luggage. [@1,2,3,4,5,6,7,8,9] The pair appeared at
 Wimbledon Magistrates' Court on 15 July 2026 and pleaded guilty to smuggling
-cannabis. [@1,2,3,6,7,8]
+cannabis. [@1,2,3,6,7,8,9]
 
 The cannabis was worth £500,000. [@1,2,3,4,5,6,7,8] At Isleworth Crown Court, unemployed
 Chadwick, of Millbrook, Southampton, was sentenced to two years and eight months
-in prison. [@1,2,3,4,5,6,7,8] Emerson-Chadwick, a labourer of Christchurch, Bournemouth, was
-sentenced to two years. [@1,2,3,4,5,6,7,8]
+in prison. [@1,2,3,4,5,6,7,8,9] Emerson-Chadwick, a labourer of Christchurch, Bournemouth, was
+sentenced to two years. [@1,2,3,4,5,6,7,8,9]
 
 The National Crime Agency, which led the investigation, said there had been an
 explosion in the number of drug couriers trying to smuggle cannabis into the UK.
