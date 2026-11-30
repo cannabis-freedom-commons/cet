@@ -96,6 +96,10 @@ sources:
     publisher: FOX17
     date: 2026-08-03
     language: en
+  - title: Coast Guard seizes over $2.8M in marijuana off the Caribbean with support from HSC-Ocean
+    url: https://www.news.uscg.mil/Doing-Business/Photos/igphoto/2003968399/
+    publisher: United States Coast Guard News
+    archived: https://web.archive.org/web/20260814060303id_/https://www.news.uscg.mil/Doing-Business/Photos/igphoto/2003968399/
 media:
   - kind: photo
     url: https://www.stripes.com/branches/coast_guard/2026-07-28/coast-guard-seizes-marijuana-bahamas-22389248.html
@@ -141,7 +145,7 @@ Dwight Newbold, 55, Corderro McBride, 35, and Kendall Thomas, 46, were arraigned
 
 ## The interception
 
-The Coast Guard said the crew of the cutter Charles Sexton boarded the suspected drug-smuggling vessel on behalf of the defence force. [@1,2,3,4,6,11,13] The three men aboard were handed to the Royal Bahamas Defence Force for prosecution, and the narcotics were held there. [@2,3,6,7,9,10,11,12,13] The Coast Guard estimated the marijuana's value at $2.8 million. [@2,3,6,7,10,11,12,13]
+The Coast Guard said the crew of the cutter Charles Sexton boarded the suspected drug-smuggling vessel on behalf of the defence force. [@1,2,3,4,6,11,13,14] The three men aboard were handed to the Royal Bahamas Defence Force for prosecution, and the narcotics were held there. [@2,3,6,7,9,10,11,12,13] The Coast Guard estimated the marijuana's value at $2.8 million. [@2,3,6,7,10,11,12,13,14]
 
 Lt. Peter Fager, commanding officer of the Charles Sexton, said the interception showed the strength of the partnership and the shared commitment to combating transnational organised crime in the region. [@2,3,6,10,13]
 
