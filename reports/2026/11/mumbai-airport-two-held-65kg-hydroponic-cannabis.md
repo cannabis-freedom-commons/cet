@@ -1,0 +1,82 @@
+---
+code: W0V09Z
+added_at: "2026-11-30T12:54:24.982188Z"
+date: 2026-11-28
+country: in
+place: Chhatrapati Shivaji Maharaj International Airport, Mumbai, Maharashtra
+coordinates: [19.09, 72.8656]
+precision: locality
+type: arrest
+also: [seizure]
+title: Two held at Mumbai airport with 6.5 kg hydroponic cannabis
+summary: >-
+  Customs officers arrested two passengers arriving from Bangkok at Mumbai airport on 27-28 November 2026 with about 6.5 kg of hydroponic cannabis. The cannabis cases were part of wider airport operations totalling about Rs 39.8 crore in drugs and gold that led to nine arrests.
+figures:
+  arrested: 2
+  kg_seized: 6.5
+  value:
+    amount: 22700000
+    currency: INR
+details:
+  agencies: ['Air Intelligence Unit (AIU), Customs Zone-III']
+  agency_types: [customs]
+  products:
+    - {product: flower, kg: 6.5}
+  activity: [smuggling]
+  setting: [airport]
+  case_stage: investigation
+  period: {start: 2026-11-27, end: 2026-11-28}
+  date_precision: exact
+  region: Maharashtra
+data_sources:
+  details.activity: [2]
+  details.agencies: [2]
+  details.agency_types: [2]
+  details.case_stage: [2]
+  details.period: [2]
+  details.products: [2]
+  details.setting: [2]
+  figures.arrested: [2]
+  figures.kg_seized: [2]
+  figures.value: [2]
+status: verified
+created_by_model: muse/muse-spark-1.3#xhigh
+submission: da4e945b1e29d5b624bca4fb6b86f86f
+tags: [mumbai, airport, hydroponic-weed, bangkok-route, customs]
+sources:
+  - title: मुंबई विमानतळावर ३९.८ कोटींचे ड्रग्ज, सोने जप्त; ९ जणांना अटक
+    url: https://marathi.freepressjournal.in/mumbai/mumbai-airport-customs-seize-drugs-and-gold-worth-rs-39-8-crore-nine-arrested-12-kg-ketamine-worth-rs-36-crore
+    publisher: Free Press Journal Marathi
+    date: 2026-11-29
+    language: mr
+  - title: Mumbai Customs seize Rs 39.8 crore worth of drugs, gold; 9 arrested in multiple operations
+    url: https://www.reporterworldnews.com/news/india/2026/11/28/mumbai-customs-drug-gold-seizures-arrest
+    publisher: Reporter World News
+    date: 2026-11-28
+open_questions:
+  - No names, nationalities, flight numbers or concealment method were published for the two cannabis passengers.
+  - No detention measure, charges beyond arrest under the NDPS Act, or court outcome was reported.
+  - The Rs 2.27 crore cannabis value is the customs estimate reported in the English account; the Marathi account gives no cannabis value.
+  - The ketamine and gold figures from the same operation round are context only and are not counted in cannabis figures.
+---
+
+Air Intelligence Unit officers at Mumbai’s Chhatrapati Shivaji Maharaj
+International Airport arrested two passengers arriving from Bangkok on 27 and 28
+November 2026 after finding hydroponic cannabis in their possession. [@2] Both
+passengers were arrested under the Narcotic Drugs and Psychotropic Substances
+(NDPS) Act, 1985. [@2] The two cannabis arrests were part of a wider set of
+customs operations at the airport that led to nine arrests in total. [@2]
+
+In the two cannabis cases officers seized around 6.5 kg of hydroponic cannabis,
+which the English-language account valued at Rs 2.27 crore. [@2] The Marathi
+account reports the same seizure as 6.5 kg of hydroponic ganja taken from two
+passengers who had arrived in Mumbai. [@1] The reports describe the drug as
+hydroponic cannabis, reported in Marathi as hydroponic ganja. [@1]
+
+The same enforcement round included a 27 November seizure by AIU officers of
+Customs Zone-III of around 12 kg of ketamine valued at about Rs 36 crore. [@2]
+Officers also seized 1,443 grams of concealed 24-carat gold valued at about Rs
+1.57 crore from five other arriving passengers, bringing the reported combined
+total to about Rs 39.8 crore. [@2] Customs sources said further investigation
+into all the cases was under way. [@2]
+
