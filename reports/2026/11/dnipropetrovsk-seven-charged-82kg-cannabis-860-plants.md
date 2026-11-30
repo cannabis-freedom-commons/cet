@@ -98,6 +98,11 @@ sources:
     publisher: "49000"
     date: 2026-11-26
     language: uk
+  - title: 'На Дніпропетровщині викрили наркогрупу: вилучили наркотиків майже на 50 млн гривень'
+    url: https://www.prikhist.com/2026/11/26/na-dnipropetrovshchyni-vykryly-narkohrupu-vyluchyly-narkotykiv-majzhe-na-50-mln-hryven/
+    publisher: Прихист
+    date: 2026-11-26
+    language: uk
 media:
   - kind: photo
     url: https://ua.news/cn/ukraine/na-dnipropetrovshchini-vikrili-grupu-iaka-oblashtuvala-tri-plantatsiyi-kanabisu
@@ -143,20 +148,20 @@ media:
 
 Seven members of a Dnipropetrovsk drug group were notified of suspicion for
 illegally growing cannabis and trafficking drugs. [@1,3,4,5,6,7,9,10,11] Each member had a separate role in the production and was responsible for keeping the operation secret. [@10] The charges carry a maximum of 10 years in prison with confiscation of property. [@4,6,7] One suspect serves as an
-inspector at a Dnipro correctional colony. [@1,3,5,6,7,9,11] Police said the inspector organised the guarding of the illegal plantations. [@7] Patrol-police TacTeam officers, the KORD special unit and police dog handlers provided support during the detention. [@5] A court ordered detention for
-three suspects, allowing bail of 2 to 4 million hryvnias each. [@1,3,4,6,8,9,11] Pretrial
-measures for the four other suspects were still being decided. [@1,6,9,11] Investigators were also checking whether other people were involved in the drug business. [@8,9] The
+inspector at a Dnipro correctional colony. [@1,3,5,6,7,9,11,12] Police said the inspector organised the guarding of the illegal plantations. [@7] Patrol-police TacTeam officers, the KORD special unit and police dog handlers provided support during the detention. [@5] A court ordered detention for
+three suspects, allowing bail of 2 to 4 million hryvnias each. [@1,3,4,6,8,9,11,12] Pretrial
+measures for the four other suspects were still being decided. [@1,6,9,11,12] Investigators were also checking whether other people were involved in the drug business. [@8,9] The
 Dnipropetrovsk Regional Prosecutor's Office oversees the proceedings and the
 pre-trial investigation is continuing. [@1]
 
-Officers carried out 44 searches and seized more than 82 kg of cannabis. [@1,3,4,5,6,7,9,10,11]
+Officers carried out 44 searches and seized more than 82 kg of cannabis. [@1,3,4,5,6,7,9,10,11,12]
 They also seized 860 cannabis plants and five firearms. [@1,3,5,6,7,9,10,11] They also seized
 24,000 euros in cash, along with vehicles and equipment for growing and
 packaging cannabis. [@2,3,4,5,6,9,11] Officers also seized mobile phones, bank cards and draft notes, police said. [@7] During the searches one of the suspects tried to destroy the drugs but failed to dispose of the evidence. [@6] Prosecutors estimated the seized drugs could have been
-sold for almost 50 million hryvnias. [@1,3,4,5,6,7,9,10,11]
+sold for almost 50 million hryvnias. [@1,3,4,5,6,7,9,10,11,12]
 
 At the beginning of 2026 the suspects established three hidden cannabis
-plantations in Kryvyi Rih and Kamianske districts. [@1,3,5,6,9,11] At least 500 plants were grown on each plot. [@3,5,6,7,9,11] They hid the plantations
+plantations in Kryvyi Rih and Kamianske districts. [@1,3,5,6,9,11,12] At least 500 plants were grown on each plot. [@3,5,6,7,9,11] They hid the plantations
 among agricultural crops, dense vegetation and in shelterbelts. [@1,3,5,6,7,10,11] Members
 tended the plants, harvested and dried the crop, and produced cannabis for sale.
 [@1,5,6,9] The cut plants were taken to the members' own homes, where they were dried, ground and packed into separate batches for sale. [@7,10] Members drove to the fields in a different car each time to avoid attracting attention. [@7] They sold the cannabis in wholesale and retail quantities across the region
