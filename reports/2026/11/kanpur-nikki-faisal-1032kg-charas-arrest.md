@@ -73,13 +73,11 @@ sources:
     publisher: Dainik Bhaskar
     date: 2026-11-26
     language: hi
-open_questions:
-  - The quantity was given as 10 kg by the Times of India and as 10.320 kg in 19 bundles by Navbharat Live and Dainik Jagran; the more precise figure is used.
-  - 'Accounts differ on the purchase price: Navbharat Live reported 25,000 rupees per kilogram, while the Times of India quoted Nikki as saying she paid 25 lakh rupees for the consignment.'
-  - Reports name Ajmer Sharif, Jaipur and Mumbai as destinations, and the Times of India said the pair initially claimed they were travelling from Lucknow to Ajmer Sharif.
-  - No charges or court outcome were reported; the case was at the investigation stage.
-  - It was not reported whether further members of the network, including Nikki's relatives in Mumbai, were arrested.
-  - The exact calendar date rests on accounts describing the arrest as taking place on Thursday morning and on their 26 November 2026 publication date.
+  - title: ड्रग्स तस्करी का बड़ा खेल! कानपुर में बुर्के की आड़ में पुलिस को चुनौती देती थी निक्की, मोबाइल रिकार्डिंग से खुला राज
+    url: https://www.jagran.com/uttar-pradesh/kanpur-city-kanpur-drug-trafficker-niki-arrested-used-burqa-to-evade-police-40451535.html
+    publisher: Dainik Jagran
+    date: 2026-11-28
+    language: hi
 ---
 
 Nazirabad police in Kanpur arrested Shazia alias Nikki, wife of slain
@@ -87,19 +85,19 @@ history-sheeter Saeed Nate, and her associate Faisal. [@2] DCP Central Atul
 Kumar Srivastava said the pair were detained during a checking drive early on
 Thursday, 26 November 2026, near the railway boundary on the road from Gumti
 Crossing towards Coca-Cola Chauraha. [@2,4] Officers seized 19 bundles of charas
-weighing 10 kg 320 g. [@1,4] Police valued the seized charas at 10 crore rupees.
-[@1]
+weighing 10 kg 320 g. [@1,4] Officers found the 10.320 kg of charas in two backpacks. [@5] Police valued the seized charas at 10 crore rupees.
+[@1,5]
 
 The two had come from Nepal by tourist bus and were preparing to hand the charas
-to associates for onward supply through Jaipur and Mumbai. [@3] Police said the couple bought charas cheaply in Nepal and sometimes in Bihar and supplied it in Kanpur, nearby districts, Ajmer and Mumbai. [@4] During
+to associates for onward supply through Jaipur and Mumbai. [@3] Police said the couple bought charas cheaply in Nepal and sometimes in Bihar and supplied it in Kanpur, nearby districts, Ajmer and Mumbai. [@4] Police said Nikki threatened gang members and, wearing a burqa with her lover, brought charas from Nepal for supply in Siddharth Nagar, Bahraich, Nanpara, Kanpur, Ajmer and Mumbai. [@5] During
 questioning Nikki said she had bought the charas in Nepal for 25 lakh rupees.
 [@2] The network bought charas at 25,000 rupees a kilogram and sold it for up to
 one crore rupees a kilogram. [@1] Officers also recovered 8,600 Indian rupees,
 275 Nepali rupees and bus tickets from the pair. [@1]
 
 A message on Nikki's phone warned her not to come to Kanpur because police had
-laid a trap. [@1] Nikki's husband Saeed Nate was shot dead in March 2012 and his
+laid a trap. [@1,5] Nikki answered the warning by saying she was wearing a burqa and that police do not check women. [@5] Nikki's husband Saeed Nate was shot dead in March 2012 and his
 associates then handed her control of his network. [@3] About five years ago a relative brought her into drug trafficking and gave her contacts in Nepal and Mumbai. [@3] Faisal is 12 years younger than Nikki and began living with her a few years after her husband was murdered. [@3] Police said Nikki had
 moved her son, daughter and son-in-law to Mumbai, where they helped distribute
 the drugs. [@2] Jagran reported that she wore a burqa to travel by tourist bus while smuggling, and that her children and relatives in Mumbai were also part of the gang. [@3] Srivastava said the accused named alleged smugglers in Nepal and
-Mumbai and teams had been sent to trace them. [@2] Srivastava said teams were also looking for more traffickers, including Nikki's relative, and tracing a gang in Ajmer. [@3] A case was registered against both under the NDPS Act, and police were searching for other gang members through the seized phone and other contacts. [@4]
+Mumbai and teams had been sent to trace them. [@2] Srivastava said teams were also looking for more traffickers, including Nikki's relative, and tracing a gang in Ajmer. [@3] Station house officer Pawan Kumar Singh said the search for the 'chacha' protector continues and a team will soon go to Ajmer, where her second gang is based. [@5] A case was registered against both under the NDPS Act, and police were searching for other gang members through the seized phone and other contacts. [@4]
