@@ -59,26 +59,24 @@ sources:
     publisher: مصراوي
     date: 2026-11-27
     language: ar
-open_questions:
-  - No weight was given for the hashish seized, so no quantity can be reported.
-  - The reports do not say whether the man was charged, held in custody or released.
-  - No name or age was published for the man.
-  - The three accounts reproduce the same Interior Ministry statement rather than independent reporting.
-  - The arrest date rests on Masrawy's statement that it happened on the day of publication; no separate police statement date was given.
+  - title: أمن الجيزة يضبط عاطل يروج المواد المخدرة بأكتوبر
+    url: https://akhbarelyom.com/news/newdetails/4914759/1/%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9-%D9%8A%D8%B6%D8%A8%D8%B7-%D8%B9%D8%A7%D8%B7%D9%84-%D9%8A%D8%B1%D9%88%D8%AC-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D9%85%D8%AE%D8%AF%D8%B1%D8%A9
+    publisher: أخبار اليوم
+    date: 2026-11-27
+    language: ar
 ---
 
 Egypt's Interior Ministry said it had identified and arrested a man shown in a
-social-media video selling drugs beside a school in Giza Governorate. [@1]
+social-media video selling drugs beside a school in Giza Governorate. [@1,4]
 Police said the man was an unemployed resident of the Third of October police
 district in 6th of October City, and that officers found a quantity of hashish
-and a mobile phone in his possession. [@1]
+and a mobile phone in his possession. [@1,4]
 
 Security services spotted the video online and checks and inquiries led them to
 identify him. [@2] Giza detectives arrested him in 6th of October City on 27
 November 2026, the day the accounts were published. [@3] Under questioning he
 admitted the offence, saying he was in a street within his home police district
-and held the drugs for sale. [@1]
+and held the drugs for sale. [@1,4]
 
 The Interior Ministry said the required legal measures had been taken against
-him. [@1]
-
+him. [@1,4]
