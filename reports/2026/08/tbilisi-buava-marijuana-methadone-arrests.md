@@ -45,6 +45,11 @@ sources:
     url: https://oc-media.org/three-arrested-following-death-of-abkhazian-blogger-in-tbilisi
     publisher: OC Media
     date: 2026-08-31
+  - title: Пользователи соцсетей поспорили о версиях смерти Буавы
+    url: https://www.kavkaz-uzel.eu/articles/426291
+    publisher: Кавказский узел
+    date: 2026-09-03
+    language: ru
 open_questions:
   - The Russian article describes the woman arrested for abandonment as Buava's female friend, while the prosecutor's account in OC Media identifies V.K. as a 'he' who brought methadone to the flat; the report follows the arrests coverage and does not resolve who used methadone with Buava.
   - No separate cannabis weight was published, only that marijuana and methadone together were found in 10 packages, so no kilograms are recorded.
@@ -73,9 +78,8 @@ life-threatening condition. [@2]
 
 Buava was found dead in his rented flat in Tbilisi's Didi Dighomi district on 27
 August, days after his death, after neighbours were alerted by a strong odour.
-[@2] Investigators said Buava lived alone in the rented flat in Didi Dighomi.
+[@2] Buava was buried at Mukhatgverdi cemetery in Tbilisi on 2 September, with hundreds attending and applauding as he was laid to rest, according to Paper Kartuli. [@4] Investigators said Buava lived alone in the rented flat in Didi Dighomi.
 [@3] A chemical examination found that Buava had used methadone and drunk
 alcohol, and methadone was also found in his home, the prosecutor's office said.
-[@3] Buava's lawyers dispute the investigation's drug-death account and have
-commissioned an alternative expert examination. [@3]
-
+[@3] Analysts interviewed by the outlet said there was no reason to distrust the investigation's version of death from a drug overdose. [@4] Buava's lawyers dispute the investigation's drug-death account and have
+commissioned an alternative expert examination. [@3] On 31 August, Buava's former wife rejected the version that he died from an overdose, saying he did not use drugs and calling for waiting for the official forensic medical examination results. [@4]
