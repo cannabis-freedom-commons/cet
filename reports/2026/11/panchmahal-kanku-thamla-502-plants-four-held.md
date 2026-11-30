@@ -58,28 +58,31 @@ sources:
     publisher: GSTV
     date: 2026-11-28
     language: gu
+  - title: 'Panchmahal / નશાના કાળા કારોબારનો પર્દાફાશ: ગોધરાના 4 ખેતરોમાંથી ₹4.62 કરોડનો ગાંજો ઝડપાયો'
+    url: https://www.gstv.in/news/gujarat/panchmahal/panchmahal-uncovering-the-illegal-drug-trade-cannabis-worth-rs462-crore-seized-from-4-farms-in-godhra
+    publisher: GSTV
+    date: 2026-11-28
+    language: gu
 open_questions:
     - No separate date for the raid was published; 28 November 2026 is the publication date used as the incident date.
-    - The weight of the seized plants was given as both about 900 kg and 924 kg; the report uses the approximate 900-kg figure.
+    - The sources give the weight as about 900 kg in one account and precisely 924.01 kg in another; the report uses the approximate 900-kg figure.
     - The 4.62-crore-rupee value is a police estimate, and the report does not explain how it was calculated.
-    - The names of the four arrested people were not published, and it is not stated whether the named field holder was among them.
     - No remand, charge sheet or court outcome was reported; the case was at the investigation stage.
     - The same India TV page also reports a separate pharmaceutical-drugs seizure in Valsad district, which is a different event left out of this report.
-    - The raiding team was described both as the Godhra Special Operations Group and as local police with the Anti-Narcotics Wing.
     - Both accounts reproduce the police account of the action and are not independent reporting.
 ---
 
-The case was reported from Godhra tehsil of Panchmahal district in Gujarat. [@1]
+The case was reported from Godhra tehsil of Panchmahal district in Gujarat. [@1,3]
 Godhra Special Operations Group officers had received information that cannabis
 was being cultivated in Kanku Thamla village. [@1] Police raided the site after
-receiving the tip. [@1] Officers arrested four people during the raid, including
-one woman. [@1,2] Police registered a case against them under the NDPS Act and
+receiving the tip. [@1] The raid was carried out by a joint team of the SOG and the ANW within the limits of Godhra taluka police station. [@3] Officers arrested four people during the raid, including
+one woman. [@1,2,3] One of those arrested was named as Kamlaben Divansinh Baria, described as a widow. [@3] One of those arrested was named as Sona Raisinh Baria. [@3] One of those arrested was named as Gulab Balvantbhai Baria. [@3] One of those arrested was named as Prabhat Raisinh Baria. [@3] Police registered a case against them under the NDPS Act and
 started legal proceedings. [@1,2]
 
 Officers seized 502 cannabis plants from the field of Sona bhai Raisingh bhai in
-the Amli Paliya area of the village. [@1,2] The cannabis had been grown in the field under the cover of a grain crop. [@2] Police said the seized plants weighed
-about 900 kilograms. [@1] Police put the market value of the seized crop at 4
-crore 62 lakh rupees. [@1,2]
+the Amli Paliya area of the village. [@1,2,3] The cannabis had been grown in the field under the cover of a grain crop. [@2] Police said the seized plants weighed
+about 900 kilograms. [@1] The seized plants weighed 924.01 kg in total, with an estimated market value of Rs 4,62,00,500. [@3] Police put the market value of the seized crop at 4
+crore 62 lakh rupees. [@1,2,3]
 
 Police said farmers cultivating cannabis had repeatedly been caught in
 Panchmahal and Dahod and other districts of Gujarat in recent months. [@1] The
