@@ -53,10 +53,11 @@ sources:
     publisher: Waspada.id
     date: 2026-11-29
     language: id
-open_questions:
-    - No plant count was published for the three hectares; only the area and a nine-tonne potential-harvest estimate were given.
-    - The nine-tonne harvest, 18,000-people and Rp14.4 billion figures are official estimates, not weighed cannabis, and the estimation method was not published.
-    - No owner, grower, arrest or charge was reported; BNN said investigation into the controlling parties would follow.
+  - title: Gempur Narkoba! BNNP Sumut dan BNNK Madina Musnahkan 3 Hektare Ladang Ganja di Tor Sihite
+    url: https://www.liputan7.id/peristiwa/2123251103/gempur-narkoba-bnnp-sumut-dan-bnnk-madina-musnahkan-3-hektare-ladang-ganja-di-tor-sihite
+    publisher: Liputan7.id
+    date: 2026-11-29
+    language: id
 media:
   - kind: photo
     url: https://www.waspada.id/artikel/dukung-program-100-hari-kapolri-bnn-musnahkan-ladang-ganja-3-hektare-di-tor-sihite-madina
@@ -67,18 +68,18 @@ media:
 
 Indonesia's National Narcotics Agency, through its North Sumatra provincial
 office and Mandailing Natal office, carried out a cannabis-field destruction
-operation in the Tor Sihite mountains on Saturday 28 November. [@1,2] The joint
+operation in the Tor Sihite mountains on Saturday 28 November. [@1,2,3] The joint
 team entered the mountains through Tambangan Tonga village in Tambangan
-district. [@1,2] Officers hiked about six hours to reach field points identified
-during earlier investigation. [@1,2] The Madina team included BNNK head Samsul
+district. [@1,2,3] Officers hiked about six hours to reach field points identified
+during earlier investigation. [@1,2] The descent from the fields took about four hours. [@3] The BNNK Madina chief sent an eradication team to investigate the site on 25 November 2026 after receiving the community tip. [@3] The Madina team included BNNK head Samsul
 Arifin with BNNK personnel, two Madina police personnel, Koramil 14 Kotanopan
-personnel, Kotanopan health-centre staff and community representatives. [@1]
+personnel, Kotanopan health-centre staff and community representatives. [@1] On 28 November the joint team held roll call at 05:30, left for the site at 06:30 and arrived at about 12:30 after six hours on foot. [@3]
 
 Representing North Sumatra BNN chief Brigadier General Tatar Nugroho,
 drug-enforcement head Commissioner Josua Tampubolon said officers found three
 hectares of cannabis across three separate points at about 1,190 metres above
-sea level. [@1,2] Officers uprooted all the cannabis plants found and burned them
-on site. [@1,2] Josua estimated the harvest from the fields could have reached
+sea level. [@1,2] The first plot covered about 2 hectares while the other two plots lay about 300 metres away with a combined area of about 1 hectare. [@3] Officers uprooted all the cannabis plants found and burned them
+on site. [@1,2,3] Josua estimated the harvest from the fields could have reached
 nine tonnes of cannabis if it had not been stopped. [@1,2] He said the operation
 saved about 18,000 young people from cannabis abuse and averted about Rp14.4
 billion in state losses. [@1,2]
