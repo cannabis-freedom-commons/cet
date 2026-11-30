@@ -41,6 +41,11 @@ sources:
     publisher: BBC News Afrique
     date: 2022-11-25
     language: fr
+  - title: Rats blamed for eating 500 kilograms of cannabis stored by Indian police
+    url: https://www.cnn.com/2022/11/25/india/india-marijuana-rats-intl-hnk
+    publisher: CNN
+    date: 2022-11-25
+    archived: https://web.archive.org/web/20230320233843id_/https://www.cnn.com/2022/11/25/india/india-marijuana-rats-intl-hnk
 ---
 
 Police in India blamed rats for destroying nearly 200kg (440lb) of cannabis
@@ -50,12 +55,12 @@ in one case. [@1,3,4] The court had asked police to produce the stash as evidenc
 cases of drug peddling. [@1,4] The court set the next hearing for 26 November 2022. [@3]
 
 In another case involving 386kg of the drug, police filed a report saying "some"
-of the cannabis was "eaten up by the rats". [@1,2,4] The judge cited Mathura police as blaming the rodents for destroying a total of more than 500 kilograms of cannabis seized in various cases and stored at the Shergarh and Highway police stations. [@2] The 386 kg had been seized in May 2020 from a truck stopped near Jatwari village in the Shergarh area. [@3] Judge Chaudhary said some 700kg
+of the cannabis was "eaten up by the rats". [@1,2,4] The judge cited Mathura police as blaming the rodents for destroying a total of more than 500 kilograms of cannabis seized in various cases and stored at the Shergarh and Highway police stations. [@2,5] The 386 kg had been seized in May 2020 from a truck stopped near Jatwari village in the Shergarh area. [@3] Judge Chaudhary said some 700kg
 of marijuana seized by police was lying in police stations in Mathura district,
-"all of it under danger of infestation by rats". [@1,2,4] The judge said police had
+"all of it under danger of infestation by rats". [@1,2,4,5] The judge said police had
 no expertise because the rats were "too small", and suggested auctioning the
 drugs to research labs and medicine firms with the proceeds going to the
-government. [@1,4] The court laid down guidelines for the police to auction or dispose of the cannabis. [@2]
+government. [@1,4] The court laid down guidelines for the police to auction or dispose of the cannabis. [@2,5]
 
 MP Singh, a senior police official of Mathura district, told reporters that some
 of the marijuana was "damaged due to heavy rains" and not destroyed by rats.
