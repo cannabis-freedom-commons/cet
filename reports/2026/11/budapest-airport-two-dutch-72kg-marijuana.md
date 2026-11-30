@@ -116,6 +116,11 @@ sources:
     url: https://aroundprague.cz/en/news/crime/more-than-72-kilograms-of-marijuana-found-on-two-men-at-budapest-airport
     publisher: Around Prague
     date: 2026-11-27
+  - title: Maďarská polícia zadržala na letisku v Budapešti dvoch Holanďanov so 72,5 kilogramu marihuany
+    url: https://www.parlamentnelisty.sk/spravy/693263/madarska-policia-zadrzala-na-letisku-v-budapesti-dvoch-holandanov-so-725-kilogramu-marihuany/
+    publisher: Parlamentné Listy
+    date: 2026-11-27
+    language: sk
 media:
   - kind: photo
     url: https://hvg.hu/itthon/20261126_rendorseg-nni-nav-ferihegy-72-kilogramm-marihuana-holland-ferfi-diler
@@ -153,17 +158,17 @@ open_questions:
 
 Hungarian customs officers detained two Dutch drug couriers at Budapest Ferenc
 Liszt International Airport who had tried to smuggle 72 kilograms of marijuana
-in four checked suitcases. [@1,5,6,7,9,10,11,14,15] The National Investigation Office's anti-drug
+in four checked suitcases. [@1,5,6,7,9,10,11,14,15,16] The National Investigation Office's anti-drug
 unit had warned the airport directorate of the National Tax and Customs
 Administration (NAV) on the morning of 25 November that a drug shipment was
 expected on a flight to Budapest. [@2,5,6,8,9,10,11,14] The two men had flown to Budapest from
-Bangkok with a stopover in Doha. [@1,5,8,9,11,13,14,15]
+Bangkok with a stopover in Doha. [@1,5,8,9,11,13,14,15,16]
 
 Customs officers found 125 packages in the four checked suitcases belonging to
-the two suspects. [@3,6,7,9,12,14] One man's two bags held 62 vacuum-packed packages
+the two suspects. [@3,6,7,9,12,14,16] One man's two bags held 62 vacuum-packed packages
 weighing 35.96 kg, while the other man's two suitcases held 63 foil-wrapped
-packages weighing 36.46 kg. [@2,5,6,7,8,9,11,13,15] A rapid test indicated that the material in all
-four suitcases was marijuana. [@3,5,6,7,8,9,13,14,15] Police seized the drugs and sent them to the
+packages weighing 36.46 kg. [@2,5,6,7,8,9,11,13,15,16] A rapid test indicated that the material in all
+four suitcases was marijuana. [@3,5,6,7,8,9,13,14,15,16] Police seized the drugs and sent them to the
 National Forensic and Research Centre for a forensic chemistry examination. [@2,8,9,14]
 
 The two Dutch nationals were suspected of drug trafficking in a significant
