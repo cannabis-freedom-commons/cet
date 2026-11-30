@@ -50,6 +50,11 @@ sources:
     publisher: Meganoticias
     date: 2026-11-28
     language: es
+  - title: FGJES y DEFENSA localizan y destruyen plantío de marihuana en Ímuris
+    url: https://www.radiosonora.com.mx/fgjes-y-defensa-localizan-y-destruyen-plantio-de-marihuana-en-imuris/
+    publisher: Radio Sonora
+    date: 2026-11-28
+    language: es
 open_questions:
   - No arrests, suspects, or charges were reported for the Imuris plantation.
   - No weight, area, or laboratory confirmation for the approximately 250 plants was published; the count is approximate.
@@ -59,17 +64,17 @@ open_questions:
 Agents of the Ministerial Criminal Investigation Agency (AMIC), together with
 personnel of the Secretariat of National Defence (DEFENSA), located a marijuana
 plantation in the vicinity of the El Alamillo dirt road in the municipality of
-Ímuris, Sonora. [@1,2,3] AMIC is the Ministerial Criminal Investigation Agency and
+Ímuris, Sonora. [@1,2,3,4] AMIC is the Ministerial Criminal Investigation Agency and
 DEFENSA is the Secretariat of National Defence. [@1] The authorities described
 the action as a joint operation. [@1] The intervention that located the
-plantation was carried out on 27 November 2026. [@1]
+plantation was carried out on 27 November 2026. [@1,4]
 
 During that 27 November intervention, the authorities found approximately 250
-marijuana plants at the site. [@1,2,3] Those approximately 250 plants had an average
+marijuana plants at the site. [@1,2,3,4] Those approximately 250 plants had an average
 height of 60 centimetres. [@1]
 
 After the find, the authorities carried out the corresponding actions to destroy
-the plantation in coordination with DEFENSA personnel. [@1,2,3] The Sonora State
+the plantation in coordination with DEFENSA personnel. [@1,2,3,4] The Sonora State
 Attorney General's Office (FGJES) said it maintains inter-institutional
 coordination to combat activities related to narcotics production and
 distribution. [@1] The office said that coordination also aims to strengthen
