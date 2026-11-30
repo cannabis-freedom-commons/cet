@@ -418,11 +418,16 @@ sources:
     url: https://sana.sy/en/syria/2360696
     publisher: Syrian Arab News Agency (SANA)
     date: 2026-11-22
+  - title: 'دمشق تغلق شرايين التهريب: ضربات أمنية تطال خطوط إمداد إيران وحزب الله نحو لبنان'
+    url: https://cratar.net/archives/442419
+    publisher: CRATAR NET
+    date: 2026-11-26
+    language: ar
 ---
 
 Syria's Anti-Narcotics Directorate announced on Sunday 22 November 2026 that a
 joint committee of the interior, justice and health ministries had destroyed
-large quantities of narcotics and psychotropic substances. [@1,5,6,9,10,11,13,14,15,16,17,18,19,20,21,22,23,25,26,27,28,31,32,33,35,40,41,42,43,44,45,46,48,49,50,51,52,53,54,56,57,59,61,65] The drugs had been seized by security forces in successive operations. [@5,6,8,9,13,15,17,20,21,22,23,24,25,26,27,28,29,30,31,33,35,36,37,41,43,45,46,47,48,49,51,52,54,57,61,63,66] The quantities
+large quantities of narcotics and psychotropic substances. [@1,5,6,9,10,11,13,14,15,16,17,18,19,20,21,22,23,25,26,27,28,31,32,33,35,40,41,42,43,44,45,46,48,49,50,51,52,53,54,56,57,59,61,65] The drugs had been seized by security forces in successive operations. [@5,6,8,9,13,15,17,20,21,22,23,24,25,26,27,28,29,30,31,33,35,36,37,41,43,45,46,47,48,49,51,52,54,57,61,63,66,68] The quantities
 were destroyed in batches under approved legal and environmental procedures.
 [@4,16,35,39,41,44,47,51,60,63,64,67] The directorate described the destruction as reflecting integrated national
 efforts against drugs. [@2,25,35,41,51]
