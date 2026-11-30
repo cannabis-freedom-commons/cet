@@ -59,6 +59,11 @@ sources:
     publisher: Cameroun Actuel
     date: 2022-12-28
     language: fr
+  - title: Région du Nord :4 500 kg de chanvre indien saisis à Garoua
+    url: https://www.newsducamer.com/region-du-nord-4-500-kg-de-chanvre-indien-saisis-a-garoua/
+    publisher: News du Cameroun
+    date: 2022-12-29
+    language: fr
 open_questions:
   - KOACI described the seizure as more than 500 kg of narcotics, while Actu Cameroun reported the gendarmerie put the chanvre indien cargo at 450 kg and Cameroun Actuel said at least 450 kg; the report uses the gendarmerie-attributed 450 kg figure.
   - Actu Cameroun and KOACI counted 25 sacks, 13 packaged and 12 in travel bags, while Cameroun Actuel reported 24 sacks in total after finding 11 at the supplier's home.
@@ -74,8 +79,8 @@ operation and the arrests. [@2] Examining the bus led officers to the supplier
 and the owner of the chanvre indien. [@2] The suspected traffickers remained
 under investigation and were to be presented to the courts. [@2]
 
-Officers seized 25 sacks of narcotics. [@1] The sacks contained chanvre indien
-(Indian hemp), 13 packaged and 12 hidden in travel bags. [@1] Actu Cameroun
+Officers seized 25 sacks of narcotics. [@1,4] The sacks contained chanvre indien
+(Indian hemp), 13 packaged and 12 hidden in travel bags. [@1,4] Actu Cameroun
 reported the same count of 13 packaged sacks and 12 concealed in travel bags.
 [@2] The gendarmerie put the cargo at 450 kg, worth several million CFA francs,
 and said it came from the North-West Region bound for Yaoundé and neighbouring
@@ -85,4 +90,3 @@ in Koutaba uncovered 11 more sacks ready for distribution. [@3]
 The bus was intercepted on the night of 11–12 December 2022 while running from
 Koutaba to Yaoundé. [@2] The seizure was reported at Bafoussam, the main city of
 Cameroon's West Region. [@1]
-
