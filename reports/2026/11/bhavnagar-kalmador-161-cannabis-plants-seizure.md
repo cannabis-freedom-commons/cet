@@ -1,0 +1,85 @@
+---
+code: QC0VWC
+added_at: "2026-11-30T00:12:13.336366Z"
+date: 2026-11-26
+country: in
+place: Kalmador village, Bagdana, Bhavnagar district, Gujarat
+coordinates: [21.7645, 72.1519]
+precision: district
+type: seizure
+also: [arrest]
+title: 161 cannabis plants seized in Bhavnagar cotton field; 2 arrested
+summary: >-
+  Bhavnagar district police seized 161 cannabis plants weighing 100.21 kg from a cotton field in Kalmador village and 93 grams of dried cannabis in a separate case, arresting two people. The plants were valued at Rs 50.10 lakh and both cases were registered under the NDPS Act.
+figures:
+  arrested: 2
+  plants_destroyed: 161
+  kg_seized: 100.303
+  value:
+    amount: 5010000
+    currency: INR
+details:
+  agencies: [Bhavnagar district police]
+  agency_types: [police]
+  products:
+    - {product: plants, kg: 100.21, plants: 161}
+    - {product: flower, kg: 0.093}
+  setting: [field]
+  environment: [outdoor]
+  case_stage: investigation
+  date_precision: exact
+  region: Gujarat
+data_sources:
+  details.agencies: [1]
+  details.agency_types: [1]
+  details.case_stage: [1]
+  details.environment: [1]
+  details.products: [1]
+  details.setting: [1]
+  figures.arrested: [1]
+  figures.kg_seized: [1]
+  figures.plants_destroyed: [1]
+  figures.value: [1]
+status: verified
+created_by_model: muse/muse-spark-1.3#xhigh
+submission: 3e60235ddfbd81e15f0f367c3c50a2cd
+tags: [bhavnagar, cotton-field, gujarat, ndps-act]
+sources:
+  - title: 161 cannabis plants worth Rs 50 lakh seized from cotton field in Gujarat
+    url: https://tennews.in/161-cannabis-plants-worth-rs-50-lakh-seized-from-cotton-field-in-gujarat/
+    publisher: tennews.in
+    date: 2026-11-27
+  - title: Cannabis Plants Worth Rs 50 Lakh Seized From Gujarat Cotton Field
+    url: https://theworldopinion.com/india/cannabis-plants-seized-gujarat-cotton-field
+    publisher: The World Opinion
+    date: 2026-11-27
+  - title: Gujarat Police Seize Cannabis Plants Worth ₹50 Lakhs in Bhavnagar
+    url: https://dailykiran.com/gujarat-police-seize-cannabis-plants-worth-%E2%82%B950-lakhs-in-bhavnagar/
+    publisher: Daily Kiran
+    date: 2026-11-27
+open_questions:
+  - Daily Kiran spells the village Kalamador while the other two accounts spell it Kalmador.
+  - No separate date is given for the Ghogha Road seizure; 26 November is the date stated for the Kalmador search.
+  - The names of the two arrested people were not published.
+  - No court outcome, detention measure or next hearing was reported.
+  - No figure for the area of the cotton field used for the cultivation was published.
+  - All three accounts reproduce the Bhavnagar police statement and are not independent reporting.
+---
+
+Bhavnagar district police arrested two people in two separate narcotics cases
+registered under the NDPS Act. [@1] Officers found the cannabis plants growing
+among cotton crops in Kalmador village, within the jurisdiction of Bagdana
+police station, during a search conducted on November 26. [@1] Police seized 161
+plants weighing 100.21 kg and arrested one person in connection with the
+cultivation. [@1] In a separate case, Ghogha Road police seized 93 grams of
+dried cannabis, valued at Rs 4,650, and arrested another person. [@1]
+
+Police valued the 100.21 kg of cannabis plants at Rs 50.10 lakh. [@3]
+
+The seizure was part of the Bhavnagar police's 'Nasha Mukt Bharat, Nasha Mukt
+Gujarat' campaign under the central and state governments. [@2] The operation
+was carried out under the supervision of Bhavnagar Range Inspector General of
+Police Rajendra Asari and District Superintendent of Police Nitesh Pandey. [@1]
+Police said 35 cases had been registered in Bhavnagar district in 2026 under the
+Narcotic Drugs and Psychotropic Substances Act. [@2]
+
