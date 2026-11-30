@@ -44,21 +44,23 @@ sources:
     publisher: Bursa Hakimiyet
     date: 2026-11-28
     language: tr
+  - title: 'Yıldırım''da ani müdahale: evde 550 gram esrar ve ruhsatsız silahlar ele geçirildi'
+    url: https://www.haberport.com/haber/yildirimda-ani-mudahale-evde-550-gram-esrar-ve-ruhsatsiz-silahlar-ele-gecirildi/78512
+    publisher: Haberport
+    date: 2026-11-28
+    language: tr
 open_questions:
-  - No separate date for the raid or the court order was given; 28 November 2026 is the publication date and is used as the incident date.
-  - The suspect was not named, and no age or other identifying details were given.
-  - The report calls the substance esrar without saying whether it was dried cannabis or resin, so no product split is recorded.
-  - No charge, trial date or next court step was reported; the case stood at remand.
-  - The report does not describe the three guns beyond calling them unlicensed.
-  - The account rests on a single outlet report.
+    - No separate date for the raid or the court order was given; 28 November 2026 is the publication date and is used as the incident date.
+    - The suspect is identified only by the initials G.P.; no age or other identifying details were given.
+    - The report calls the substance esrar without saying whether it was dried cannabis or resin, so no product split is recorded.
+    - No charge, trial date or next court step was reported; the case stood at remand with the investigation continuing.
 ---
 
 Police teams in Yıldırım, Bursa, raided a house after gunshots were heard in the
-area. [@1] The operation targeted an armed suspect. [@1]
+area. [@1,2] The house search was carried out under a decision obtained from the judicial authorities. [@2] The patrol was carried out by motorcycle Yunus teams of the public-order branch in Yıldırım after they heard gunshots, and examination established that a rifle had been fired from the residence. [@2] The operation targeted an armed suspect. [@1] The suspect was identified only by the initials G.P. [@2]
 
 Officers seized 550 grams of cannabis, reported as esrar, in the suspect's
-house. [@1] Officers also seized three unlicensed guns in the same house. [@1]
+house. [@1,2] Officers also seized three unlicensed guns in the same house. [@1,2] The three guns were two unlicensed rifles and one unlicensed pistol of 9.19 mm calibre, with six loaded cartridges in its magazine. [@2]
 
 The suspect was brought before a court, which ordered the suspect remanded in
-pre-trial detention. [@1]
-
+pre-trial detention. [@1,2] G.P. was detained, completed police procedures, was then remanded and sent to prison, while the investigation continued. [@2]
