@@ -433,15 +433,16 @@ sources:
     publisher: Open.kg
     date: 2026-11-29
     language: ru
-open_questions:
-  - Accounts differ on the number of plants in the underground bunker and its floor area, given as 1,954 to more than 2,000 plants and about 180 to 185 square metres.
-  - No separate date for the raid was published alongside the 29 November 2026 publication; the operation itself was carried out on 17 November.
+  - title: यहां प्लेग्राउंड के नीचे हो रही थी गांजे की खेती, हज़ारों पौधे हुए ज़ब्त
+    url: https://www.facebook.com/BBCnewsHindi/videos/%E0%A4%AF%E0%A4%B9%E0%A4%BE%E0%A4%82-%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A5%87%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%89%E0%A4%82%E0%A4%A1-%E0%A4%95%E0%A5%87-%E0%A4%A8%E0%A5%80%E0%A4%9A%E0%A5%87-%E0%A4%B9%E0%A5%8B-%E0%A4%B0%E0%A4%B9%E0%A5%80-%E0%A4%A5%E0%A5%80-%E0%A4%97%E0%A4%BE%E0%A4%82%E0%A4%9C%E0%A5%87-%E0%A4%95%E0%A5%80-%E0%A4%96%E0%A5%87%E0%A4%A4%E0%A5%80-%E0%A4%B9%E0%A4%9C%E0%A4%BC%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82-%E0%A4%AA%E0%A5%8C%E0%A4%A7%E0%A5%87-%E0%A4%B9%E0%A5%81%E0%A4%8F-%E0%A4%9C%E0%A4%BC%E0%A4%AC%E0%A5%8D%E0%A4%A4%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A5%87%E0%A4%A8-%E0%A4%95%E0%A5%87-/2706612219751494/
+    publisher: BBC News Hindi
+    language: hi
 ---
 
 Guardia Civil officers arrested five people and kept three others under
 investigation. [@1,4,5,6,8,10,11,12,13,14,19,20,22,23,24,25,26,27,29,30,32,33,34,36,38,39,41,43,44,45,46,47,51,52,53,54,55,57,58,60,62,63] The find was in Las Gabias, near Granada, where officers
 uncovered a sophisticated underground structure for growing and processing
-marijuana, concealed beneath a children's play park. [@1,5,6,8,10,14,16,19,20,21,22,23,24,25,26,27,28,30,31,32,33,35,39,42,43,44,46,49,50,53,54,55,58,59,61,62,63] The alleged head of
+marijuana, concealed beneath a children's play park. [@1,5,6,8,10,14,16,19,20,21,22,23,24,25,26,27,28,30,31,32,33,35,39,42,43,44,46,49,50,53,54,55,58,59,61,62,63,64] The alleged head of
 the organisation was remanded in custody. [@1,6,7,8,12,13,15,17,19,20,21,22,23,25,37,57] One of the five arrested people was already in prison, while the other four remained at the disposal of the judicial authorities. [@37] The operation was named
 Nazarí-Sabika 04. [@1,4,6,7,10,11,13,15,17,19,21,22,25,38,39,47,53,55,58,61] It was carried out on 17 November after more than a year
 of investigation and comprised 13 searches at properties in Granada city,
@@ -457,7 +458,7 @@ lighting, ventilation and climate control. [@1,4,6,8,10,11,12,13,14,15,19,20,22,
 as the largest and most sophisticated illegal growing bunker found to date in
 Granada province. [@1,6,7,8,10,12,13,14,15,18,19,20,22,23,25,46,55] Across the searches officers seized 2,479 marijuana
 plants from three plantations, two cars, two vans, a caravan, a trailer, a stun
-gun and 22,970 euros in banknotes. [@1,4,5,6,7,8,11,13,14,15,17,19,20,22,25,26,29,30,34,36,37,38,40,42,43,44,45,47,51,55,56,57,58,60,61] They also sealed a commercial grow shop
+gun and 22,970 euros in banknotes. [@1,4,5,6,7,8,11,13,14,15,17,19,20,22,25,26,29,30,34,36,37,38,40,42,43,44,45,47,51,55,56,57,58,60,61,64] They also sealed a commercial grow shop
 whose value investigators put at several million euros. [@1,6,7,8,11,13,14,15,19,22,25,30,45] A power tower
 supplied the plantation through an illegal grid connection whose load equalled
 the consumption of about 100 homes. [@1,6,7,8,10,13,15,20,22,25,26,27,28,30,32,33,36,40,44,45,46,51,52,54,60,61,63]
