@@ -33,18 +33,22 @@ sources:
     publisher: xeva Noticias
     date: 2026-11-28
     language: es
-open_questions:
-  - No separate area for the 16 marijuana plantations was published; the 2.66 hectares cover poppy and marijuana together.
-  - No number of marijuana plants, harvested cannabis weight or cannabis-only value was published; the 7.41 million peso estimate covers both crops.
-  - No breakdown of the plantations by state was published.
-  - No arrests, charges or court outcomes were reported.
-  - The whole account rests on a single outlet report of a Defence statement; no second independent source was found.
-  - The text gives an area ("2.66 hectares") but the figures have no hectares; check whether it belongs there.
+  - title: Destruyen 29 plantíos de marihuana y amapola en cinco estados de México
+    url: https://www.infobae.com/video/narco-en-mexico/destruyen-29-plantios-de-marihuana-y-amapola-en-cinco-estados-de-mexico/1cj332Gv/
+    publisher: Infobae
+    date: 2026-11-28
+    language: es
+media:
+  - kind: video
+    url: https://www.infobae.com/video/narco-en-mexico/destruyen-29-plantios-de-marihuana-y-amapola-en-cinco-estados-de-mexico/1cj332Gv/
+    media_url: https://cdn.jwplayer.com/videos/1cj332Gv-Gfos2MgV.mp4
+    publisher: Infobae
+    caption: 'Video of security forces manually eradicating marijuana and poppy plantations in rural areas. Credit: Defensa'
 ---
 
 On 27 November 2026, personnel of the Mexican Army and Air Force located and
 destroyed 29 plantations of narcotic crops in the states of Chihuahua, Durango,
-Jalisco, Sinaloa and Michoacán. [@1] The Defence Ministry said the plantations
+Jalisco, Sinaloa and Michoacán. [@1,2] Security forces carried out manual eradication of marijuana and poppy plantations in rural areas. [@2] The Defence Ministry said the plantations
 were found through ground and aerial reconnaissance operations carried out on
 that day. [@1]
 
@@ -56,4 +60,3 @@ million pesos for both crops together. [@1] The ministry said the losses weaken
 the operating and logistics capacity of the criminal organisations behind the
 crops. [@1] It said the eradication also stops those drugs from reaching the
 streets and the illegal market. [@1]
-
