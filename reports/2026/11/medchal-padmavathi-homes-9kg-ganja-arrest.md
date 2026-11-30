@@ -63,13 +63,17 @@ sources:
     publisher: NTV Telugu
     date: 2026-11-29
     language: te
+  - title: EAGLE Force busts Shillong-Hyderabad ganja racket, arrests three
+    url: https://telanganatoday.com/three-held-in-ganja-trafficking-case
+    publisher: Telangana Today
+    date: 2026-11-29
 ---
 
 Telangana EAGLE Force and Medchal police arrested three people in Medchal on 28
 November 2026 in an interstate ganja case. [@3] The three arrested were Manish
 Kumar Jha, 27, his younger brother Ratish Kumar Jha, 23, and Rahul Samal, 26.
-[@4] Manish Kumar Jha worked as a Senior Process Executive at Cognizant in
-Hyderabad and allegedly entered the trade after ganja addiction in college. [@1]
+[@4,6] Manish Kumar Jha worked as a Senior Process Executive at Cognizant in
+Hyderabad and allegedly entered the trade after ganja addiction in college. [@1] Manish Kumar Jha is a native of Bihar. [@6]
 Ratish Kumar Jha ran a rental car business and allegedly helped procure and
 transport the ganja. [@1] Rahul Samal, a native of Jajpur district in Odisha,
 allegedly helped store and distribute the ganja. [@1] The raid took place at a
@@ -77,19 +81,19 @@ residential flat in Padmavathi Homes, behind New Classic Dhaba, in NGO’s Colon
 Medchal. [@1]
 
 Officers seized 9 kg of ganja worth an estimated Rs 4.5 lakh and three mobile
-phones in Medchal. [@2,5] The gang allegedly bought ganja cheaply in Shillong,
+phones in Medchal. [@2,5,6] The gang allegedly bought ganja cheaply in Shillong,
 moved it to Hyderabad by train, packed it into sachets and sold it through
-WhatsApp orders and local deliveries. [@1] Ratish and Srikanth flew to Shillong
+WhatsApp orders and local deliveries. [@1] Payments were reportedly made in cash or through online transfers. [@6] Ratish and Srikanth flew to Shillong
 and bought about 9 kg of ganja for Rs 37,000 from supplier Shabib on 22
 November. [@1] They carried the ganja in two luggage bags on the Amrit Bharat
 Express from Kamakhya station and reached Cherlapally station in Hyderabad
 around 2 am on 24 November. [@1] The gang allegedly sold the ganja in 10-gram
 sachets costing Rs 500 to Rs 700 each. [@2,5] About 100 sachets were allegedly
 prepared from every kilogram of ganja. [@1] Police identified nine consumers
-linked to the racket. [@2,5]
+linked to the racket. [@2,5,6]
 
 Shillong-based supplier Shabib and Medchal-based associate Srikanth remain
-absconding. [@2] Medchal police registered the case as Crime No. 1158/2026 under
+absconding. [@2,6] Medchal police registered the case as Crime No. 1158/2026 under
 Sections 8(c) read with 20(b)(ii)(B), 27(b) and 29 of the NDPS Act. [@1]
 Investigators are examining financial transactions, WhatsApp communications and
 phone data to trace further suppliers, associates and customers. [@1,5]
