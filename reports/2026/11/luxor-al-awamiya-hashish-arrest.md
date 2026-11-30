@@ -51,6 +51,11 @@ sources:
     publisher: صدى البلد
     date: 2026-11-26
     language: ar
+  - title: حشيش وشابو وهيروين وهيدرو.. مباحث الأقصر تضبط مسجل خطر في العوامية بالاتجار بالمخدرات
+    url: https://ahlmasrnews.com/news/local-news/13507412/%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1-%D9%85%D8%A8%D8%A7%D8%AD%D8%AB-%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1-%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D9%85%D9%8A%D8%A9
+    publisher: أهل مصر
+    date: 2026-11-26
+    language: ar
 open_questions:
   - No separate date is given for the arrest; 26 November 2026 is the publication date.
   - The hashish weight is given only as 'about half a kilo', with no precise figure.
@@ -61,18 +66,17 @@ open_questions:
 ---
 
 Luxor police arrested a registered criminal found with a range of drugs and a
-firearm in the Al-Awamiya area of Luxor. [@1] The suspect was a 40-year-old
+firearm in the Al-Awamiya area of Luxor. [@1,4] The suspect was a 40-year-old
 unemployed man with a previous criminal record, wanted on two arrest warrants
-over earlier shooting and drug incidents and other court judgments. [@2]
+over earlier shooting and drug incidents and other court judgments. [@2,4]
 
 After legal procedures, officers led by Major Ahmed Nassef seized about half a
 kilogram of hashish, roughly 240 grams of ice ("shabu"), 150 grams of "hydro"
 and 15 grams of heroin, along with a shotgun, four rounds, cash and a phone;
-only the hashish is counted as cannabis here. [@1] Confronted with the haul, he
+only the hashish is counted as cannabis here. [@1,4] Confronted with the haul, he
 admitted possessing the drugs for trafficking, the gun and ammunition for
 self-defence, the cash as proceeds of sales and the phone for contacting
-customers. [@3]
+customers. [@3,4]
 
 Police drew up a report and referred the case to the prosecution, which ordered
-the suspect held for four days pending investigation. [@1]
-
+the suspect held for four days pending investigation. [@1,4]
