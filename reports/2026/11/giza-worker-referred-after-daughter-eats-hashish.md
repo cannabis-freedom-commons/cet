@@ -61,13 +61,18 @@ sources:
     publisher: مصراوي
     date: 2026-11-28
     language: ar
+  - title: السجن المشدد 3 سنوات لأب بعد إصابة طفلته بحشيش
+    url: https://nile.egypt140.com/55213/%D8%A7%D9%84%D8%B3%D8%AC%D9%86-%D8%A7%D9%84%D9%85%D8%B4%D8%AF%D8%AF-3-%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D9%84%D8%A3%D8%A8-%D8%A8%D8%B9%D8%AF-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%B7%D9%81%D9%84%D8%AA%D9%87/
+    publisher: الدليل المصري
+    date: 2026-11-28
+    language: ar
 open_questions:
     - No weight was published for the hashish piece the child ate.
     - No separate date was given for the verdict; 28 November 2026 is the sentencing report's publication date and is used as the incident date.
-    - The exact home location was not named beyond the Giza jurisdiction and the father's room.
+    - The home was identified only as in the Atfih district; the exact address was not named.
     - The child's age, current condition and medical outcome were not reported.
     - The father was identified only by the initials M.A., with no age reported.
-    - The sentencing account appears to reproduce a single court account and has no independent corroboration.
+    - The sentencing accounts reproduce the same court account and have no independent corroboration beyond repeated outlet reports.
 also: [prosecution]
 ---
 
@@ -75,16 +80,16 @@ Egypt's Public Prosecution referred a worker to the Criminal Court on charges of
 possessing hashish for personal use and endangering his young daughter's life
 through negligence. [@1,2] The prosecution papers identify the accused father only as M.A. and his daughter only as Kh. [@3] Investigators found that the father had left a piece of
 hashish in his bedroom without securing it or keeping it out of his daughter's
-reach. [@1] The little girl reached the piece without understanding what it was
-and ate part of it believing it was candy or a piece of chocolate. [@1,2] After
+reach. [@1] The family home was in the Atfih district. [@4] The little girl reached the piece without understanding what it was
+and ate part of it believing it was candy or a piece of chocolate. [@1,2,4] After
 eating the drug, she developed severe illness that required emergency transfer
 to hospital for medical care amid serious risk to her health. [@1]
 
 Police inquiries said she was taken to hospital after symptoms of illness
 appeared and that doctors carried out the necessary medical examinations. [@1]
-Laboratory analysis of her sample tested positive for hashish. [@1,2]
+Laboratory analysis of her sample tested positive for hashish. [@1,2,4]
 Investigations confirmed the father possessed the drug for personal use and that
 leaving it unsecured in the room caused the danger to his daughter. [@1,2] After
 completing the investigations, First Attorney General Ahmed Qayed of the South
 Giza prosecution ordered the worker's referral to the Criminal Court on the same
-two charges. [@1,2] Giza Criminal Court Circuit 1 sentenced the father to three years of rigorous imprisonment and a 20,000-pound fine for negligently endangering his daughter after she ate hashish. [@3]
+two charges. [@1,2] Giza Criminal Court Circuit 1 sentenced the father to three years of rigorous imprisonment and a 20,000-pound fine for negligently endangering his daughter after she ate hashish. [@3,4]
