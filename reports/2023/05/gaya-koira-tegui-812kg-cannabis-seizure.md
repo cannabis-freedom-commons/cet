@@ -58,27 +58,28 @@ sources:
     publisher: Le Sahel
     date: 2023-05-11
     language: fr
-open_questions:
-  - Afrik Soir once writes '197 briques' alongside the 917-brick, 812.5 kg account both sources otherwise detail; this report uses the 917-brick figure.
-  - No charges or court outcome were reported for the three arrested people.
+  - title: 'Lutte contre le trafic de drogue: saisie à Gaya de près d''une tonne de cannabis d''une valeur de plus de 36 millions de francs CFA'
+    url: https://www.actuniger.com/societe/19215-lutte-contre-le-trafic-de-drogue-saisie-a-gaya-de-pres-d-une-tonne-de-cannabis-d-une-valeur-de-plus-de-36-millions-de-francs-cfa.html
+    publisher: ActuNiger
+    date: 2023-05-10
+    language: fr
 ---
 
 On 6 May 2023, the Gaya departmental branch of Niger's Central Office for the
 Repression of Illicit Drug Trafficking (OCRTIS) broke up a drug-trafficking
-network operating between Benin and Niger. [@2] Officers arrested three Nigerien
-nationals in the operation. [@2] The cannabis was found in a house in the
+network operating between Benin and Niger. [@2,3] Officers arrested three Nigerien
+nationals in the operation. [@2,3] The cannabis was found in a house in the
 Koira-Tegui district of Gaya that was lived in by one of the traffickers. [@2]
 The suspects and the seized goods were presented to the press in the presence of
 Prosecutor General Chaibou Moussa. [@2]
 
-Officers seized 917 bricks of cannabis weighing 812.5 kg, about one tonne. [@1]
-Police put the purchase value of the cannabis at 36,680,000 CFA francs. [@2]
-Officers also seized two motorcycles and 435,000 CFA francs in cash. [@1]
+Officers seized 917 bricks of cannabis weighing 812.5 kg, about one tonne. [@1,3]
+Police put the purchase value of the cannabis at 36,680,000 CFA francs. [@2,3]
+Officers also seized two motorcycles and 435,000 CFA francs in cash. [@1,3]
 
 Police said Gaya department had gradually become the epicentre of large-scale
-drug trafficking brought into Niger by river using pirogues. [@1] Once brought
+drug trafficking brought into Niger by river using pirogues. [@1,3] Once brought
 in across the River Niger, the drugs were collected and stored in riverside
 villages before being carried by motorcyclists toward Nigeria or into Niger's
 interior. [@1] Officers said most of the seized drugs were intended to supply
 local demand. [@1]
-
