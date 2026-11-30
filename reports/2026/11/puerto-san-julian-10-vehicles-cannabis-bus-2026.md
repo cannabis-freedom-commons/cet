@@ -55,29 +55,34 @@ sources:
     publisher: La Opinión Austral
     date: 2026-11-28
     language: es
+  - title: 'Controles: Secuestran marihuana y 10 vehículos'
+    url: https://www.tiemposur.com.ar/nota/controles-secuestran-marihuana-y-10-vehiculos
+    publisher: TiempoSur
+    date: 2026-11-28
+    language: es
 open_questions:
-  - No weight or volume was published for the cannabis, described only as a scarce or reduced amount.
-  - No owner of the cannabis was identified and no cannabis charge or arrest was reported.
-  - No court outcome after the prosecutor intervened was reported.
-  - Both accounts are from La Opinión Austral and reproduce the same police operation; no independent agency statement was opened.
+    - No weight or volume was published for the cannabis, described only as a scarce or reduced amount.
+    - No owner of the cannabis was identified and no cannabis charge or arrest was reported.
+    - No court outcome after the prosecutor intervened was reported.
+    - The accounts from La Opinión Austral and TiempoSur reproduce the same police operation; no independent agency statement was opened.
 ---
 
 A joint preventive operation was deployed during the night of 27 November 2026
 in Puerto San Julián, with vehicle checks, person identification and
 bus-terminal inspections. [@2] At the San Martín and Piedrabuena avenues
 checkpoint, officers inspected 70 vehicles and identified 183 people through the
-SIFCOP federal police communications system. [@1] There officers issued nine
+SIFCOP federal police communications system. [@1,3] There officers issued nine
 infraction reports and seized ten vehicles for missing documents and positive
-alcohol tests. [@1] Two people were apprehended for minor contraventional
+alcohol tests. [@1,3] Two people were apprehended for minor contraventional
 infractions and taken to Comisaría Primera, regaining freedom after the legal
 deadlines expired. [@1]
 
 A second checkpoint was set at the Puerto San Julián bus terminal, where six
-short- and long-distance buses were inspected and 128 passengers checked. [@1]
+short- and long-distance buses were inspected and 128 passengers checked. [@1,3] SIFCOP checks at the terminal also detected a person with a current precautionary measure in force, who was duly notified. [@3]
 During inspection of a Sportman company bus, narcotics biodetector dogs gave a
 passive alert on seats 35 and 36, where officers found plant material under both
-seats. [@1] The seized material underwent a presumptive test that was positive
-for Cannabis Sativa, described as a scarce amount. [@1]
+seats. [@1,3] The seized material underwent a presumptive test that was positive
+for Cannabis Sativa, described as a scarce amount. [@1,3]
 
 The operation was led by the Departamento de Investigaciones del Delito
 Organizado Zona Centro with the Puerto San Julián Narcocriminalidad, Canes and
@@ -85,4 +90,3 @@ Investigaciones divisions, plus Trata de Personas, municipal transit staff and
 the town’s Primera and Segunda police stations. [@2] After the find, the
 descentralized prosecutor’s office in Caleta Olivia intervened and the substance
 was seized. [@2]
-
