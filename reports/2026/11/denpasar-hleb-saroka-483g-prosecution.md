@@ -91,6 +91,10 @@ sources:
     publisher: Reform.news
     date: 2026-04-07
     language: ru
+  - title: Belarusian National Goes on Trial in Bali Over Marijuana and Cocaine
+    url: https://thebalitimes.com/the-island/belarusian-national-goes-on-trial-in-bali-over-marijuana-and-cocaine/
+    publisher: The Bali Times
+    date: 2026-10-07
 open_questions:
   - The nine-year prison term and Rp100 million fine are the prosecutor's demand; no verdict or sentence has been reported, with a defence plea expected at the next hearing.
   - Radar Badung reports the fine's subsidiary as one year's imprisonment, while NusaBali reports 60 days if the fine is unpaid, with payment within one month; the report follows the subsidiary account but omits it from figures because no sentence has been imposed.
@@ -105,20 +109,20 @@ open_questions:
 
 Prosecutor Finna Wulandari demanded nine years' imprisonment for him. [@1,3,4,5,6] The
 prosecution also sought a Rp100 million fine. [@2,4,5,6] His lawyer Lukman Hakim said
-he will prepare a defence plea responding to the demand. [@2,4,5]
+he will prepare a defence plea responding to the demand. [@2,4,5] Saroka appeared for his first hearing at Denpasar District Court on 6 October 2026, where prosecutors charged him with unlawfully possessing and controlling Category I narcotics. [@8]
 
 Officers searching the package found seven packs of dried leaves suspected to be
 cannabis. [@2,3] Officers searching his lodging found a small clip plastic of
 white powder containing cocaine inside his Adidas shoe. [@2] Weighing recorded
 483.5 grams net (525.8 grams gross) of cannabis and 33.69 grams net (34.56 grams
-gross) of cocaine. [@2,4,5] Police believed the drugs were intended for sale in Bali. [@7] Bali Police forensic laboratory tests confirmed the
+gross) of cocaine. [@2,4,5,8] Police believed the drugs were intended for sale in Bali. [@7] Bali Police forensic laboratory tests confirmed the
 dried leaf, stem and seed samples contained cannabis listed as Category I
 narcotics. [@2]
 
 Prosecutors said that about two weeks before the arrest a man named Egor, still
-wanted, contacted Saroka to say he would send a package. [@2,4,7] The cannabis parcel came from Switzerland and he ordered it in a local resident's name, asking for it to be taken from the post office and left at a hotel. [@7] Denpasar police
+wanted, contacted Saroka to say he would send a package. [@2,4,7,8] The cannabis parcel came from Switzerland and he ordered it in a local resident's name, asking for it to be taken from the post office and left at a hotel. [@7] Denpasar police
 officers acting on a public tip about a suspicious package secured Saroka when
 he came to take it. [@2,7] He told police he received the cocaine from a Georgian acquaintance and had hidden the drugs in clothing in his suitcase when entering Indonesia. [@7] His urine tested positive for Ecgonine Methyl Ester, a
-metabolite of cocaine. [@2]
+metabolite of cocaine. [@2,8]
 
 The demand hearing was presided over by judge I Wayan Suarta. [@5,6]
