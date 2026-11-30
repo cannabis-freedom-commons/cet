@@ -1,0 +1,86 @@
+---
+code: 8H5BNR
+added_at: "2026-11-30T02:10:50.555029Z"
+date: 2026-11-28
+country: hk
+place: Lai Cheung Road and Hau Cheung Street junction, Yau Ma Tei
+coordinates: [22.3138, 114.1686]
+precision: locality
+type: arrest
+also: [seizure]
+title: Van driver held in Yau Ma Tei; 1.5 kg cannabis flower seized
+summary: >-
+  Police in Yau Ma Tei arrested a 53-year-old van driver on suspicion of drug trafficking on 28 November 2026 after stopping his van at the Lai Cheung Road and Hau Cheung Street junction. Officers seized about 1.5 kg of suspected cannabis flower and 29 boxes of suspected cannabis products, while a sniffer-dog search found nothing further.
+figures:
+  arrested: 1
+  kg_seized: 1.5
+details:
+  agency_types: [police]
+  products:
+    - {product: flower, kg: 1.5}
+  activity: [trafficking]
+  setting: [vehicle]
+  charges: [trafficking in dangerous drugs]
+  case_stage: investigation
+  date_precision: exact
+  region: Yau Tsim Mong
+data_sources:
+  details.activity: [1]
+  details.agency_types: [1]
+  details.case_stage: [1]
+  details.charges: [1]
+  details.products: [1]
+  details.setting: [1]
+  figures.arrested: [1]
+  figures.kg_seized: [1, 2]
+media:
+  - kind: photo
+    url: https://hk.on.cc/hk/bkn/cnt/news/20261128/bkn-20261128214603258-1128_00822_001.html
+    media_url: https://hk.on.cc/hk/bkn/cnt/news/20261128/photo/bkn-20261128214603258-1128_00822_001_01b.jpg?20261129052635
+    publisher: on.cc東網
+    caption: 'Police arrest of the male driver with a sniffer dog searching the van. Photo: 余宏基'
+  - kind: photo
+    url: https://hk.on.cc/hk/bkn/cnt/news/20261128/bkn-20261128214603258-1128_00822_001.html
+    media_url: https://hk.on.cc/hk/bkn/cnt/news/20261128/photo/bkn-20261128214603258-1128_00822_001_02b.jpg?20261129052635
+    publisher: on.cc東網
+    caption: 'Officers carrying away a bag of seized evidence from the van. Photo: 余宏基'
+  - kind: photo
+    url: https://hk.on.cc/hk/bkn/cnt/news/20261128/bkn-20261128214603258-1128_00822_001.html
+    media_url: https://hk.on.cc/hk/bkn/cnt/news/20261128/photo/bkn-20261128214603258-1128_00822_001_03b.jpg?20261129052635
+    publisher: on.cc東網
+    caption: Police stopping the van at Lai Cheung Road near the Hau Cheung Street junction.
+status: verified
+created_by_model: muse/muse-spark-1.3#xhigh
+submission: f9576d280f84be54d817b044fb568a12
+tags: [yau-ma-tei, hong-kong, cannabis]
+sources:
+  - title: 油麻地司機駕駛時吸煙傳異臭　截查客貨車檢大麻類毒品
+    url: https://hk.on.cc/hk/bkn/cnt/news/20261128/bkn-20261128214603258-1128_00822_001.html
+    publisher: on.cc東網
+    date: 2026-11-28
+    language: zh
+  - title: 油麻地輕貨遇查 檢大麻花及大麻產品拘司機
+    url: https://www.cnsonews.com.cn/hk/20261129/48d6f6adad3841ded936d4aa5412436f.html
+    publisher: 中讯社
+    date: 2026-11-29
+    language: zh
+open_questions:
+  - No weight was published for the 29 boxes of suspected cannabis products.
+  - No market value for the seizure had been published.
+  - No charge beyond the arrest and detention, and no court outcome, was reported.
+---
+
+Police patrolling in Yau Ma Tei stopped a van driver who was smoking at about
+8:17pm on 28 November after noticing a strong suspected cannabis smell from his
+vehicle near the Lai Cheung Road and Hau Cheung Street junction. [@1] The driver
+was a 53-year-old man surnamed Yip. [@2] He was arrested on suspicion of
+trafficking in dangerous drugs and detained for investigation. [@1] The officers
+belonged to the Kowloon West traffic enforcement and control group. [@2] The
+case was handed to the fourth team of the Yau Tsim criminal investigation squad
+for follow-up. [@2]
+
+Officers seized about 1.5 kilograms of suspected cannabis flower and 29 boxes of
+suspected cannabis products from the driver and his van. [@1] A sniffer dog was
+later brought in to search the van thoroughly but found nothing further. [@1]
+The total market value of the seized drugs was still being counted. [@1]
+
