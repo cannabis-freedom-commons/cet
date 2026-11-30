@@ -101,18 +101,24 @@ sources:
     publisher: 星島日報
     date: 2026-11-28
     language: zh
+  - title: Van driver arrested in Yau Ma Tei over 600g cannabis haul
+    url: https://www.thestandard.com.hk/news/article/349916/Van-driver-arrested-in-Yau-Ma-Tei-over-600g-cannabis-haul
+    publisher: The Standard
+    date: 2026-11-29
+open_questions:
+  - The Standard reports about 600 grams in five packets, while other accounts of the same stop report about 1.5 kilograms of cannabis flower plus 29 boxes of cannabis products; the report retains the latter figures.
 ---
 
 Police patrolling in Yau Ma Tei stopped a van driver who was smoking at about
 8:17pm on 28 November after noticing a strong suspected cannabis smell from his
 vehicle near the Lai Cheung Road and Hau Cheung Street junction. [@1,3,4,5,7,8,10] The van was travelling on Lai Cheung Road towards Ho Man Tin when officers stopped it near Hau Cheung Street. [@4] The driver
 was a 53-year-old man surnamed Yip. [@2] He was arrested on suspicion of
-trafficking in dangerous drugs and detained for investigation. [@1,3,4,6,9,10] The driver was handcuffed and fitted with a black hood while assisting officers with inquiries. [@5] The officers
-belonged to the Kowloon West traffic enforcement and control group. [@2,5,7,10] The
+trafficking in dangerous drugs and detained for investigation. [@1,3,4,6,9,10,11] It is understood that the arrested man was using the van to deliver drugs at the time of the stop. [@11] The driver was handcuffed and fitted with a black hood while assisting officers with inquiries. [@5] The officers
+belonged to the Kowloon West traffic enforcement and control group. [@2,5,7,10,11] The
 case was handed to the fourth team of the Yau Tsim criminal investigation squad
 for follow-up. [@2,5,7]
 
 Officers seized about 1.5 kilograms of suspected cannabis flower and 29 boxes of
-suspected cannabis products from the driver and his van. [@1] The van haul comprised five packs. [@9] A sniffer dog was
+suspected cannabis products from the driver and his van. [@1] The van haul comprised five packs. [@9,11] A sniffer dog was
 later brought in to search the van thoroughly but found nothing further. [@1,3,4,8]
 The total market value of the seized drugs was still being counted. [@1]
