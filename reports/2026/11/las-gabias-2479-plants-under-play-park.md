@@ -367,24 +367,29 @@ sources:
     url: https://www.wwnytv.com/2026/11/27/police-find-marijuana-farm-hidden-underneath-childrens-playground/
     publisher: WWNY
     date: 2026-11-27
+  - title: Polícia da Espanha encontra plantação de maconha com quase 2 mil pés escondida em bunker sob parquinho infantil
+    url: https://www.bahianoticias.com.br/noticia/324103-policia-da-espanha-encontra-plantacao-de-maconha-com-quase-2-mil-pes-escondida-em-bunker-sob-parquinho-infantil
+    publisher: Bahia Notícias
+    date: 2026-11-28
+    language: pt
 ---
 
 Guardia Civil officers arrested five people and kept three others under
-investigation. [@1,4,5,6,8,10,11,12,13,14,19,20,22,23,24,25,26,27,29,30,32,33,34,36,38,39,41,43,44,45,46,47,51,52] The find was in Las Gabias, near Granada, where officers
+investigation. [@1,4,5,6,8,10,11,12,13,14,19,20,22,23,24,25,26,27,29,30,32,33,34,36,38,39,41,43,44,45,46,47,51,52,53] The find was in Las Gabias, near Granada, where officers
 uncovered a sophisticated underground structure for growing and processing
-marijuana, concealed beneath a children's play park. [@1,5,6,8,10,14,16,19,20,21,22,23,24,25,26,27,28,30,31,32,33,35,39,42,43,44,46,49,50] The alleged head of
+marijuana, concealed beneath a children's play park. [@1,5,6,8,10,14,16,19,20,21,22,23,24,25,26,27,28,30,31,32,33,35,39,42,43,44,46,49,50,53] The alleged head of
 the organisation was remanded in custody. [@1,6,7,8,12,13,15,17,19,20,21,22,23,25,37] One of the five arrested people was already in prison, while the other four remained at the disposal of the judicial authorities. [@37] The operation was named
-Nazarí-Sabika 04. [@1,4,6,7,10,11,13,15,17,19,21,22,25,38,39,47] It was carried out on 17 November after more than a year
+Nazarí-Sabika 04. [@1,4,6,7,10,11,13,15,17,19,21,22,25,38,39,47,53] It was carried out on 17 November after more than a year
 of investigation and comprised 13 searches at properties in Granada city,
 Albolote, Jun, Las Gabias and Maracena. [@2,4,9,13,14,18,19,22,25,27,32,37,40] A second account dates the same
 searches to 17 November and lists the same five municipalities. [@3]
 
 The entrance was camouflaged under artificial turf with a swing, a playhouse and
 a small mat, while the rest of the ground was covered with decorative white
-stone. [@1,6,7,8,10,11,13,15,19,21,22,23,25,30,31,32,38,39,49] Beneath the turf a hydraulic folding gate opened onto a ramp
+stone. [@1,6,7,8,10,11,13,15,19,21,22,23,25,30,31,32,38,39,49,53] Beneath the turf a hydraulic folding gate opened onto a ramp
 allowing vehicles into a bunker of about 180 square metres and five metres high.
-[@1,6,8,10,12,13,14,16,19,21,22,23,25,27,30,32,33,34,38,42,45,48,49,51] The gate also had a small square hatch for manually operating its opening mechanism. [@47] Two rooms inside held 1,954 cannabis plants and were equipped with
-lighting, ventilation and climate control. [@1,4,6,8,10,11,12,13,14,15,19,20,22,25,26,27,28,29,32,34,36,39,45,46,51,52] The Guardia Civil described it
+[@1,6,8,10,12,13,14,16,19,21,22,23,25,27,30,32,33,34,38,42,45,48,49,51,53] The gate also had a small square hatch for manually operating its opening mechanism. [@47] Two rooms inside held 1,954 cannabis plants and were equipped with
+lighting, ventilation and climate control. [@1,4,6,8,10,11,12,13,14,15,19,20,22,25,26,27,28,29,32,34,36,39,45,46,51,52,53] The Guardia Civil described it
 as the largest and most sophisticated illegal growing bunker found to date in
 Granada province. [@1,6,7,8,10,12,13,14,15,18,19,20,22,23,25,46] Across the searches officers seized 2,479 marijuana
 plants from three plantations, two cars, two vans, a caravan, a trailer, a stun
