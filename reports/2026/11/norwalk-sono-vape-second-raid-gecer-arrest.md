@@ -49,30 +49,33 @@ sources:
     url: https://www.msn.com/en-us/news/other/norwalk-smoke-shop-accused-of-making-illegal-marijuana-sales-employee-arrested/ar-AA2iojgD
     publisher: WTNH Hartford
     date: 2026-11-27
-open_questions:
-  - The article says Gecer was arrested on a Monday and was published on 27 November 2026; 23 November is inferred as the date of the search and arrest.
-  - The THC vape and edible weights are counted as cannabis products, but the article does not say whether those items were cannabis-derived or hemp-derived THC.
-  - No count was published for the pre-rolled joints found in the two safes.
-  - Police gave no estimate of the value of the cannabis products seized.
-  - No plea, lawyer or court outcome was reported; Gecer was due in court on 7 December 2026.
+  - title: More than 8 pounds of illegal cannabis products seized from Norwalk vape shop, police say
+    url: https://www.nhregister.com/news/article/norwalk-vape-shop-cannabis-seizure-22552362.php
+    publisher: New Haven Register
+    date: 2026-11-27
+media:
+  - kind: photo
+    url: https://www.nhregister.com/news/article/norwalk-vape-shop-cannabis-seizure-22552362.php
+    media_url: https://s.hdnux.com/photos/01/70/03/54/31472415/3/rawImage.jpg
+    publisher: New Haven Register
+    caption: Norwalk police photo of the marijuana, THC vape products and edibles seized from the vape retailer. Courtesy of Norwalk Police Department
 ---
 
 Norwalk police arrested 38-year-old Abdulmecit Gecer of Brooklyn, New York, an
-employee of SONO Vape and Tobacco. [@1] Officers executed a search-and-seizure
+employee of SONO Vape and Tobacco. [@1,2] Officers executed a search-and-seizure
 warrant at SONO Vape and Tobacco on Washington Street, a shop police said was
-selling marijuana and other THC products over the counter. [@1] The arrest came
+selling marijuana and other THC products over the counter. [@1,2] The shop was at 68A Washington St. [@2] The arrest came
 on a Monday, three days before the 27 November 2026 publication, placing it on
 23 November 2026. [@1]
 
 Officers found a large number of pop-top containers of marijuana, pre-rolled
-joints and THC vape products in a broken safe behind the counter. [@1] A second
+joints and THC vape products in a broken safe behind the counter. [@1,2] A second
 safe behind the counter had to be forced open after the employee refused to open
-it, and held more of the same products. [@1] Police seized 2.18 pounds (about
+it, and held more of the same products. [@1,2] Police seized 2.18 pounds (about
 0.99 kg) of marijuana flower, 1.48 pounds (about 0.67 kg) of THC vape products
 and 5.13 pounds (about 2.33 kg) of THC edibles, about 3.99 kilograms in all.
-[@1]
+[@1,2]
 
 Gecer was charged with sale of over one kilogram of cannabis product and
-possession of over one kilogram of marijuana product. [@1] He was given a
-$50,000 bond and is due to appear in court on 7 December 2026. [@1]
-
+possession of over one kilogram of marijuana product. [@1,2] He was given a
+$50,000 bond and is due to appear in court on 7 December 2026. [@1,2]
