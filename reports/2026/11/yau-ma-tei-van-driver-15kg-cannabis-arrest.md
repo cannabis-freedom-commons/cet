@@ -96,16 +96,19 @@ sources:
     publisher: MetroHK
     date: 2026-11-29
     language: zh
-open_questions:
-    - Accounts differ on the amount seized, with some reporting roughly 600 grammes of suspected cannabis and others reporting about 1.5 kg of suspected cannabis flower plus 29 boxes of suspected cannabis products.
+  - title: 油麻地截獲毒品派送客貨車 檢獲600克大麻拘司機 - 星島日報
+    url: https://www.singtaousa.com/2026/11/28/news/china/drug-delivery-van-busted-marijuana/
+    publisher: 星島日報
+    date: 2026-11-28
+    language: zh
 ---
 
 Police patrolling in Yau Ma Tei stopped a van driver who was smoking at about
 8:17pm on 28 November after noticing a strong suspected cannabis smell from his
-vehicle near the Lai Cheung Road and Hau Cheung Street junction. [@1,3,4,5,7,8] The van was travelling on Lai Cheung Road towards Ho Man Tin when officers stopped it near Hau Cheung Street. [@4] The driver
+vehicle near the Lai Cheung Road and Hau Cheung Street junction. [@1,3,4,5,7,8,10] The van was travelling on Lai Cheung Road towards Ho Man Tin when officers stopped it near Hau Cheung Street. [@4] The driver
 was a 53-year-old man surnamed Yip. [@2] He was arrested on suspicion of
-trafficking in dangerous drugs and detained for investigation. [@1,3,4,6,9] The driver was handcuffed and fitted with a black hood while assisting officers with inquiries. [@5] The officers
-belonged to the Kowloon West traffic enforcement and control group. [@2,5,7] The
+trafficking in dangerous drugs and detained for investigation. [@1,3,4,6,9,10] The driver was handcuffed and fitted with a black hood while assisting officers with inquiries. [@5] The officers
+belonged to the Kowloon West traffic enforcement and control group. [@2,5,7,10] The
 case was handed to the fourth team of the Yau Tsim criminal investigation squad
 for follow-up. [@2,5,7]
 
