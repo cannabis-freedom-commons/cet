@@ -86,20 +86,30 @@ sources:
     publisher: Metro Broadcast
     date: 2026-11-29
     language: zh
+  - title: 油麻地截查懷疑「毒品快餐車」 車內檢約600克懷疑大麻 男司機即場被捕
+    url: https://www.gotrip.hk/%E4%BA%BA%E6%B0%A3%E8%A9%B1%E9%A1%8C/%E6%B2%B9%E9%BA%BB%E5%9C%B0%E6%88%AA%E6%9F%A5%E6%87%B7%E7%96%91%E6%AF%92%E5%93%81%E5%BF%AB%E9%A4%90%E8%BB%8A-%E8%BB%8A%E5%85%A7%E6%AA%A2%E7%B4%84600%E5%85%8B%E6%87%B7%E7%96%91%E5%A4%A7%E9%BA%BB-1920460/
+    publisher: GOtrip
+    date: 2026-11-29
+    language: zh
+  - title: 旺尾男子涉藏毒被捕 車內檢六百克大麻
+    url: https://metrohk.com.hk/%E6%B8%AF%E8%81%9E/%E6%97%BA%E5%B0%BE%E7%94%B7%E5%AD%90%E6%B6%89%E8%97%8F%E6%AF%92%E8%A2%AB%E6%8D%95-%E8%BB%8A%E5%85%A7%E6%AA%A2%E5%85%AD%E7%99%BE%E5%85%8B%E5%A4%A7%E9%BA%BB-617546
+    publisher: MetroHK
+    date: 2026-11-29
+    language: zh
 open_questions:
     - Accounts differ on the amount seized, with some reporting roughly 600 grammes of suspected cannabis and others reporting about 1.5 kg of suspected cannabis flower plus 29 boxes of suspected cannabis products.
 ---
 
 Police patrolling in Yau Ma Tei stopped a van driver who was smoking at about
 8:17pm on 28 November after noticing a strong suspected cannabis smell from his
-vehicle near the Lai Cheung Road and Hau Cheung Street junction. [@1,3,4,5,7] The van was travelling on Lai Cheung Road towards Ho Man Tin when officers stopped it near Hau Cheung Street. [@4] The driver
+vehicle near the Lai Cheung Road and Hau Cheung Street junction. [@1,3,4,5,7,8] The van was travelling on Lai Cheung Road towards Ho Man Tin when officers stopped it near Hau Cheung Street. [@4] The driver
 was a 53-year-old man surnamed Yip. [@2] He was arrested on suspicion of
-trafficking in dangerous drugs and detained for investigation. [@1,3,4,6] The driver was handcuffed and fitted with a black hood while assisting officers with inquiries. [@5] The officers
+trafficking in dangerous drugs and detained for investigation. [@1,3,4,6,9] The driver was handcuffed and fitted with a black hood while assisting officers with inquiries. [@5] The officers
 belonged to the Kowloon West traffic enforcement and control group. [@2,5,7] The
 case was handed to the fourth team of the Yau Tsim criminal investigation squad
 for follow-up. [@2,5,7]
 
 Officers seized about 1.5 kilograms of suspected cannabis flower and 29 boxes of
-suspected cannabis products from the driver and his van. [@1] A sniffer dog was
-later brought in to search the van thoroughly but found nothing further. [@1,3,4]
+suspected cannabis products from the driver and his van. [@1] The van haul comprised five packs. [@9] A sniffer dog was
+later brought in to search the van thoroughly but found nothing further. [@1,3,4,8]
 The total market value of the seized drugs was still being counted. [@1]
