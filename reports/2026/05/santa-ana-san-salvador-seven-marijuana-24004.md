@@ -72,6 +72,11 @@ sources:
     publisher: Infobae
     date: 2026-08-01
     language: es
+  - title: 'El Salvador: Capturan a siete personas y decomisan drogas valoradas en más de USD 61,000'
+    url: https://www.infobae.com/el-salvador/2026/05/29/el-salvador-capturan-a-siete-personas-y-decomisan-drogas-valoradas-en-mas-de-usd-61000/
+    publisher: Infobae
+    date: 2026-05-29
+    language: es
 open_questions:
   - No weight for the marijuana was published, only a police valuation of $24,004, so no kilograms can be recorded.
   - The reports say the arrests happened during the night of Thursday; 28 May 2026 is used because the accounts were published on Friday 29 May.
@@ -83,10 +88,10 @@ open_questions:
 ---
 
 Seven people were detained in San Salvador and Santa Ana on suspicion of selling
-drugs, El Salvador's National Civil Police reported. [@1,4] The detentions took
+drugs, El Salvador's National Civil Police reported. [@1,4,5] The detentions took
 place during the night of Thursday, when police arrested two groups of people
 accused of selling drugs. [@2] Three of the detainees were held in the colonia
-Altamira, San Salvador. [@1] They were named as Noelia Guadalupe Tobar Ramos,
+Altamira, San Salvador. [@1,5] They were named as Noelia Guadalupe Tobar Ramos,
 22, Jaime Salvador Molina Acosta, 49, and Moisés Stefan Canales, 37. [@2] Four
 more were detained in the residencial Valladolid in Santa Ana, in western El
 Salvador: Cristhofer Alexander Aguilar Ramírez, 21, José Jonathan Argueta
@@ -95,10 +100,10 @@ García, 27, Dylan Ari Hurtado Ramírez, 18, and Katherine Paola Márquez López
 [@3]
 
 Police said the group in Santa Ana had several packages of marijuana valued at
-$24,004. [@1] The same Santa Ana group also had methamphetamine valued at
+$24,004. [@1,5] The same Santa Ana group also had methamphetamine valued at
 $2,821, and the Altamira group had methamphetamine worth about $34,790. [@1]
 Neither methamphetamine figure is counted in the cannabis figures here. [@1]
-Police said the drugs were kept buried in the patio of a house. [@1] Diario El
+Police said the drugs were kept buried in the patio of a house. [@1,5] Diario El
 Mundo put the drugs seized in the two operations together at more than $60,000,
 a total covering methamphetamine and marijuana. [@2]
 
