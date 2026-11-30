@@ -65,9 +65,14 @@ sources:
     publisher: Diario del Yaqui
     date: 2026-11-28
     language: es
+  - title: Aseguran tigre de Bengala, ave exótica y droga durante cateo en Oaxaca; hay dos detenidos
+    url: https://proyectopuente.com.mx/2026/11/28/aseguran-tigre-de-bengala-ave-exotica-y-droga-durante-cateo-en-oaxaca-hay-dos-detenidos/
+    publisher: Proyecto Puente
+    date: 2026-11-28
+    language: es
 ---
 
-Two men were detained at the scene. [@1,2,5] The Oaxaca State Prosecutor's Office
+Two men were detained at the scene. [@1,2,5,6] The Oaxaca State Prosecutor's Office
 intervened on 27 November 2026 in a house in the municipality of San Antonio de
 la Cal. [@1,3] The house stands between calles Sauces y Pinos. [@1,2,3,4,5] The two
 detainees, preliminarily identified as J. M. H. R., aged 29, and M. D. S. M.,
@@ -77,7 +82,7 @@ Vicefiscalía Regional de Valles Centrales with support from the Defence
 Ministry, the National Guard, the Navy and the State Police. [@1,3,4]
 
 Inside the site the authorities found a tiger held in custody and an exotic bird
-whose exact species awaited specialist confirmation. [@1,2,3,4,5] Authorities said the social-media versions speculating that the feline had consumed human flesh were so far uncorroborated and that the investigation remained open on the basis of the findings collected at the scene. [@2] Officers secured seven
+whose exact species awaited specialist confirmation. [@1,2,3,4,5,6] Authorities said the social-media versions speculating that the feline had consumed human flesh were so far uncorroborated and that the investigation remained open on the basis of the findings collected at the scene. [@2] Officers secured seven
 vehicles inside the property: three cars, a white Chevrolet, a silver-grey Ford
 Escape and a wine-coloured Nissan, and four motorcycles, two of them BMW. [@1,2,3]
 Officers also found three bags of dry herb with marijuana characteristics, which
