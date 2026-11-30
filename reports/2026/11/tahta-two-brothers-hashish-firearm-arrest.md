@@ -39,30 +39,34 @@ sources:
     publisher: صدى البلد
     date: 2026-11-28
     language: ar
+  - title: ضبط عاطلين بحوزتهما كمية كبيرة من الحشيش وأسلحة ومبالغ مالية في سوهاج
+    url: https://www.cairo24.com/2537270
+    publisher: Cairo24
+    date: 2026-11-28
+    language: ar
 open_questions:
-  - No weight, piece count or value was published for the seized hashish, and no type, ammunition count or cash amount was given.
-  - The brothers were not named and no ages were published.
-  - No separate raid date was given; 28 November 2026 is the publication date and is used as the incident date.
-  - No charges, detention measure or court outcome beyond referral to the prosecution were reported.
-  - The account rests on a single outlet report; no second independent account was located.
+    - No weight, piece count or value was published for the seized hashish, and no type, ammunition count or cash amount was given.
+    - The brothers were identified only by their initials, aged 25 and 38; their full names were not published.
+    - No separate raid date was given; 28 November 2026 is the publication date and is used as the incident date.
+    - No charges, detention measure or court outcome beyond referral to the prosecution were reported.
+    - Both accounts reproduce the same Sohag police statement and are not independent reporting.
 ---
 
 Sohag security forces arrested two brothers in the Tahta police district for
-trading in hashish and held a firearm with them. [@1] Investigators in Tahta
+trading in hashish and held a firearm with them. [@1,2] The two brothers were aged 25 and 38, both unemployed, and lived in Sahel Tahta. [@2] Investigators in Tahta
 said the brothers carried on wide-scale promotion of narcotics from the district
 and relied on a firearm to protect the trade and intimidate others. [@1] After
 completing legal procedures and obtaining prosecution permission, police
 prepared a large security mission led by Maj. Abdullah Abu Aqil, head of Tahta
 investigations, with his assistant Capt. Ahmed Abu Hassoub, to target the
-suspects. [@1]
+suspects. [@1,2]
 
 The detectives imposed a security cordon, besieged the two brothers and detained
 them in a swift and decisive operation reported as causing no losses. [@1]
 Searching the suspects and their residence, officers found a quantity of hashish
 prepared for sale, together with a firearm and ammunition and cash described as
-proceeds of sale. [@1]
+proceeds of sale. [@1,2] Officers also seized a bladed weapon and mobile phones alongside the cash. [@2]
 
 The brothers admitted that they held the seized drugs for sale and the firearm
 to defend the activity. [@1] Police filed the necessary report and notified the
-prosecution to take up the investigation. [@1]
-
+prosecution to take up the investigation. [@1,2]
