@@ -80,21 +80,26 @@ sources:
     publisher: The Citizen
     date: 2026-08-18
     archived: https://web.archive.org/web/20260819144624id_/https://www.citizen.co.za/news/south-africa/crime/mpumalanga-police-seize-dagga-haul-oshoek-border/
+  - title: Police seize R4m dagga at Oshoek Port of Entry
+    url: https://www.citizen.co.za/mpumalanga-news/news-headlines/local-news/2026/08/19/police-seize-r4m-dagga-at-oshoek-port-of-entry/
+    publisher: Mpumalanga News
+    date: 2026-08-19
+    archived: https://web.archive.org/web/20260820111350id_/https://www.citizen.co.za/mpumalanga-news/news-headlines/local-news/2026/08/19/police-seize-r4m-dagga-at-oshoek-port-of-entry/
 open_questions:
     - Whether the suspect appeared in court, and what became of the case, is not reported.
 ---
 
 Mpumalanga police arrested a truck driver for possession of dagga, the South
 African term for cannabis, at the Oshoek Port of Entry on the border with the
-Kingdom of Eswatini. [@1,3] The arrest took place at about 1:30am on Monday, 17
+Kingdom of Eswatini. [@1,3,6] The arrest took place at about 1:30am on Monday, 17
 August 2026, on the South African arrival side from the Kingdom of Eswatini.
 [@2,4,5] The suspect was subsequently arrested and detained at Hartebeeskop SAPS.
 [@1,4] The suspect is expected to appear in court on a charge of dealing in dagga.
-[@2,4,5]
+[@2,4,5] The suspect was expected to appear soon in the Barberton Magistrate’s Court on charges relating to dealing in dagga. [@6]
 
 During the search, police discovered 49 bags containing suspected dagga with a
-combined weight of approximately 630 kg. [@1,3,4,5] Police estimated the consignment's street value at more than R4 million. [@4,5] The seized truck, a Volvo horse
+combined weight of approximately 630 kg. [@1,3,4,5,6] Police estimated the consignment's street value at more than R4 million. [@4,5] The seized truck, a Volvo horse
 and trailer with Kingdom of Eswatini registration and reportedly belonging to a
-logistics company based in the Kingdom of Eswatini was also seized. [@1,4,5]
+logistics company based in the Kingdom of Eswatini was also seized. [@1,4,5,6]
 
 Mpumalanga police spokesperson Mpho Nonyane-Mpe said the search was carried out by officials on search duties, and that police were still establishing the consignment's origin and intended destination and whether other people were linked to the drug trade. [@3,5] Lieutenant General Apaphia Modise, the provincial commissioner of police in Mpumalanga, welcomed the arrest and seizure. [@5] Modise said traffickers often tried their luck at the province's borders to carry out their criminal activities. [@5]
