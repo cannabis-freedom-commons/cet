@@ -47,25 +47,36 @@ sources:
     publisher: Noticias del Paraná
     date: 2026-11-28
     language: es
+  - title: Incautaron más de 50 kilos de marihuana en encomiendas y detuvieron a tres personas
+    url: https://www.elonce.com/policiales/incautaron-mas-de-50-kilos-de-marihuana-y-detuvieron-a-tres-personas.htm
+    publisher: Elonce.com
+    date: 2026-11-28
+    language: es
 open_questions:
   - No separate date was given for the controlled-delivery arrests and the simultaneous raids; 21 November 2026 is the roadside seizure date.
   - No names, ages, nationalities, charges or court outcome were reported for the three detained men.
   - No street value was published for the 50.235 kg of marijuana.
   - The cannabis identification rests on a primary field narcotest, with no laboratory confirmation reported.
   - No description, quantity or ownership was given for the seized vehicle, phones and other items beyond their seizure.
+media:
+  - kind: photo
+    url: https://www.elonce.com/policiales/incautaron-mas-de-50-kilos-de-marihuana-y-detuvieron-a-tres-personas.htm
+    media_url: https://elonce-media.elonce.com/fotos/2026/11/28/l_1795884214_97649.webp
+    publisher: Elonce.com
+    caption: 'Seized marijuana parcels from the Formosa-Resistencia courier interception. Photo: Gendarmería Nacional'
 ---
 
 Two men were detained when they arrived at the Resistencia branch of the parcel
-company to collect the drug parcels. [@1] Officers then carried out simultaneous
+company to collect the drug parcels. [@1,2] Officers then carried out simultaneous
 raids on the sender's and recipient's homes in Formosa city and Resistencia,
-Chaco. [@1] Officers detained a third man allegedly involved in the manoeuvre
+Chaco. [@1,2] Officers detained a third man allegedly involved in the manoeuvre
 during those raids. [@1]
 
 Officers checking the cargo with a detector-dog team found packages with plant
 material in two parcels, and a primary field test was positive for cannabis
-sativa marijuana. [@1] The haul weighed 50 kilos 235 grams. [@1] The parcels had
-been sent from Formosa capital for delivery in Resistencia, Chaco. [@1] Officers
-also seized a vehicle, telephone devices and other items of interest. [@1]
+sativa marijuana. [@1] The haul weighed 50 kilos 235 grams. [@1,2] The parcels had
+been sent from Formosa capital for delivery in Resistencia, Chaco. [@1,2] Officers
+also seized a vehicle, telephone devices and other items of interest. [@1,2]
 
 In the early hours of 21 November, Tatane Section officers of Reinforced
 Squadron 15 Bajo Paraguay stopped a private parcel transport for inspection on
@@ -73,4 +84,3 @@ Provincial Route 1 at kilometre 12. [@1] The Formosa prosecutor ordered the drug
 seized and tasked the Formosa complex-crimes investigations unit, supported by
 Squadron 51 Fontana and Chaco criminal intelligence. [@1] Technical units then
 mounted a controlled-delivery operation to identify those involved. [@1]
-
