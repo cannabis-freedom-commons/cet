@@ -86,23 +86,27 @@ sources:
     url: https://www.nyasatimes.com/lawyers-offer-to-appeal-on-behalf-of-convicted-chamba-boy/
     publisher: Nyasa Times
     date: 2022-06-26
+  - title: Support for 19-year old jailed cannabis seller grows
+    url: https://malawi24.com/2022/06/25/support-for-19-year-old-jailed-cannabis-seller-grows/
+    publisher: Malawi24
+    date: 2022-06-25
 ---
 
 A magistrate's court in Limbe, Blantyre, sentenced 19-year-old Mussa John to
 eight years in prison for illegally possessing Indian hemp, the local name for
-cannabis, weighing 134 kilograms. [@1,6] Limbe police detectives acting on a tip
+cannabis, weighing 134 kilograms. [@1,6,7] Limbe police detectives acting on a tip
 searched his house on 15 June 2022 and found 78 plastic bags of the drug, and he
 was arrested and charged with possessing Indian hemp without a licence. [@1,5] Limbe Police detectives acting on a tip found the drug in his house in Kachere township in the city of Blantyre. [@5] He
 pleaded guilty to an offence under Regulation 4(a) of the Dangerous Drugs
 Regulations and the Dangerous Drugs Act, and Senior Resident Magistrate Byson
-Masonga sentenced him to eight years' imprisonment with hard labour. [@1] The
+Masonga sentenced him to eight years' imprisonment with hard labour. [@1] Senior Resident Magistrate Byson Masonga said the eight-year sentence was meant to deter would-be offenders. [@7] The
 prosecutor argued that the quantity was huge despite John being a first
 offender, and the magistrate set aside his plea for leniency as a young man
 supporting parents and siblings. [@1]
 
 The sentence drew national anger because a prominent business executive, Castel
 Malawi chief executive Herve Milhade, had reportedly been fined rather than
-jailed for cultivating the plant in his compound. [@2] Mhango said they were responding to citizens' calls to intervene, arguing that a fine or a suspended sentence would have been fair for a first offender of his age. [@6] Centre for Human Rights Education, Advice and Assistance (CHREAA) executive director Victor Mhango said they would meet the convict on Monday over the case. [@6] Counsel Alexious Kamangira had met Mussa during a preliminary investigation before taking the matter to the Chief Resident Magistrate in Blantyre. [@6] Some lawyers showed interest in seeking a review of the case pro bono. [@6] Malawians expressed displeasure and concern on social media over the ruling that jailed the 19-year-old for eight years for possessing chamba. [@6] The High Court in
+jailed for cultivating the plant in his compound. [@2,7] Mhango said they were responding to citizens' calls to intervene, arguing that a fine or a suspended sentence would have been fair for a first offender of his age. [@6] Centre for Human Rights Education, Advice and Assistance (CHREAA) executive director Victor Mhango said they would meet the convict on Monday over the case. [@6] Counsel Alexious Kamangira had met Mussa during a preliminary investigation before taking the matter to the Chief Resident Magistrate in Blantyre. [@6] Some lawyers showed interest in seeking a review of the case pro bono. [@6] Kampanikiza was mobilizing financial resources towards John’s appeal. [@7] Malawians expressed displeasure and concern on social media over the ruling that jailed the 19-year-old for eight years for possessing chamba. [@6] The High Court in
 Blantyre opened a review of the case on 12 July 2022, and the state conceded the
 eight-year term was excessive while asking only that it be reduced. [@3] His
 lawyers argued he was not in possession of the drug, that it was found at a
