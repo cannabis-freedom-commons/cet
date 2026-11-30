@@ -83,6 +83,11 @@ sources:
     publisher: Bulak.kg
     date: 2023-01-17
     language: ru
+  - title: Задержаны члены группировки, поставлявшие наркотики из Таджикистана в Кыргызстан
+    url: https://avesta.tj/2023/01/18/strong-zaderzhany-chleny-gruppirovki-postavlyavshie-narkotiki-iz-tadzhikistana-v-kyrgyzstan-strong/
+    publisher: Avesta.tj
+    date: 2023-01-18
+    language: ru
 open_questions:
   - No charge, court outcome or sentence was reported after the arrests.
   - The ministry named the detainees only by initials, G.K. and A.Kh., and did not give their nationality or citizenship.
@@ -93,13 +98,13 @@ open_questions:
 ---
 
 Police detained two men aged 54 and 58 near a mosque in Sokuluk district, Chuy
-region, at about 19:00 on 13 January 2023 as they tried to sell hashish. [@1]
+region, at about 19:00 on 13 January 2023 as they tried to sell hashish. [@1,6]
 Special forces and police officers made the arrest, Sputnik Kyrgyzstan reported.
 [@2] One of the detainees, born in 1968, was on the Interior Ministry's
 preventive register as a member of an organised criminal group. [@4]
 
 Officers found and seized 12 bricks of hashish weighing 12 kg 170 g in total.
-[@1] The bricks were wrapped in tape and were weighed in their packaging. [@3]
+[@1,6] The bricks were wrapped in tape and were weighed in their packaging. [@3]
 The Interior Ministry said the two were members of a transnational group that
 transported hashish, described as Afghan charas, from Tajikistan to Kyrgyzstan
 for sale. [@3]
@@ -110,4 +115,3 @@ criminal case was opened under Article 282 of the Kyrgyz Criminal Code, which
 covers illegal manufacture of narcotic drugs for sale. [@5] The ministry said
 the investigation was continuing and that officers were identifying everyone
 involved in the drug supplies. [@1]
-
