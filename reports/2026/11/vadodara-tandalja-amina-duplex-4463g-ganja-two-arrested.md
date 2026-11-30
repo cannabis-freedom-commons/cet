@@ -43,32 +43,34 @@ sources:
     publisher: ETV Bharat
     date: 2026-11-28
     language: gu
+  - title: बगदाणा के पास खेत से 100 किलो से अधिक गांजा बरामद
+    url: https://www.patrika.com/ahmedabad-news/over-100-kg-of-cannabis-seized-from-a-farm-near-bagdana-21100863
+    publisher: Patrika
+    date: 2026-11-28
+    language: hi
 open_questions:
-  - No separate date was given for the Tandalja raid, so 28 November 2026, the publication date, is used as the incident date.
-  - The names of the two detained people were not published.
-  - No laboratory confirmation of the seized substance was reported.
-  - No charges, court case or outcome were reported for the two detained people.
-  - No value estimate was published for the 4.463 kg of ganja.
-  - No amount was published for the seized cash.
-  - The account rests on a single ETV Bharat report, with no independent second account found.
-  - The same article also reports Bhavnagar SOG seizures in Kalmor, Degvda and the city, which are different events left out here.
+    - No separate date was given for the Tandalja raid, so 28 November 2026, the publication date, is used as the incident date.
+    - No laboratory confirmation of the seized substance was reported.
+    - No charges, court case or outcome were reported for the two detained people.
+    - No amount was published for the seized cash.
+    - Patrika spells the complex Amena Duplex while the earlier account spells it Amina Duplex.
+    - Both accounts appear to reproduce police statements and are not independent reporting.
 ---
 
 An Anti Narcotics Task Force team acted against ganja trafficking in Vadodara's
-Tandalja area and detained two people. [@1] Police raided Amina Duplex near the
-Madina Hotel lane in Patrakar Colony, Tandalja. [@1] The action was described as
+Tandalja area and detained two people. [@1] The two arrested people were identified as Mohammad Faisal Sheikh and Juber Patel. [@2] Police raided Amina Duplex near the
+Madina Hotel lane in Patrakar Colony, Tandalja. [@1,2] The action was described as
 part of Gujarat's Nasha Mukt campaign of raids on people and dens linked to the
 ganja trade. [@1]
 
 Police seized a total of 4.463 kilograms of ganja during the Tandalja duplex
-raid. [@1] Police described the seized substance as ganja, the local term for
+raid. [@1,2] Police put the total value at Rs 2.56 lakh. [@2] Police described the seized substance as ganja, the local term for
 cannabis. [@1] Officers also seized three mobile phones during the same Tandalja
 operation. [@1] Officers also seized an unspecified amount of cash during the
 same Tandalja operation. [@1]
 
 The Anti Narcotics Task Force was the agency that planned and carried out the
-Tandalja operation. [@1] The search took place inside a duplex building in a
+Tandalja operation. [@1] Inspector D. J. Rana and his team acted after receiving information about ganja movement in the Tandalja area. [@2] The search took place inside a duplex building in a
 residential colony, not in a field or open space. [@1] Police framed the
 Tandalja case as action against trafficking of ganja through the raided
 premises. [@1]
-
