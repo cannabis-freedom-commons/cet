@@ -109,33 +109,28 @@ sources:
     publisher: Indeksonline.net
     date: 2026-11-27
     language: de
-open_questions:
-    - The 136 kilograms were described as suspected marijuana; no laboratory confirmation was reported.
-    - No official estimate of the value of the 136 kilograms was published.
-    - IndeksOnline names the suspected police officer as Abdullah Shala, but his role in the case and official confirmation were not reported.
-    - The condition of the two people injured in the traffic accident was not reported.
-    - The case was at the investigation stage; no indictment or trial date was reported.
-    - The fourth suspect remained at large and no further details about him were published.
-    - '''Left out, as its quotation was not found in Kallxo.com: T.E. drove the Audi A6 in which the marijuana was found.'''
-    - One new account says the operation was carried out on Thursday while dated 27 November 2026, a Friday used in the report.
+  - title: The Ferizaj Prosecution Office requests detention of three suspects in the "Border 2" case, where 136 kilograms of marijuana were seized
+    url: https://www.gazetaexpress.com/en/The-Ferizaj-prosecution-requests-detention-of-three-suspects-in-the-Border-2-case-where-136-kilograms-of-marijuana-were-seized/
+    publisher: Gazeta Express
+    date: 2026-11-28
 ---
 
 Kosovo police found and seized about 136 kilograms of suspected marijuana on the
 Arbën Xhaferi highway near the Doganaj exit in Kaçanik on Friday 27 November
 2026. [@2,4,7,8,10] The operation was part of a tactical plan codenamed “Border 2” run by the Directorate for the Investigation of Drug Trafficking with the Ferizaj prosecution. [@6,7] Three suspects were detained for 48 hours on the state prosecutor's
 order on suspicion of unauthorised purchase, possession, distribution and sale
-of narcotics, psychotropic substances and analogues. [@1,6,7,9] A fourth suspect is at
+of narcotics, psychotropic substances and analogues. [@1,6,7,9,11] A fourth suspect is at
 large, and the prosecution said a police officer was also suspected of
 involvement. [@1,5,6] IndeksOnline identifies the police officer suspected of involvement in the case as Abdullah Shala. [@8]
 
 The Basic Court in Ferizaj ordered one month of pre-trial detention for the
 three on 28 November. [@3] The court identified them only as A.N., T.E. and A.C.
 [@3] Prosecutors say A.N. and A.C. drove a VW Tiguan ahead of the Audi A6
-carrying the drugs. [@3] T.E. ignored police orders to stop and fled at high
-speed, causing a traffic accident in which two people were injured. [@3] Police fired weapons to stop a fleeing vehicle. [@4] The car
+carrying the drugs. [@3,11] T.E. ignored police orders to stop and fled at high
+speed, causing a traffic accident in which two people were injured. [@3,11] Police fired weapons to stop a fleeing vehicle. [@4] The car
 lost control near the Milenium venue, where police stopped and arrested him.
-[@3] Police seized three cars, a quad bike and 680 euros in cash. [@3,4] T.E. is
-also suspected of causing general danger. [@3]
+[@3,11] Police seized three cars, a quad bike and 680 euros in cash. [@3,4] T.E. is
+also suspected of causing general danger. [@3,11]
 
 The prosecution said the suspects are citizens of Kosovo and North Macedonia and
 planned to move the marijuana from Albania through Kosovo to North Macedonia and
