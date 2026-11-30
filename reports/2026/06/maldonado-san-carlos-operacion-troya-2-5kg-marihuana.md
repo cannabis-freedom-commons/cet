@@ -76,6 +76,12 @@ sources:
     publisher: Ministerio del Interior (Uruguay)
     date: 2026-06-25
     language: es
+  - title: Allanamientos en Maldonado y San Carlos dejan tres detenidos e incautación de cocaína y marihuana
+    url: https://www.maldonadonoticias.com/beta/policiales/29971-allanamientos-en-maldonado-y-san-carlos-dejan-tres-detenidos-e-incautación-de-cocaína-y-marihuana.html
+    publisher: Maldonado Noticias
+    date: 2026-06-24
+    language: es
+    archived: https://web.archive.org/web/20260713161210id_/https://maldonadonoticias.com/beta/policiales/29971-allanamientos-en-maldonado-y-san-carlos-dejan-tres-detenidos-e-incautación-de-cocaína-y-marihuana.html
 open_questions:
   - PuntaNews gives the raid days as Monday 23 and Tuesday 24 June, while the Interior Ministry and Cadena del Mar give Tuesday 23 and Wednesday 24 June; the report uses the ministry's dates.
   - PuntaNews describes more than two and a half kilos of marijuana in one passage and about two and a half kilos elsewhere; the report uses about 2.5 kilograms of buds.
@@ -84,18 +90,18 @@ open_questions:
 ---
 
 The Maldonado Departmental Anti-Drug Brigade carried out raids on 23 and 24 June
-2026 that led to the detention of three people. [@4] The first raid, on the
+2026 that led to the detention of three people. [@4,5] The first raid, on the
 afternoon of 23 June at a property on Dr. José Ramón Cortés street in Maldonado,
 detained a 30-year-old man with a criminal record whom police linked to drug
-sales there. [@2] Hours later, at a house on Rafael Urbin street in San Carlos,
-officers detained two more men, aged 26 and 48. [@2] Police said the operation
+sales there. [@2,5] Hours later, at a house on Rafael Urbin street in San Carlos,
+officers detained two more men, aged 26 and 48. [@2,5] Police said the operation
 dismantled two sites linked to micro-trafficking of narcotics in Maldonado and
 San Carlos. [@1]
 
 In the San Carlos house police seized about 2.5 kilograms of marijuana buds, 93
 paper wrappers of cocaine hydrochloride, cash, precision scales and mobile
-phones. [@2] At the Maldonado property they seized 70 grams of cocaine
-hydrochloride, precision scales and a mobile phone. [@2] Officers also recovered
+phones. [@2,5] At the Maldonado property they seized 70 grams of cocaine
+hydrochloride, precision scales and a mobile phone. [@2,5] Officers also recovered
 a 110cc motorcycle that had been reported stolen in San Carlos in March. [@3]
 
 The investigation was led by Maldonado's 4th Turn prosecutor's office, headed by
@@ -106,4 +112,3 @@ Investigaciones III. [@3] Two of the detainees were convicted, and the
 handling stolen goods. [@4] The 30-year-old was sentenced on 25 June to 2 years
 and 3 months for aggravated assault, personal injuries and continued supply of
 narcotics. [@4]
-
