@@ -164,9 +164,11 @@ sources:
     publisher: Metro Daily
     date: 2026-11-27
     language: id
-open_questions:
-    - 'Accounts differ on how many sacks of cannabis were seized: the police public-relations video describes one tarpaulin sack, while other accounts reported three sacks.'
-    - 'Accounts differ on how the case began: one says police acted on a report from residents, while others trace it to an earlier arrest in Batang Baruar.'
+  - title: Polres Paluta Bongkar Ladang Ganja, Anggota DPRD Sumut Munirrudin Ritonga Apresiasi
+    url: https://analisadaily.com/berita/baca/2026/11/28/1079999/polres-paluta-bongkar-ladang-ganja-anggota-dprd-sumut-munirrudin-ritonga-apresiasi/
+    publisher: AnalisaDaily.com
+    date: 2026-11-28
+    language: id
 ---
 
 North Padang Lawas narcotics officers arrested a 29-year-old man identified as
@@ -195,4 +197,4 @@ questioning witnesses and had sent evidence to the North Sumatra police forensic
 laboratory for testing. [@2,8,10] Police said he could face charges under Articles
 111(2) and 114(2) of the 2009 Narcotics Law, which carry a maximum of death or
 life imprisonment. [@4] Police said the disclosure was part of their effort to
-uncover sources of production and planting sites in the regency. [@5]
+uncover sources of production and planting sites in the regency. [@5] North Sumatra legislator Muniruddin Ritonga praised North Padang Lawas police for uncovering a cannabis field in the regency. [@17]
