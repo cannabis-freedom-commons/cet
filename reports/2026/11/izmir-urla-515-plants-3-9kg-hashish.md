@@ -53,28 +53,25 @@ sources:
     publisher: Milliyet
     date: 2026-11-27
     language: tr
-open_questions:
-  - The gendarmerie said the search took place 'yesterday'; 26 November 2026 is inferred from the 27 November publication date.
-  - It is not known whether the 515 plants were pulled up and destroyed or taken away; the accounts say only that they were seized.
-  - None of the accounts names the suspect or gives his age or home district.
-  - No charge against the suspect, no court step and no release were reported; only that his procedures at the gendarmerie were continuing.
-  - No figure for the area of land used for the plants, or for the value of the plants and resin, was published.
-  - The İHA and Anadolu Agency accounts appear to rest on the same gendarmerie statement and give the same figures, so they are not independent confirmation.
+  - title: Dron destekli operasyonda jandarma, uyuşturucu madde ve kenevir ele geçirdi
+    url: https://www.haber365.com/haber/dron-destekli-operasyonda-jandarma-uyusturucu-madde-ve-kenevir-ele-gecirdi-494058
+    publisher: Haber365
+    date: 2026-11-27
+    language: tr
 ---
 
 One suspect was caught in the act and taken into custody during a
-drone-supported gendarmerie search for cannabis in Urla, in İzmir province. [@1]
+drone-supported gendarmerie search for cannabis in Urla, in İzmir province. [@1,3]
 The anti-narcotics branch of the İzmir Provincial Gendarmerie Command acted on
 information that cannabis was being grown at a spot in Zeytinler Mahallesi, a
-neighbourhood of the Urla district. [@1] The search was carried out on 26
+neighbourhood of the Urla district. [@1,3] The search was carried out on 26
 November, the day before the account of it was published. [@1]
 
 The officers seized 515 cannabis plants and 3,942 grams of kubar esrar, a
-pressed cannabis resin sold as hashish. [@1] The Anadolu Agency's account gave
+pressed cannabis resin sold as hashish. [@1,3] The Anadolu Agency's account gave
 the same totals: 515 plants and 3 kilograms 942 grams of resin. [@2] That agency
 described the site as rural land in Zeytinler Mahallesi where hemp was being
 grown. [@2]
 
 The detained suspect's procedures were still under way, the Anadolu Agency
 reported. [@2]
-
