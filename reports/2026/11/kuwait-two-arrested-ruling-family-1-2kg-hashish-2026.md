@@ -49,31 +49,27 @@ sources:
     publisher: السياسة
     date: 2026-11-27
     language: ar
-open_questions:
-  - The ministry did not name the two men or say which member of the ruling family was arrested.
-  - No separate date was given for the arrests; 27 November 2026 is the day the ministry announced them.
-  - No charges or court outcome have been reported; the suspects and the seized items were referred to the Drug Prosecution.
-  - The 262 Lyrica capsules, 100 Xanax tablets, 200 Tramal tablets and 38 unidentified pills are psychotropic medicines, not cannabis, and are excluded from the cannabis weight.
-  - No value was published for the 1.2 kilograms of hashish.
-  - The accounts reproduce the same Interior Ministry statement and are not independent reporting.
-  - The place of the arrests within Kuwait was not stated.
+  - title: الكويت.. ضبط شخصين أحدهما من الأسرة الحاكمة بحوزتهما مواد مخدرة ومؤثرات عقلية
+    url: https://observeriraq.net/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%B6%D8%A8%D8%B7-%D8%B4%D8%AE%D8%B5%D9%8A%D9%86-%D8%A3%D8%AD%D8%AF%D9%87%D9%85%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1%D8%A9-%D8%A7%D9%84%D8%AD%D8%A7/
+    publisher: Iraq Observer
+    date: 2026-11-27
+    language: ar
 ---
 
 Kuwait's Interior Ministry said its General Department for Drug Control arrested
 two people, one of them a member of the ruling family, who had quantities of
-narcotics and psychotropic substances with them. [@1] The ministry said the
+narcotics and psychotropic substances with them. [@1,4] The ministry said the
 arrests were made by its Criminal Security Sector through the drug-control
 department. [@3]
 
 The operation produced 1.2 kilograms of hashish, 262 Lyrica capsules, 100 Xanax
 tablets, 200 Tramal tablets, 38 pills the ministry described only as suspected
-and four precision scales. [@2]
+and four precision scales. [@2,4]
 
 The ministry said the suspects and the seized items were going through the
 necessary legal procedures before being referred to the Drug Prosecution, the
-authority competent to act against them. [@1] It said the law would be applied
+authority competent to act against them. [@1,4] It said the law would be applied
 to everyone with the same yardstick, including members of the ruling family,
 without discrimination or exception. [@1] The ministry described the operation
 as part of its continuing efforts to strengthen the rule of law. [@3] It added
 that no one is above the law. [@2]
-
