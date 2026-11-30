@@ -136,6 +136,11 @@ sources:
     publisher: NEWS.am
     date: 2026-11-29
     language: ru
+  - title: Nederlanders met 72 kilo wiet in bagage opgepakt op luchthaven Boedapest
+    url: https://nu.cw/2026/11/28/nederlanders-met-72-kilo-wiet-in-bagage-opgepakt-op-luchthaven-boedapest/
+    publisher: nu.CW
+    date: 2026-11-28
+    language: nl
 media:
   - kind: photo
     url: https://hvg.hu/itthon/20261126_rendorseg-nni-nav-ferihegy-72-kilogramm-marihuana-holland-ferfi-diler
@@ -176,7 +181,7 @@ media:
 
 Hungarian customs officers detained two Dutch drug couriers at Budapest Ferenc
 Liszt International Airport who had tried to smuggle 72 kilograms of marijuana
-in four checked suitcases. [@1,5,6,7,9,10,11,14,15,16,17,18,19] The National Investigation Office's anti-drug
+in four checked suitcases. [@1,5,6,7,9,10,11,14,15,16,17,18,19,20] The National Investigation Office's anti-drug
 unit had warned the airport directorate of the National Tax and Customs
 Administration (NAV) on the morning of 25 November that a drug shipment was
 expected on a flight to Budapest. [@2,5,6,8,9,10,11,14] The two men had flown to Budapest from
