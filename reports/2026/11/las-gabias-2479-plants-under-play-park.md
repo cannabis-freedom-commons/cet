@@ -316,12 +316,17 @@ sources:
     url: https://russpain.com/news/granada-cannabis-ring-hid-a-grow-bunker-beneath-a-play-area-124885/
     publisher: RUSSPAIN.com
     date: 2026-11-26
+  - title: Guarda Civil descobre bunker com mais de 2 mil pés de maconha sob parque infantil na Espanha
+    url: https://www.redetv.uol.com.br/jornalismo/geral/guarda-civil-descobre-bunker-com-mais-de-2-mil-pes-de-maconha-sob-parque-in
+    publisher: RedeTV!
+    date: 2026-11-28
+    language: pt
 ---
 
 Guardia Civil officers arrested five people and kept three others under
-investigation. [@1,4,5,6,8,10,11,12,13,14,19,20,22,23,24,25,26,27,29,30,32,33,34,36,38,39,41] The find was in Las Gabias, near Granada, where officers
+investigation. [@1,4,5,6,8,10,11,12,13,14,19,20,22,23,24,25,26,27,29,30,32,33,34,36,38,39,41,43] The find was in Las Gabias, near Granada, where officers
 uncovered a sophisticated underground structure for growing and processing
-marijuana, concealed beneath a children's play park. [@1,5,6,8,10,14,16,19,20,21,22,23,24,25,26,27,28,30,31,32,33,35,39,42] The alleged head of
+marijuana, concealed beneath a children's play park. [@1,5,6,8,10,14,16,19,20,21,22,23,24,25,26,27,28,30,31,32,33,35,39,42,43] The alleged head of
 the organisation was remanded in custody. [@1,6,7,8,12,13,15,17,19,20,21,22,23,25,37] One of the five arrested people was already in prison, while the other four remained at the disposal of the judicial authorities. [@37] The operation was named
 Nazarí-Sabika 04. [@1,4,6,7,10,11,13,15,17,19,21,22,25,38,39] It was carried out on 17 November after more than a year
 of investigation and comprised 13 searches at properties in Granada city,
@@ -337,7 +342,7 @@ lighting, ventilation and climate control. [@1,4,6,8,10,11,12,13,14,15,19,20,22,
 as the largest and most sophisticated illegal growing bunker found to date in
 Granada province. [@1,6,7,8,10,12,13,14,15,18,19,20,22,23,25] Across the searches officers seized 2,479 marijuana
 plants from three plantations, two cars, two vans, a caravan, a trailer, a stun
-gun and 22,970 euros in banknotes. [@1,4,5,6,7,8,11,13,14,15,17,19,20,22,25,26,29,30,34,36,37,38,40,42] They also sealed a commercial grow shop
+gun and 22,970 euros in banknotes. [@1,4,5,6,7,8,11,13,14,15,17,19,20,22,25,26,29,30,34,36,37,38,40,42,43] They also sealed a commercial grow shop
 whose value investigators put at several million euros. [@1,6,7,8,11,13,14,15,19,22,25,30] A power tower
 supplied the plantation through an illegal grid connection whose load equalled
 the consumption of about 100 homes. [@1,6,7,8,10,13,15,20,22,25,26,27,28,30,32,33,36,40]
