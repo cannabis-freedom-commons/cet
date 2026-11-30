@@ -71,23 +71,21 @@ sources:
     publisher: Loksatta
     date: 2026-11-27
     language: mr
-open_questions:
-    - The operation is placed on the night of 24-25 November 2026; the Marathi account reports a Tuesday-night patrol on 24 November, the Free Press Journal also dates the action to 24 November, and 25 November is used as the date the case was registered.
-    - Police estimates of the market value differ, at ₹12.20 crore in The Hindu, Free Press Journal, Lokmat Times and Loksatta and ₹1.22 crore in Mid-Day and Daijiworld.
-    - The two arrested men were not named; only their ages, 20 and 21, were reported.
-    - No charge sheet, court appearance or detention order was reported, and the case was at the investigation stage.
-    - 'The supervising officers are described differently: The Hindu names DCP (ANC) Pournima Chougule-Shringi, while the Free Press Journal names Inspector Sachin Patil as ACP (additional charge) of the ANC.'
-    - The accounts do not say where the consignment was to be delivered.
-    - The Marathi account calls the pair habitual offenders, but no earlier cases or convictions were reported.
-    - Lokmat Times also reported an earlier ANC seizure of 10 kg of charas near Bandra Terminus on 18 August 2026, a separate event not covered here.
+  - title: थर्टी फर्स्टच्या पार्श्वभूमीवर मोठी कारवाई, 12 कोटीचा चरस घेऊन आलेले दोघे ताब्यात; लोकमान्य टिळक टर्मिनस येथे अटक
+    url: https://www.saamana.com/12-crore-charas-seized-two-arrested-at-lokmanya-tilak-terminus/
+    publisher: Saamana
+  - title: Mumbai Police seize Charas worth Rs 12.20 Crore at Lokmanya Tilak Terminus, arrest two
+    url: https://thestateline.in/mumbai-police-seize-charas-worth-rs-12-20-crore-at-lokmanya-tilak-terminus-arrest-two/
+    publisher: The State Line
+    date: 2026-11-27
 ---
 
 The Worli unit of the Mumbai Crime Branch's Anti-Narcotics Cell arrested two men
 at Lokmanya Tilak Terminus in Kurla during an operation on the night of 24-25
-November 2026. [@1,6] The two arrested were aged 20 and 21, and police did not
+November 2026. [@1,6,7,8] The two arrested were aged 20 and 21, and police did not
 disclose their names. [@2] Officers carrying out surveillance across Mumbai
 spotted the pair moving suspiciously at the terminus and intercepted them. [@1,6]
-Police recovered 12.2 kg of charas, a cannabis resin, from the pair. [@3,6]
+Police recovered 12.2 kg of charas, a cannabis resin, from the pair. [@3,6,8]
 
 A case was registered on 25 November under Sections 8(c), 20(c) and 29 of the
 Narcotic Drugs and Psychotropic Substances Act, 1985. [@1] The case was linked
