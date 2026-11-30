@@ -43,31 +43,36 @@ sources:
     publisher: Metrópoles
     date: 2026-11-28
     language: pt
+  - title: Polícias Militar e Civil apreendem grande quantidade de drogas em ações no Sul de Minas
+    url: https://g1.globo.com/google/amp/mg/sul-de-minas/noticia/2026/11/28/policias-militar-e-civil-apreendem-grande-quantidade-de-drogas-em-acoes-no-sul-de-minas.ghtml
+    publisher: G1 Sul de Minas
+    date: 2026-11-28
+    language: pt
 open_questions:
   - The 10 kg figure comes from the headline; the body reports several kilos, pressed bars and many wrapped portions without a separate weighed total.
   - The names and ages of the two arrested men were not published.
   - No charge beyond the flagrante arrest and no court outcome beyond prison at the disposal of the courts was reported.
   - No street value for the seized maconha was published.
   - The account rests on a single outlet report of the Civil Police statement, with no independent second source found.
+  - The same G1 roundup also describes a separate Military Police seizure at a rural property in Alfenas, a different event left out of this report.
 ---
 
 Two men were arrested in flagrante on 27 November 2026 on suspicion of drug
-trafficking in Pocos de Caldas, in southern Minas Gerais. [@1] The Civil Police
+trafficking in Pocos de Caldas, in southern Minas Gerais. [@1,2] The Civil Police
 of Minas Gerais seized 10 kg of maconha in the operation. [@1] Officers seized
 the drugs in a house in the Sao Sebastiao neighbourhood, in the south zone of
 the city, described as a place for fractioning and preparing drugs for
-distribution. [@1]
+distribution. [@1,2]
 
 The search found pressed maconha bars, a large quantity of the drug already
-portioned and individually wrapped portions. [@1] Investigators also seized two
+portioned and individually wrapped portions. [@1,2] Investigators also seized two
 precision scales, four cutting instruments with drug residue, packaging
-material, a portable radio communicator and two mobile phones. [@1]
+material, a portable radio communicator and two mobile phones. [@1,2]
 
 The investigation began after information sharing between the intelligence
-agency of the 1st Regional Delegation and the anti-drugs delegation. [@1] Based
+agency of the 1st Regional Delegation and the anti-drugs delegation. [@1,2] Based
 on that work, officers identified the property and organised the operation. [@1]
-One of the men broke his own mobile phone during the approach. [@1] The two
+One of the men broke his own mobile phone during the approach. [@1,2] The two
 suspects were first taken to an emergency care unit and then to the police
-station. [@1] After the flagrante arrest, they were sent to prison, where they
-remain at the disposal of the courts. [@1]
-
+station. [@1,2] After the flagrante arrest, they were sent to prison, where they
+remain at the disposal of the courts. [@1,2]
