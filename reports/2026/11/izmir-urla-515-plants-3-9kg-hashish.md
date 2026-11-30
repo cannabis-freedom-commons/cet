@@ -58,17 +58,22 @@ sources:
     publisher: Haber365
     date: 2026-11-27
     language: tr
+  - title: 'Urla''da dron destekli uyuşturucu operasyonu: 515 kök kenevir ve kubar esrar ele geçirildi'
+    url: https://www.aliagamedya.com/urla-da-dron-destekli-uyusturucu-operasyonu-515-kok-kenevir-ve-kubar-esrar-ele-gecirildi/48956/
+    publisher: Aliağa Medya
+    date: 2026-11-27
+    language: tr
 ---
 
 One suspect was caught in the act and taken into custody during a
-drone-supported gendarmerie search for cannabis in Urla, in İzmir province. [@1,3]
+drone-supported gendarmerie search for cannabis in Urla, in İzmir province. [@1,3,4]
 The anti-narcotics branch of the İzmir Provincial Gendarmerie Command acted on
 information that cannabis was being grown at a spot in Zeytinler Mahallesi, a
-neighbourhood of the Urla district. [@1,3] The search was carried out on 26
+neighbourhood of the Urla district. [@1,3,4] The search was carried out on 26
 November, the day before the account of it was published. [@1]
 
 The officers seized 515 cannabis plants and 3,942 grams of kubar esrar, a
-pressed cannabis resin sold as hashish. [@1,3] The Anadolu Agency's account gave
+pressed cannabis resin sold as hashish. [@1,3,4] The Anadolu Agency's account gave
 the same totals: 515 plants and 3 kilograms 942 grams of resin. [@2] That agency
 described the site as rural land in Zeytinler Mahallesi where hemp was being
 grown. [@2]
