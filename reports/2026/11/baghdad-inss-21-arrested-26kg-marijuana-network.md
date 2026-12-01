@@ -40,6 +40,14 @@ sources:
     publisher: Mawazin News
     date: 2026-11-29
     language: ar
+  - title: International marijuana ring busted in Baghdad
+    url: https://en.hathalyoum.net/amp/309048
+    publisher: Hatha Alyoum
+    date: 2026-11-29
+  - title: International marijuana ring busted in Baghdad
+    url: https://shafaq.com/en/Security/International-marijuana-ring-busted-in-Baghdad
+    publisher: Shafaq News
+    date: 2026-11-29
 open_questions:
   - No separate date for the security operation was given; 29 November 2026 is the announcement and publication date used as the incident date.
   - No neighbourhood, warehouse address or other precise location in Baghdad was published.
@@ -50,11 +58,11 @@ open_questions:
 
 Iraq's National Security Service announced that it had arrested members of an
 international network trafficking marijuana in Baghdad. [@1] All 21 members of
-the network were arrested, including two foreigners. [@1]
+the network were arrested, including two foreigners. [@1,2]
 
-Officers seized 26 kilograms of marijuana. [@1] Officers also raided warehouses
+Officers seized 26 kilograms of marijuana. [@1,3] Officers also raided warehouses
 used by the network for storage. [@1] The service said it had followed the
-network's movements over six months through intelligence and field work. [@1] It
+network's movements over six months through intelligence and field work. [@1,3] It
 said its detachments uncovered the shipment route from disguised entry into the
 country to storage ahead of distribution inside the capital. [@1] The network
 hid the drug inside home furniture, moved it through land-transport companies
@@ -64,4 +72,3 @@ and stored it in warehouses for distribution to local dealers and promoters.
 The service said dismantling the network cut off one marijuana trading line in
 Baghdad. [@1] The accused and the seized material were referred to the competent
 judicial authorities for legal measures. [@1]
-
