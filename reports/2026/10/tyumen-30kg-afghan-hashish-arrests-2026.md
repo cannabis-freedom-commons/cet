@@ -65,6 +65,11 @@ sources:
     publisher: DKNews.kz
     date: 2026-10-16
     language: ru
+  - title: 'Узбекистан, Казахстан и Россия: раскрыта международная наркогруппировка'
+    url: https://zamon.uz/ru/2026/10/17/uzbekistan-kazahstan-i-rossiya-raskryta-mezhdunarodnaya-narkogruppirovka
+    publisher: Zamon.uz
+    date: 2026-10-17
+    language: ru
 open_questions:
     - The DKNews account gives no separate date for the detention and seizure; 16 October 2026 is the date of the KNB announcement and publication and is used as the incident date.
     - The two detained people were not named, their citizenship and specific roles were not reported, and no charges, custody ruling or court outcome beyond the pretrial investigation were reported.
@@ -91,17 +96,17 @@ media:
 Kazakhstan's Committee for National Security (KNB), the country's
 national-security agency, acted jointly with the special services of Russia and
 Uzbekistan to shut down an international narcotics-smuggling channel originating
-in Afghanistan. [@1,2,3,5] The channel used the so-called Northern route out of
-Afghanistan. [@1,2,4,5] The KNB did not disclose the consignment's full route, border-crossing points or transport method. [@5] Two people described as members of an international drug group
-were detained in Tyumen, Russia, as a result of the operation. [@1,2,4,5] Russian
+in Afghanistan. [@1,2,3,5,6] The channel used the so-called Northern route out of
+Afghanistan. [@1,2,4,5,6] The KNB did not disclose the consignment's full route, border-crossing points or transport method. [@5] Two people described as members of an international drug group
+were detained in Tyumen, Russia, as a result of the operation. [@1,2,4,5,6] Russian
 authorities opened a pretrial investigation into the case following the
-detentions and seizure. [@1,2,4,5]
+detentions and seizure. [@1,2,4,5,6]
 
 Officers searching the two detainees seized 30 kilograms of hashish described as
-Afghan hashish. [@1,2,4,5] The 30-kilogram weight refers only to the Afghan hashish
+Afghan hashish. [@1,2,4,5,6] The 30-kilogram weight refers only to the Afghan hashish
 taken from the detainees in Tyumen. [@1,2] The KNB estimated that the seized
 consignment could be worth about 300,000 United States dollars on the black
-market. [@1,2,4,5]
+market. [@1,2,4,5,6]
 
 The KNB said measures to counter international illicit drug trafficking are
 continuing. [@1,2,4,5] The operation is presented as joint work by the Kazakh, Russian
