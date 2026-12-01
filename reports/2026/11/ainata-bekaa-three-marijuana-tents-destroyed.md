@@ -52,26 +52,24 @@ sources:
     url: https://www.mtv.com.lb/en/news/1763067
     publisher: MTV Lebanon
     date: 2026-11-29
-open_questions:
-  - No plant count for the marijuana in the three tents was published, so no plants_destroyed figure is recorded.
-  - The about two kilograms of seeds are kept out of kg_seized, which records only the about 1.2 kg of marijuana.
-  - The grower is identified only by the initials R. H., birth year 1994 and Lebanese nationality, and no arrest, charge or court outcome was reported.
-  - No value was published for the seized marijuana or seeds.
-  - Both accounts relay the same Internal Security Forces statement, with no independent account found.
-  - It is unclear whether the optic seized with the hunting rifle was a scope or binoculars, with different wording used across reports of the same raid.
+  - title: قوى الأمن تضبط مزروعات ماريجوانا في عيناتا البقاعية
+    url: https://elsiyasa.com/article/438136
+    publisher: Elsiyasa
+    date: 2026-11-29
+    language: ar
 ---
 
 The Information Branch had received information that a wanted individual was
 cultivating marijuana inside plastic tents in the town of Ainata in the Bekaa.
 [@1,3,4] On 18 November 2026, a force from the branch raided the site and found
-three plastic tents containing marijuana plants. [@1,3,4] The tents were linked to
+three plastic tents containing marijuana plants. [@1,3,4,5] The tents were linked to
 R. H., born in 1994 and Lebanese, who was wanted and had gone into hiding. [@1,3,4]
 
 The force destroyed the crops and seized about 200 grams of ready-for-sale
 marijuana, about one kilogram of unprocessed marijuana and about two kilograms
-of its seeds, plus a hunting rifle and binoculars. [@1,3] The seized items were
+of its seeds, plus a hunting rifle and binoculars. [@1,3,5] The seized items were
 deposited with the competent authority on the judiciary's instruction while
-efforts continued to arrest the wanted man. [@2,3,4]
+efforts continued to arrest the wanted man. [@2,3,4,5]
 
 The operation was part of the Internal Security Forces' daily follow-up against
 drug cultivation and trafficking across Lebanese regions. [@1] The Internal
