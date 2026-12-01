@@ -128,6 +128,11 @@ sources:
     publisher: TV Record Europa
     date: 2026-11-06
     language: pt
+  - title: Cartéis de droga usam câmaras e drones para vigiar polícias em Portugal
+    url: https://www.plataformamedia.com/2026/11/10/carteis-de-droga-usam-camaras-e-drones-para-vigiar-policias-em-portugal/
+    publisher: Plataforma Media
+    date: 2026-11-10
+    language: pt
 open_questions:
     - The operation ran over several days; 6 November 2026 is the announcement date used as the incident date, while Jornal de Notícias places the ramming and arrests in the early hours of Thursday, between Zambujeira do Mar and São Teotónio.
     - The report text calls the intercepted craft a high-value vessel, but the police communiqué calls it an Embarcação de Alta Velocidade (high-speed vessel).
@@ -142,7 +147,7 @@ media:
 Four foreign nationals aged between 16 and 43 were detained at Porto das Barcas, São Teotónio, in the
 municipality of Odemira, suspected of trafficking more than a tonne of hashish by fast boat.
 [@1,3,4,5,7,9,11,12,13,14,15,16,17,18] One account gives their nationalities as Senegalese, Spanish and
-Moroccan. [@13] Officers seized about 1.1 tonnes of hashish pollen. [@1,3,4,5,7,9,10,12,13,14,16,17,18]
+Moroccan. [@13] Officers seized about 1.1 tonnes of hashish pollen. [@1,3,4,5,7,9,10,12,13,14,16,17,18,19]
 
 ## Operation Barcas
 
@@ -156,7 +161,7 @@ rammed the GNR car pursuing them in the early hours of Thursday, between Zambuje
 Teotónio. [@13]
 
 House searches found a car with false number plates, video-surveillance cameras placed to follow
-police movements, and communications equipment. [@1,3,7,8,15,16,17,18]
+police movements, and communications equipment. [@1,3,7,8,15,16,17,18] Preparations for the landings can start several days before the drugs arrive, with organisation members settling in the chosen localities. [@19] In some cases these collaborators can receive up to one thousand euros for a night of surveillance. [@19] These watchers are placed near roads, beach accesses and police facilities to report any movement considered suspicious. [@19] The networks continue to use local informants to track the movement of people and vehicles. [@19] Authorities have also seized signal inhibitors intended to block communications in an area. [@19] Drones are also used to observe the authorities and detect the presence of police forces or rival organisations interested in the loads. [@19] The groups also monitor entries and exits of GNR posts near the coast to anticipate police operations. [@19] The system allowed the network to follow movements on the ground and transmit instructions to the vessel carrying the drugs. [@19] In the Zambujeira do Mar case the cameras had data cards and transmitted images in real time to mobile phones used by organisation members. [@19] The cameras were installed in strategic places such as trees, walls and electricity poles to watch beach accesses and detect approaching vehicles or police officers. [@19] In the Zambujeira do Mar case the Judicial Police found six surveillance cameras. [@19]
 
 ## Court
 
