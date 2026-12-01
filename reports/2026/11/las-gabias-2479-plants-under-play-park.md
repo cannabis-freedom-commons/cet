@@ -132,6 +132,11 @@ media:
     media_url: https://d3fkdmlbzjtjd3.cloudfront.net/articulos/articulos-97006.jpg
     publisher: EscudoDigital
     caption: 'The sophisticated underground infrastructure for cultivating and processing marijuana found beneath the children''s play park. Photo: Guardia Civil'
+  - kind: video
+    url: https://amp.antena3.com/noticias/sociedad/detienen-cinco-hombres-que-cultivaban-marihuana-debajo-parque-infantil-granada_202611286b0b2c4b5cb1082f89b76a8e.html
+    media_url: https://dpvclip.antena3.com/assets17/2026/11/28/B4112458-2AEA-45B2-BEB6-80110417E6E2/video_480p_es.mp4
+    publisher: Antena 3 Noticias
+    caption: Video of the underground marijuana plantation found beneath the children's playground in Las Gabias.
 status: verified
 created_by_model: opencode-go/hy4-flash-free#high
 submission: 34caebd538fb906b9d472e4d37785847
@@ -442,14 +447,21 @@ sources:
     publisher: 24ur.com
     date: 2026-11-29
     language: sl
-open_questions:
-  - The 24ur account summarises the seized vehicles as two cars, a van and a trailer, while the report lists two cars, two vans, a caravan and a trailer.
+  - title: Criminal organisation dedicated to cannabis cultivation dismantled in Las Gabias
+    url: https://malagapress.com/en/malaga-capital/criminal-organisation-dedicated-to-cannabis-cultivation-dismantled-in-las-gabias
+    publisher: Málaga Press
+    date: 2026-11-25
+  - title: Detienen a cinco hombres que cultivaban marihuana debajo de un parque infantil en Granada
+    url: https://amp.antena3.com/noticias/sociedad/detienen-cinco-hombres-que-cultivaban-marihuana-debajo-parque-infantil-granada_202611286b0b2c4b5cb1082f89b76a8e.html
+    publisher: Antena 3 Noticias
+    date: 2026-11-28
+    language: es
 ---
 
 Guardia Civil officers arrested five people and kept three others under
-investigation. [@1,4,5,6,8,10,11,12,13,14,19,20,22,23,24,25,26,27,29,30,32,33,34,36,38,39,41,43,44,45,46,47,51,52,53,54,55,57,58,60,62,63,65] The find was in Las Gabias, near Granada, where officers
+investigation. [@1,4,5,6,8,10,11,12,13,14,19,20,22,23,24,25,26,27,29,30,32,33,34,36,38,39,41,43,44,45,46,47,51,52,53,54,55,57,58,60,62,63,65,66] The find was in Las Gabias, near Granada, where officers
 uncovered a sophisticated underground structure for growing and processing
-marijuana, concealed beneath a children's play park. [@1,5,6,8,10,14,16,19,20,21,22,23,24,25,26,27,28,30,31,32,33,35,39,42,43,44,46,49,50,53,54,55,58,59,61,62,63,64] The alleged head of
+marijuana, concealed beneath a children's play park. [@1,5,6,8,10,14,16,19,20,21,22,23,24,25,26,27,28,30,31,32,33,35,39,42,43,44,46,49,50,53,54,55,58,59,61,62,63,64,67] The alleged head of
 the organisation was remanded in custody. [@1,6,7,8,12,13,15,17,19,20,21,22,23,25,37,57] One of the five arrested people was already in prison, while the other four remained at the disposal of the judicial authorities. [@37] The operation was named
 Nazarí-Sabika 04. [@1,4,6,7,10,11,13,15,17,19,21,22,25,38,39,47,53,55,58,61] It was carried out on 17 November after more than a year
 of investigation and comprised 13 searches at properties in Granada city,
@@ -465,7 +477,7 @@ lighting, ventilation and climate control. [@1,4,6,8,10,11,12,13,14,15,19,20,22,
 as the largest and most sophisticated illegal growing bunker found to date in
 Granada province. [@1,6,7,8,10,12,13,14,15,18,19,20,22,23,25,46,55,65] Across the searches officers seized 2,479 marijuana
 plants from three plantations, two cars, two vans, a caravan, a trailer, a stun
-gun and 22,970 euros in banknotes. [@1,4,5,6,7,8,11,13,14,15,17,19,20,22,25,26,29,30,34,36,37,38,40,42,43,44,45,47,51,55,56,57,58,60,61,64] They also sealed a commercial grow shop
+gun and 22,970 euros in banknotes. [@1,4,5,6,7,8,11,13,14,15,17,19,20,22,25,26,29,30,34,36,37,38,40,42,43,44,45,47,51,55,56,57,58,60,61,64,67] They also sealed a commercial grow shop
 whose value investigators put at several million euros. [@1,6,7,8,11,13,14,15,19,22,25,30,45] A power tower
 supplied the plantation through an illegal grid connection whose load equalled
 the consumption of about 100 homes. [@1,6,7,8,10,13,15,20,22,25,26,27,28,30,32,33,36,40,44,45,46,51,52,54,60,61,63]
