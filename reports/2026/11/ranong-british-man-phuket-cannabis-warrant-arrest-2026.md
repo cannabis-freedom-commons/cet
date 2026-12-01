@@ -62,30 +62,32 @@ sources:
     url: https://thethaiger.com/hot-news/crime/british-man-phuket-cannabis-case-arrested-ranong
     publisher: Thaiger
     date: 2026-11-29
-open_questions:
-  - No figure was published for the amount of cannabis flower involved or for the shop or premises where it was sold.
-  - The accounts do not say when Phuket provincial court issued the warrant or when the alleged sales took place.
-  - The arrest is dated to 25 November 2026, the day Division 6 announced it; no separate date for the arrest itself is given.
-  - No court date, plea or detention decision was reported after he was handed to Phuket City police.
-  - All three accounts reproduce the same Division 6 statement, and Siam News and Mum Khao share a publisher.
-  - The exact spot where officers stopped him in Ranong is not stated.
+  - title: ตม.ระนอง รวบหนุ่มอังกฤษ หนีหมายจับภูเก็ต คดีค้าช่อดอกกัญชา - โอเวอร์สเตย์ คาท่าเรือ | สวพ.FM91 | LINE TODAY
+    url: https://today.line.me/th/v3/article/kE122YZ
+    publisher: สวพ.FM91
+    date: 2026-11-27
+    language: th
+  - title: British man wanted in Phuket cannabis case arrested in Ranong
+    url: https://www.rawai.com/british-man-wanted-in-phuket-cannabis-case-arrested-in-ranong/
+    publisher: Rawai
+    date: 2026-11-29
 ---
 
 Ranong immigration police arrested a 24-year-old British man on a warrant from
-Phuket provincial court. [@1,4] Officers stopped him as he headed for the Grand
+Phuket provincial court. [@1,4,5] Officers stopped him as he headed for the Grand
 Andaman company pier, where they believed he meant to leave Thailand. [@3] The
 operation followed a tip that the man wanted in Phuket was hiding in Ranong and
 planned to cross by natural routes or a border pier. [@1]
 
 A biometric check flagged him on the immigration bureau's watchlist and as a
-person named in the Phuket court warrant. [@1,4] The warrant accuses him of
+person named in the Phuket court warrant. [@1,4,6] The warrant accuses him of
 selling a controlled herb, cannabis flower, by keeping it for sale for
-commercial purposes without permission. [@1,4] It also accuses him of running a
+commercial purposes without permission. [@1,4,6] It also accuses him of running a
 business reserved for Thais without permission, trading in local agricultural
 products. [@1]
 
 He last entered Thailand at the Khuan Don immigration checkpoint in Satun
 province on 7 October 2026 on a 30-day visa exemption valid until 5 November
-2026. [@1,4] Phuket City police confirmed he was the wanted man, and the Ranong
+2026. [@1,4,6] Phuket City police confirmed he was the wanted man, and the Ranong
 officers informed him of the charges and handed him to Phuket City police
-investigators. [@2]
+investigators. [@2,6]
