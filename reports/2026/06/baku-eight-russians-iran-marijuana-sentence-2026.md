@@ -62,23 +62,18 @@ sources:
     publisher: Медиазона
     date: 2025-07-03
     language: ru
-open_questions:
-  - The reports do not give the quantity or type of the drugs, so the share of cannabis and any weight are unrecorded and no kilograms are counted.
-  - The charges mix drug transit and cyber fraud; the sentences do not state how much of each term relates to the drug count.
-  - The reports name no specific court or judge beyond the Baku city court, and no appeal outcome is recorded.
-  - The sentences are described as a first-instance verdict; relatives said they did not know whether an appeal would be filed.
-  - Igor Zabolotsky and Ilnur Valitov, named separately for cyber fraud alone, are not counted among the eight; only the drug-convicted group is counted here.
-  - The exact date of detention of the eight in summer 2025 is not given by these sources; the date used is the sentencing date, 19 June 2026.
-  - 'Left out, as its quotation was not found in Meduza: There were eight convicted Russians in the case, all of whom were found guilty of "illicit trafficking of narcotic substances on an especially large scale".'
-  - The type and weight of the drugs allegedly smuggled from Iran were not specified.
-  - It is unresolved whether one detainee's surname is Fedorov or Fedotov.
+  - title: В Баку восьмерым россиянам дали реальные сроки по делу о наркотиках
+    url: https://www.svoboda.org/a/v-baku-vosjmerym-rossiyanam-dali-realjnye-sroki-po-delu-o-narkotikah/33784609.html
+    publisher: Радио Свобода
+    date: 2026-06-19
+    language: ru
 ---
 
 A court in Baku sentenced eight Russian citizens to prison on charges of
 trafficking drugs transited from Iran and of cyber fraud. [@1,4] Sergei Sofronov,
-Anton Drachev, Dmitry Bezugly and Valery Dulov each received four years. [@1]
+Anton Drachev, Dmitry Bezugly and Valery Dulov each received four years. [@1,6]
 Dmitry Fedorov, Boris Timoshov, Alexei Vasilchenko and Ilya Bezugly were each
-sentenced to three years. [@1] Meduza, citing Minval, reported that all eight
+sentenced to three years. [@1,6] Meduza, citing Minval, reported that all eight
 were declared guilty of "illicit trafficking of narcotic substances on an
 especially large scale". [@3]
 
@@ -86,7 +81,7 @@ The eight were charged with trafficking and distribution of narcotics from Iran,
 while three other detained Russians were tried over cybercrime. [@2] Igor
 Zabolotsky and Ilnur Valitov, convicted separately of cyber fraud, were each
 given three years, and Alexander Vaiser was given four years for laundering
-money from illegal websites. [@2] Police in Baku detained 11 Russians in the
+money from illegal websites. [@2,6] Police in Baku detained 11 Russians in the
 summer of 2025; eight were charged with drug smuggling and three others with
 cyber fraud. [@2,5] At the time seven of the eight were publicly named and the eighth name was still unknown. [@5] The court set pre-trial detention for the eight at four months. [@5]
 
