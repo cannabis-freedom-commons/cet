@@ -49,15 +49,26 @@ sources:
     url: https://www.aps.dz/en/algeria/national-news/mx21nt05-army-foils-attempts-to-smuggle-over-2-million-psychotropic-tablets-nearly-300-kg-of-cannabis-in-4th-military-region
     publisher: Algérie Presse Service
     date: 2026-11-29
+  - title: الجزائر.. الجيش يعلن تفكيك شبكتين إجراميتين
+    url: https://asharq.com/reports/204691/%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D9%8A%D8%B9%D9%84%D9%86-%D8%AA%D9%81%D9%83%D9%8A%D9%83-%D8%B4%D8%A8%D9%83%D8%AA%D9%8A%D9%86-%D8%A5%D8%AC%D8%B1%D8%A7%D9%85%D9%8A%D8%AA%D9%8A%D9%86/
+    publisher: Asharq News
+    date: 2026-11-29
+    language: ar
 open_questions:
   - No arrest or charge was reported for the Ghardaïa cannabis seizure itself; the two reported arrests belong to the separate In Amenas psychotropic-tablet interception.
   - The 2,085,000 pregabalin tablets and the seized firearms, ammunition and communications equipment are excluded from the cannabis figures under the tracker's substance scope.
   - No court outcome, detention measure or identification of the utility vehicle's occupants was reported.
   - Both detailed accounts reproduce the defence ministry statement and are not independent investigations of the seizure.
+media:
+  - kind: photo
+    url: https://asharq.com/reports/204691/%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D9%8A%D8%B9%D9%84%D9%86-%D8%AA%D9%81%D9%83%D9%8A%D9%83-%D8%B4%D8%A8%D9%83%D8%AA%D9%8A%D9%86-%D8%A5%D8%AC%D8%B1%D8%A7%D9%85%D9%8A%D8%AA%D9%8A%D9%86/
+    media_url: https://assets-news.asharq.com/images/articles/864x648/4-3/Rwy16oNimz_1795967583.webp
+    publisher: Asharq News
+    caption: 'Part of the seized drugs in Algeria after the 4th Military Region operations. Photo: www.facebook/mdn.gov.dz/ via Asharq News'
 ---
 
 Combined army detachments dismantled two criminal networks during separate
-operations in the 4th Military Region on 28 November 2026. [@1] A second account
+operations in the 4th Military Region on 28 November 2026. [@1,4] A second account
 dates both operations to 28 November 2026 in different areas of the 4th Military
 Region. [@2] Northeast of In Amenas, troops arrested two armed smugglers and
 intercepted two all-terrain vehicles carrying 2,085,000 pregabalin tablets, with
@@ -66,7 +77,7 @@ seized. [@1]
 
 In the Ghardaïa military sector, a combined army and customs detachment seized a
 utility vehicle loaded with two quintals and 98 kilograms of treated kif, about
-298 kilograms. [@1] The second account likewise reports that the Ghardaïa
+298 kilograms. [@1,4] The second account likewise reports that the Ghardaïa
 detachment seized a utility vehicle transporting 298 kilograms of treated kif.
 [@2]
 
@@ -74,4 +85,3 @@ The defence ministry said the Saturday operations thwarted attempts to introduce
 the tablets and nearly 300 kilograms of cannabis into the country. [@3] The
 ministry presented the seizures as proof of army vigilance and determination to
 stop criminals flooding the country with drugs. [@1]
-
