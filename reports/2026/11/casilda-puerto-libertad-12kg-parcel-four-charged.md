@@ -57,6 +57,11 @@ media:
     media_url: https://flex-assets.tadevel-cdn.com/6b007895fde8ae76f890857c/720.jpeg
     publisher: Primera Página
     caption: 'The marijuana parcels intercepted in the Casilda operation. Photo: Ministerio Público Fiscal / Red Boing'
+  - kind: photo
+    url: https://elciudadanoweb.com/cuatro-personas-imputadas-por-el-envio-de-marihuana-por-encomiendas-entre-misiones-y-santa-fe/amp/
+    media_url: https://elciudadanoweb.com/wp-content/uploads/2026/11/encomienda_composicion.webp
+    publisher: El Ciudadano
+    caption: Seized drugs from the Casilda parcel case, published as 'Droga incautada'.
 status: verified
 created_by_model: swancloud/deepseek-v4.1-flash#max
 submission: 177560ae2a2661b2e9b1e4b5b12818f9
@@ -107,15 +112,20 @@ sources:
     publisher: Sol Play 91.5
     date: 2026-11-26
     language: es
+  - title: Cuatro personas imputadas por el envío de marihuana por encomiendas entre Misiones y Santa Fe
+    url: https://elciudadanoweb.com/cuatro-personas-imputadas-por-el-envio-de-marihuana-por-encomiendas-entre-misiones-y-santa-fe/amp/
+    publisher: El Ciudadano
+    date: 2026-11-28
+    language: es
 open_questions:
     - Three men collected the parcels in Casilda but the accounts name only two of them among the four people detained, and do not say what happened to the third.
 ---
 
 Four men were charged on Thursday 19 November 2026 in Rosario's federal courts
 over two parcels of marijuana sent from Puerto Libertad, Misiones, to the Correo
-Argentino branch in Casilda, Santa Fe. [@1,5,9] Judge of Garantías Eduardo Rodrígues
+Argentino branch in Casilda, Santa Fe. [@1,5,9,10] Judge of Garantías Eduardo Rodrígues
 Da Cruz ordered 90 days of preventive detention for the two Paraguayan nationals
-and house arrest with restrictions for the other two. [@1,5,6,7,8,9] In Puerto Libertad
+and house arrest with restrictions for the other two. [@1,5,6,7,8,9,10] In Puerto Libertad
 officers arrested a 22-year-old Argentine and a 31-year-old Paraguayan who had
 returned to the parcel dispatch point with another package. [@2,6,7,8,9] In Casilda they
 arrested a 25-year-old Paraguayan and a 54-year-old Argentine at the housing
@@ -123,15 +133,15 @@ complex where the parcels were taken. [@2,6]
 
 On 16 November 2026 Prefectura Naval officers opened the parcels at the Casilda
 post office with judicial authorisation and found 12.140 kg of marijuana that
-tested positive in a narcotest. [@1,5,6,7,8,9] The drug was replaced with inert material
-and the parcels were tracked as part of a controlled delivery. [@1,6,7,8,9] In the
+tested positive in a narcotest. [@1,5,6,7,8,9,10] The drug was replaced with inert material
+and the parcels were tracked as part of a controlled delivery. [@1,6,7,8,9,10] In the
 afternoon three men collected the parcels in Casilda and drove them to a housing
-complex, where officers searched two homes. [@1,6,9] One of the intercepted parcels was seized inside one of the two searched homes. [@6] Officers seized 278,000 pesos
+complex, where officers searched two homes. [@1,6,9,10] One of the intercepted parcels was seized inside one of the two searched homes. [@6] Officers seized 278,000 pesos
 in cash, a precision scale, a vacuum sealing machine and five phones in one
 home, and three marijuana seedlings and a phone in the other. [@1,5,6,7,8,9]
 
 The federal prosecutor's office charged the four with transporting narcotics,
-aggravated by the involvement of three or more people. [@4,6,7,9] The case is handled
+aggravated by the involvement of three or more people. [@4,6,7,9,10] The case is handled
 by the decentralised federal prosecutor's office in San Lorenzo, with federal
 prosecutor Claudio Kishimoto. [@1,8,9] The parcels were addressed to a resident of
 Casilda. [@3,9]
