@@ -56,12 +56,18 @@ sources:
     publisher: Harian Metro
     date: 2026-11-29
     language: ms
+  - title: 4 held in RM9,600 ganja raid in Kedah
+    url: https://www.nst.com.my/amp/news/nation/2026/11/1588569/4-held-rm9600-ganja-raid-kedah
+    publisher: New Straits Times
+    date: 2026-11-29
 media:
   - kind: photo
     url: https://www.hmetro.com.my/mutakhir/2026/11/1442388/empat-lelaki-disyaki-anggota-geng-tok-wan-ditahan-kegiatan-pengedaran-ganja
     media_url: https://assets.hmetro.com.my/images/articles/hm4455daddd_1795946449.jpg
     publisher: Harian Metro
     caption: 'Kubang Pasu police chief Mohd Radzi Abdul Rahim (centre) displays the seized drugs at the Kubang Pasu district police headquarters. Photo: Wan Nabil Nasir'
+open_questions:
+  - Published accounts differ on the weight of the main compressed-cannabis packets, giving 3.1kg or 3.119kg for a total seizure of 3.160kg or about 3.179kg at the same RM9,600 value.
 ---
 
 Police detained four men aged 43, 51, 61 and 67 in a raid on a house on Jalan
@@ -70,22 +76,22 @@ at about 9.50 pm by officers of the Kubang Pasu District Police Narcotics Crime
 Investigation Division acting on intelligence information. [@1] All four men,
 described as members of a group known as Geng Tok Wan, tested positive for
 tetrahydrocannabinol in urine screening. [@1] The four suspects were described
-as unemployed, traders and a lorry driver. [@1] Two of the men had previous drug-related offences, and all suspects tested positive for drugs in initial urine screening. [@2] Police believe the 61-year-old
+as unemployed, traders and a lorry driver. [@1,4] Two of the men had previous drug-related offences, and all suspects tested positive for drugs in initial urine screening. [@2] Police believe the 61-year-old
 suspect is the group's leader because he tried to flee with the drug package
-during the raid. [@1] The 61-year-old carried a red-and-black plastic packet labelled tomato spicy flavoured cracker when he tried to flee. [@2]
+during the raid. [@1,4] The 61-year-old carried a red-and-black plastic packet labelled tomato spicy flavoured cracker when he tried to flee. [@2]
 
 One man in the living room tried to flee toward the back of the house when
-police identified themselves before being caught. [@1] He was carrying a
+police identified themselves before being caught. [@1,4] He was carrying a
 black-red plastic package containing three taped plastic packages of compressed
 plant material suspected to be cannabis weighing 3.119 kg. [@1,2,3] In the same raid
 officers also found cannabis flower weighing 8.58 grams and another package of
-compressed suspected cannabis weighing 51.45 grams. [@1,2] Police put the total
+compressed suspected cannabis weighing 51.45 grams. [@1,2,4] Police put the total
 seizure at about 3.179 kg with an estimated value of RM9,600. [@1,3] Police said the seized drugs could have supplied about 3,000 drug users. [@2] Two other
 drug packages were found in the living room where the three other suspects had
-gathered, believed to be smoking and packing drugs. [@1]
+gathered, believed to be smoking and packing drugs. [@1,4]
 
 Preliminary intelligence indicated the supply came from a local dealer and was
-aimed at the market around Kubang Pasu. [@1] Police said the group's supply was aimed at markets in Kubang Pasu and Alor Setar. [@2] The case is investigated under
+aimed at the market around Kubang Pasu. [@1,4] Police said the group's supply was aimed at markets in Kubang Pasu and Alor Setar. [@2] The case is investigated under
 Section 39B of the Dangerous Drugs Act 1952 while police trace the suspected
 supplier to complete the investigation. [@1,2] Police said cannabis flower has a
 higher market price than compressed cannabis, estimated at RM35,000 per kilogram
