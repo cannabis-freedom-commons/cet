@@ -60,6 +60,11 @@ sources:
     publisher: Algeria Press Service
     date: 2026-11-29
     language: ar
+  - title: 'إسبانيا: مواجهات مسلحة بين شبكات تهريب الحشيش المغربي'
+    url: https://www.dz54.dz/%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA-%D9%85%D8%B3%D9%84%D8%AD%D8%A9-%D8%A8%D9%8A%D9%86-%D8%B4%D8%A8%D9%83%D8%A7%D8%AA-%D8%AA%D9%87%D8%B1%D9%8A%D8%A8/
+    publisher: DZ54
+    date: 2026-11-29
+    language: ar
 open_questions:
   - 26 November 2026 is inferred as the Thursday before the 27 November publications; no source states the calendar date.
   - An early 28 November account reported six arrests and said some suspects escaped, while later accounts report eight arrests; this report uses the later eight.
@@ -68,22 +73,23 @@ open_questions:
   - The claim that the group had stolen more than 2,000 kilos from a Ceuta clan in a 'vuelco' is the police investigation hypothesis, not a separate confirmed seizure.
   - No value estimate for the hashish was published.
   - Whether all eight detainees took part in the shooting is not known; the investigation is under judicial secrecy.
+  - The DZ54 article also describes a separate late-October Interior Ministry operation with 86 arrests and over ten tonnes of hashish, which is a different event left out of this report.
 ---
 
 Spain's National Police arrested eight people in an anti-drug operation in Nerja
-on Thursday 26 November 2026. [@1,4] A National Police officer was wounded in the
+on Thursday 26 November 2026. [@1,4,5] A National Police officer was wounded in the
 shooting and underwent emergency surgery, evolving favourably after being hit in
-the leg by bullet fragments. [@1] The wounded officer belonged to the Drug and
+the leg by bullet fragments. [@1,5] The wounded officer belonged to the Drug and
 Organised Crime Unit and was hospitalised with no vital risk. [@3] Police unions
 Jupol, UFP, SUP and CEP condemned the shooting and demanded recognition of
 policing as a risk profession. [@1]
 
-Officers seized about 1,500 kilos of hashish in the operation. [@2,4] Officers
+Officers seized about 1,500 kilos of hashish in the operation. [@2,4,5] Officers
 also recovered four firearms during the operation. [@2] Two vehicles with
 duplicated number plates linked to reported thefts arrived at the watched
 storerooms on Thursday evening. [@1] The hashish had allegedly been stolen by
 the watched Vélez-Málaga group from another Ceuta drug clan in a 'vuelco'
-involving more than 2,000 kilos. [@1]
+involving more than 2,000 kilos. [@1,5]
 
 The UDYCO drug unit had been watching the criminal organisation in Vélez-Málaga
 in the Axarquía district. [@1] The stolen drugs were hidden in storerooms near a
