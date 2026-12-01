@@ -61,6 +61,11 @@ media:
     media_url: https://thevoicebw.com/wp-content/uploads/2022/10/Thapelo-Skhosana.png
     publisher: The Voice (Botswana)
     caption: 'Thapelo Skhosana in the photo captioned LOCKED UP: Thapelo Skhosana, published with the report on his sentence. Photo: The Voice (Botswana)'
+  - kind: photo
+    url: https://thevoicebw.com/woolworths-trucker-caught-with-suspected-dagga/
+    media_url: https://thevoicebw.com/wp-content/uploads/2022/02/Seized.jpg
+    publisher: The Voice (Botswana)
+    caption: The confiscated truck seized with the suspected dagga at Makalamabedi.
 status: verified
 created_by_model: swancloud/muse-spark-1.3-contributor#xhigh
 submission: 98f5185cde7d4084fd7dae54372ec32d
@@ -78,6 +83,10 @@ sources:
     url: https://www.pressreader.com/botswana/the-voice-botswana/20220930/282200834799432
     publisher: The Voice (Botswana) / PressReader
     date: 2022-09-30
+  - title: Woolworths trucker caught with suspected dagga
+    url: https://thevoicebw.com/woolworths-trucker-caught-with-suspected-dagga/
+    publisher: The Voice (Botswana)
+    date: 2022-02-07
 open_questions:
   - The Voice gives the sentence as 10 years with an optional P20 000 fine in place of five years, while The Ngami Times of 26 September reported five years in prison plus a P20 000 fine payable within two days, failing which another five years would be added; the report uses The Voice's account.
   - The exact sentencing date is not stated; The Ngami Times is dated 26 September 2022 and The Voice's print edition 30 September 2022, while the Voice online page carries a last-updated date of 7 October 2022.
@@ -86,15 +95,17 @@ open_questions:
   - No appeal or later change to the sentence was reported.
   - The Voice online page shows a portrait of Skhosana and a photograph captioned as the dagga load, but the image address for the second could not be recovered, so only the portrait is linked.
   - The earlier pre-trial report of July 2022 on PressReader could not be opened because of the paywall.
+  - The early report describes three packages or seal wrappings of suspected dagga, while the sentenced report records five packages confirmed as 29.4 kilograms; the report keeps the later confirmed figure.
+  - The early account calls the substance suspected dagga and reports no weight or laboratory confirmation at the arrest stage.
 ---
 
 Maun Magistrates Court sentenced 29-year-old South African truck driver Thapelo
-Skhosana to 10 years in jail for trafficking marijuana into Botswana. [@1]
+Skhosana to 10 years in jail for trafficking marijuana into Botswana. [@1,4]
 Skhosana was convicted of trafficking in narcotic drugs after police stopped his
 truck at Makalamabedi veterinary gate and police checkpoint on the outskirts of
-Maun in January 2022. [@1] Officers searching his Woolworths truck found five
+Maun in January 2022. [@1,4] Officers searching his Woolworths truck found five
 packages of a green substance that was later confirmed to be 29.4 kilograms of
-dagga. [@2] The Ngami Times reported on 26 September 2022 that Chief Magistrate
+dagga. [@2,4] The accused was arrested while the suspected drugs, together with the truck, were seized by the police as exhibits. [@4] The Ngami Times reported on 26 September 2022 that Chief Magistrate
 Thebeetsile Mulalu had sentenced Skhosana to five years in prison and a P20 000
 fine, payable within two days, with a further five years to be added if he did
 not pay. [@2]
@@ -116,4 +127,3 @@ protected the identity of the dealer. [@2] The Voice ran the story in its print
 edition of 30 September 2022 under the headline A decade away for dagga, and its
 subheading said the trucker paid a high price for failing to pay the P20,000
 fine. [@3]
-
