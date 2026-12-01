@@ -480,6 +480,10 @@ sources:
     publisher: Jornal da Chapada
     date: 2026-11-30
     language: pt
+  - title: Spain cannabis investigation uncovers underground bunker disguised as a children's playground
+    url: https://euroweeklynews.oacloud.es/spain-news/spain-cannabis-investigation-uncovers-underground-bunker-disguised-as-a-childrens-playground.html
+    publisher: Euro Weekly News
+    date: 2026-11-26
 ---
 
 Guardia Civil officers arrested five people and kept three others under
@@ -494,7 +498,7 @@ searches to 17 November and lists the same five municipalities. [@3]
 
 The entrance was camouflaged under artificial turf with a swing, a playhouse and
 a small mat, while the rest of the ground was covered with decorative white
-stone. [@1,6,7,8,10,11,13,15,19,21,22,23,25,30,31,32,38,39,49,53,57,59,63,69] Beneath the turf a hydraulic folding gate opened onto a ramp
+stone. [@1,6,7,8,10,11,13,15,19,21,22,23,25,30,31,32,38,39,49,53,57,59,63,69,73] Beneath the turf a hydraulic folding gate opened onto a ramp
 allowing vehicles into a bunker of about 180 square metres and five metres high.
 [@1,6,8,10,12,13,14,16,19,21,22,23,25,27,30,32,33,34,38,42,45,48,49,51,53,54,59,60,61,63,65] The gate also had a small square hatch for manually operating its opening mechanism. [@47,65] Two rooms inside held 1,954 cannabis plants and were equipped with
 lighting, ventilation and climate control. [@1,4,6,8,10,11,12,13,14,15,19,20,22,25,26,27,28,29,32,34,36,39,45,46,51,52,53,54,55,57,60,61,62,68,70] The Guardia Civil described it
