@@ -52,25 +52,30 @@ sources:
     publisher: Diario Tiempo de Honduras
     date: 2026-11-28
     language: es
+  - title: 'Honduras: decomisan 81 paquetes de marihuana, 10 kilos de cocaína y un fusil AK-47 en tres operativos'
+    url: https://www.infobae.com/honduras/2026/11/29/honduras-decomisan-81-paquetes-de-marihuana-10-kilos-de-cocaina-y-un-fusil-ak-47-en-tres-operativos/
+    publisher: Infobae
+    date: 2026-11-29
+    language: es
 open_questions:
-  - No separate date for the operation was given; 28 November 2026 is the article's publication date and is used as the incident date.
-  - 81 pounds is converted to about 36.74 kg; the original pounds are kept in the text.
-  - All of the cannabis was described as suspected, supuesta or presunta, with no laboratory confirmation reported.
-  - No identity, age, charge or court was reported for the detained driver.
-  - No court outcome was reported; the case is at the investigation stage.
-  - The account rests on a single outlet's report of a military operation, with no independent corroboration found.
-  - A Puerto Cortes seizure of 11 suspected marijuana packages linked from the same article is a separate event left out here.
+    - No separate date for the operation was given; 28 November 2026 is the earlier publication date and is used as the incident date, while the later 29 November account says the operations occurred on Saturday.
+    - The earlier account reports 81 pounds (about 36.74 kg) while the later account reports 81 packages without a weight, so the recorded weight is unchanged.
+    - All of the cannabis was described as suspected, supuesta or presunta, with no laboratory confirmation reported.
+    - No identity was reported for the detained adult(s), and accounts differ on whether one driver or two people including a minor were detained.
+    - No court outcome was reported; the case is at the investigation stage.
+    - A Puerto Cortes seizure of 11 suspected marijuana packages linked from the earlier article is a separate event left out here.
+    - The El Triunfo suspected cocaine find and the Tegucigalpa AK-47 seizure in the same roundup are separate non-cannabis events left out here.
 ---
 
 Honduras's Armed Forces seized 81 pounds of suspected marijuana in Siguatepeque,
 Comayagua, during a surveillance operation carried out by the Military Police of
-Public Order. [@1] Personnel from the First Military Police battalion and the
+Public Order. [@1,2] Personnel from the First Military Police battalion and the
 First Military Police Control Protection battalion took part in the operation.
 [@1] Soldiers inspected a pick-up truck as part of security actions, using a
-canine team trained to detect illegal substances. [@1] During the search, the
+canine team trained to detect illegal substances. [@1] The Siguatepeque pick-up was located on highway CA-5 through videovigilancia in coordination with the 911 emergency system. [@2] During the search, the
 dog Dayla gave a positive alert, and the report describes her as trained to
 detect narcotics and cash. [@1] Officers then found 81 pounds of suspected
-marijuana, about 36.74 kg, inside the vehicle and secured it. [@1] The person
+marijuana, about 36.74 kg, inside the vehicle and secured it. [@1,2] The person
 detained was the driver of the pick-up. [@1] The operation ended with the
 detention of one citizen, who officers will place at the disposal of the
 competent authorities. [@1]
@@ -81,4 +86,3 @@ suspected drug. [@1] The Armed Forces said canine teams help officers inspect
 vehicles and support security operations against drug trafficking. [@1] The
 authorities said the competent bodies will continue investigations and determine
 the circumstances and possible responsibilities under the law. [@1]
-
