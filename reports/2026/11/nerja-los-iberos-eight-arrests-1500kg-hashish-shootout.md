@@ -55,6 +55,11 @@ sources:
     url: https://crimesite.com/en/es/tiroteo-en-nerja-agente-herido-y-ocho-detenidos-en-operacion-antidroga-56195944
     publisher: Crimesite International
     date: 2026-11-29
+  - title: صراعات شبكات القنب المغربي تنتهي بإصابة شرطي
+    url: https://www.aps.dz/monde/monde/mx1rj79h-%D8%B5%D8%B1%D8%A7%D8%B9%D8%A7%D8%AA-%D8%B4%D8%A8%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D9%86%D8%A8-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-%D8%AA%D9%86%D8%AA%D9%87%D9%8A-%D8%A8%D8%A7%D9%95%D8%B5%D8%A7%D8%A8%D8%A9-%D8%B4%D8%B1%D8%B7%D9%8A
+    publisher: Algeria Press Service
+    date: 2026-11-29
+    language: ar
 open_questions:
   - 26 November 2026 is inferred as the Thursday before the 27 November publications; no source states the calendar date.
   - An early 28 November account reported six arrests and said some suspects escaped, while later accounts report eight arrests; this report uses the later eight.
@@ -66,14 +71,14 @@ open_questions:
 ---
 
 Spain's National Police arrested eight people in an anti-drug operation in Nerja
-on Thursday 26 November 2026. [@1] A National Police officer was wounded in the
+on Thursday 26 November 2026. [@1,4] A National Police officer was wounded in the
 shooting and underwent emergency surgery, evolving favourably after being hit in
 the leg by bullet fragments. [@1] The wounded officer belonged to the Drug and
 Organised Crime Unit and was hospitalised with no vital risk. [@3] Police unions
 Jupol, UFP, SUP and CEP condemned the shooting and demanded recognition of
 policing as a risk profession. [@1]
 
-Officers seized about 1,500 kilos of hashish in the operation. [@2] Officers
+Officers seized about 1,500 kilos of hashish in the operation. [@2,4] Officers
 also recovered four firearms during the operation. [@2] Two vehicles with
 duplicated number plates linked to reported thefts arrived at the watched
 storerooms on Thursday evening. [@1] The hashish had allegedly been stolen by
@@ -87,7 +92,6 @@ The loaded vehicles were heading to the hamlet of Los Íberos when police
 signalled them to stop in an isolated spot inside Nerja municipality, but they
 did not stop. [@1] Because it was Guardia Civil territory, officers alerted the
 Guardia Civil and the Nerja Local Police. [@1] During the pursuit the suspects
-opened fire on the pursuing officers, wounding one national police officer. [@1]
+opened fire on the pursuing officers, wounding one national police officer. [@1,4]
 The investigation remains open under judicial secrecy, with details about the
 shooter and the detainees' roles withheld. [@3]
-
