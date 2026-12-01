@@ -62,6 +62,11 @@ sources:
     publisher: Facundo Quiroga
     date: 2026-11-28
     language: es
+  - title: Incautación de marihuana en encomiendas
+    url: https://www.examedia.com.ar/portada/post/88322571
+    publisher: Examedia
+    date: 2026-11-28
+    language: es
 media:
   - kind: photo
     url: https://www.elonce.com/policiales/incautaron-mas-de-50-kilos-de-marihuana-y-detuvieron-a-tres-personas.htm
@@ -71,16 +76,16 @@ media:
 ---
 
 Two men were detained when they arrived at the Resistencia branch of the parcel
-company to collect the drug parcels. [@1,2,3,4] Officers then carried out simultaneous
+company to collect the drug parcels. [@1,2,3,4,5] Officers then carried out simultaneous
 raids on the sender's and recipient's homes in Formosa city and Resistencia,
 Chaco. [@1,2,4] Officers detained a third man allegedly involved in the manoeuvre
 during those raids. [@1,3,4]
 
 Officers checking the cargo with a detector-dog team found packages with plant
 material in two parcels, and a primary field test was positive for cannabis
-sativa marijuana. [@1] The haul weighed 50 kilos 235 grams. [@1,2,3,4] The parcels had
+sativa marijuana. [@1] The haul weighed 50 kilos 235 grams. [@1,2,3,4,5] The parcels had
 been sent from Formosa capital for delivery in Resistencia, Chaco. [@1,2,3,4] Officers
-also seized a vehicle, telephone devices and other items of interest. [@1,2,4]
+also seized a vehicle, telephone devices and other items of interest. [@1,2,4,5]
 
 In the early hours of 21 November, Tatane Section officers of Reinforced
 Squadron 15 Bajo Paraguay stopped a private parcel transport for inspection on
