@@ -63,6 +63,11 @@ sources:
     publisher: Daryo
     date: 2026-09-25
     language: ru
+  - title: Под Ташкентом нашли и изъяли почти 95 кг гашиша
+    url: https://repost.uz/nakrili-krupniy-taynik-v-pole
+    publisher: Repost.uz
+    date: 2026-09-25
+    language: ru
 media:
   - kind: photo
     url: https://www.gazeta.uz/oz/2026/09/25/drugs/
@@ -74,21 +79,14 @@ media:
     media_url: https://www.gazeta.uz/media/img/2026/09/jcj9avcfgqoj5fl0HmM17903354874899_b.webp
     publisher: Gazeta
     caption: Sacks holding wrapped hashish packages seized in Qibray
-open_questions:
-  - The English account reprints the Gazeta report rather than reporting independently.
-  - The weight is given only as nearly 95 kg and the exact interception date within the eight-day watch is not stated; 25 September is the publication date.
-  - The detained people were not named and no court outcome is reported.
-  - The UzDaily account attributes the Customs Committee statement to Gazeta rather than reporting it independently.
-  - UzDaily describes the stakeout as more than a week while the report uses eight days from Gazeta; no separate interception date is given.
-  - It is not established whether the Daryo photographs credited to the Customs Committee of Uzbekistan show different views from the Gazeta handout already in the report.
 ---
 
 Officers of the Customs Committee's anti-smuggling department, working with State Security Service officers, found nearly 95 kg of hashish in Qibray district of Tashkent region, committee press secretary Husan Tangriyev told Gazeta. [@1,2,3,4]
 
-Four farm sacks hidden among trees in a field held 109 packages of hashish. [@1,2,3,4,5] Officers kept the area under surveillance for several days to identify anyone coming to collect the drugs. [@1,4]
+Four farm sacks hidden among trees in a field held 109 packages of hashish. [@1,2,3,4,5,6] Officers kept the area under surveillance for several days to identify anyone coming to collect the drugs. [@1,4,6]
 
-Eight days later, two people who arrived to collect the narcotics were identified and detained. [@1,2,4,5] During the investigation, the person who had ordered the drugs hidden there and later collected was also identified and detained; he had previously faced a criminal case opened by the Customs Committee over petrol smuggling. [@1,4,5]
+Eight days later, two people who arrived to collect the narcotics were identified and detained. [@1,2,4,5,6] During the investigation, the person who had ordered the drugs hidden there and later collected was also identified and detained; he had previously faced a criminal case opened by the Customs Committee over petrol smuggling. [@1,4,5,6]
 
-A criminal case was opened over the large consignment. [@1,2,3,4,5] Experts estimated the hashish at 700,000 single doses, and said its black-market value could have exceeded $10 million had it reached end consumers. [@1,2,3,4,5]
+A criminal case was opened over the large consignment. [@1,2,3,4,5,6] Experts estimated the hashish at 700,000 single doses, and said its black-market value could have exceeded $10 million had it reached end consumers. [@1,2,3,4,5,6]
 
 The Central Customs Laboratory examination found the sacks held about 95 kg of hashish. [@5] The criminal case was passed to an investigative body. [@5]
