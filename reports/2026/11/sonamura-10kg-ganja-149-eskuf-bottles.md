@@ -55,11 +55,10 @@ sources:
     url: https://newshunttripura.com/2026/11/29/tripura-police-seize-dry-ganja-and-cough-syrup-bottles-meant-for-smuggling-to-bangladesh/
     publisher: Newshunt Tripura
     date: 2026-11-29
-open_questions:
-  - The Rs 6.49 lakh figure is a police estimate for the combined ganja and cough-syrup haul, not for cannabis alone.
-  - The 149 Eskuf cough-syrup bottles are a non-cannabis seizure excluded from the cannabis weight; combined totals are not counted as cannabis.
-  - The night of 28 November 2026 comes from one account of the patrol, while other accounts carry only the 29 November publication date.
-  - No arrests, charges or court outcomes were reported; police said legal action would follow if suspects are identified.
+  - title: Tripura Police seize dry ganja, and cough syrup bottles meant for smuggling to Bangladesh
+    url: https://northeastlivetv.com/topnews/tripura-police-seize-dry-ganja-and-cough-syrup-bottles-meant-for-smuggling-to-bangladesh/
+    publisher: Northeast Live
+    date: 2026-11-29
 ---
 
 Sonamura Police recovered suspected contraband during a routine patrolling
@@ -73,10 +72,9 @@ The seizure comprised 149 bottles of Eskuf cough syrup and 10 kg of dry ganja.
 about Rs 6.49 lakh. [@2] Police seized the haul from the Srimantapur area of NC
 Nagar. [@3]
 
-The dry ganja was packed and wrapped in black material. [@4] Police said
+The dry ganja was packed and wrapped in black material. [@4,5] Police said
 suspected smugglers had concealed the consignment in a forested area for
 transportation to Bangladesh. [@4] The seizure was made during a joint operation
 led by the BSF's 81 Battalion in the Srimantapur-NC Nagar border area under
-Sonamura police station. [@4] Police took the seized materials into custody as
-unclaimed contraband after completing the necessary legal formalities. [@4]
-
+Sonamura police station. [@4,5] Police took the seized materials into custody as
+unclaimed contraband after completing the necessary legal formalities. [@4,5]
