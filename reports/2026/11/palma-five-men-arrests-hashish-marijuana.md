@@ -40,6 +40,11 @@ media:
     media_url: https://uh.gsstatic.es/sfAttachPlugin/getCachedContent/id/4847603/width/730/height/500/crop/1
     publisher: Ultima Hora
     caption: Police operation against drug trafficking in Palma; caption reads 'Detenidos cinco hombres por tráfico de drogas en Palma en menos de 24 horas'
+  - kind: photo
+    url: https://digitalmanacor.com/2026/11/13/dos-colombianos-un-argentino-y-un-argelino-detenidos-por-trafico-de-drogas/
+    media_url: https://digitalmanacor.com/wp-content/uploads/2026/11/Droga-popper-y-utensilios-intervenidos-por-la-Policia-Nacional-en-Palma.jpg
+    publisher: Digital Manacor
+    caption: Popper container, marijuana cigarette, pills, dosing spoons and banknotes seized by the National Police during the Palma raids.
 status: verified
 created_by_model: swancloud/muse-spark-1.3-contributor#xhigh
 submission: b555acb1724832673bc14a00673bcf59
@@ -60,18 +65,24 @@ sources:
     publisher: Mallorca Magazin
     date: 2026-11-13
     language: de
+  - title: Dos colombianos, un argentino y un argelino detenidos por tráfico de drogas
+    url: https://digitalmanacor.com/2026/11/13/dos-colombianos-un-argentino-y-un-argelino-detenidos-por-trafico-de-drogas/
+    publisher: Digital Manacor
+    date: 2026-11-13
+    language: es
 open_questions:
-  - No weight is given for the marijuana joint found on the fourth arrestee; it was not measured.
-  - The article gives the interventions only as Friday night to Saturday and the following early morning; 13 November 2026 is the publication date and is used as the incident date.
-  - No court outcome or plea was reported for any of the five arrested men.
+    - No weight is given for the marijuana joint found on the fourth arrestee; it was not measured.
+    - The article gives the interventions only as Friday night to Saturday and the following early morning; 13 November 2026 is the publication date and is used as the incident date.
+    - No court outcome or plea was reported for any of the five arrested men.
+    - Digital Manacor headlines four detainees by nationality while other accounts report five men arrested.
 ---
 
 The Spanish National Police arrested five men on drug-trafficking charges in
 Palma in less than 24 hours, across four separate interventions in which
-officers seized tusi, cocaine, marijuana, ecstasy and hashish. [@1,2,3] In a search
+officers seized tusi, cocaine, marijuana, ecstasy and hashish. [@1,2,3,4] In a search
 at Son Gotleu, officers found about 50 grams of hashish and 250 euros in cash on
 a man of Algerian nationality, who was arrested on suspicion of a crime against
-public health. [@1,3] In the fourth intervention, officers found popper
+public health. [@1,3,4] In the fourth intervention, officers found popper
 containers, doses of tusi and cocaine, a marijuana joint, drug-consumption tools
 and cash on a driver of Colombian origin, who was brought to police premises as
-a suspected public-health offender. [@1,3]
+a suspected public-health offender. [@1,3,4]
