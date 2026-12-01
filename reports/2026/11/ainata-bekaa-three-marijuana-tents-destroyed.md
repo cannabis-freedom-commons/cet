@@ -57,19 +57,24 @@ sources:
     publisher: Elsiyasa
     date: 2026-11-29
     language: ar
+  - title: مداهمة مزارع ماريجوانا في عيناتا وإتلاف المزروعات
+    url: https://almarkazia.com/ar/%D9%85%D8%AF%D8%A7%D9%87%D9%85%D8%A9-%D9%85%D8%B2%D8%A7%D8%B1%D8%B9-%D9%85%D8%A7%D8%B1%D9%8A%D8%AC%D9%88%D8%A7%D9%86%D8%A7-%D9%81%D9%8A-%D8%B9%D9%8A%D9%86%D8%A7%D8%AA%D8%A7-%D9%88%D8%A5%D8%AA%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D9%85%D8%B2%D8%B1%D9%88%D8%B9%D8%A7%D8%AA-1
+    publisher: Al-Markazia
+    date: 2026-11-29
+    language: ar
 ---
 
 The Information Branch had received information that a wanted individual was
 cultivating marijuana inside plastic tents in the town of Ainata in the Bekaa.
 [@1,3,4] On 18 November 2026, a force from the branch raided the site and found
-three plastic tents containing marijuana plants. [@1,3,4,5] The tents were linked to
-R. H., born in 1994 and Lebanese, who was wanted and had gone into hiding. [@1,3,4]
+three plastic tents containing marijuana plants. [@1,3,4,5,6] The tents were linked to
+R. H., born in 1994 and Lebanese, who was wanted and had gone into hiding. [@1,3,4,6]
 
 The force destroyed the crops and seized about 200 grams of ready-for-sale
 marijuana, about one kilogram of unprocessed marijuana and about two kilograms
-of its seeds, plus a hunting rifle and binoculars. [@1,3,5] The seized items were
+of its seeds, plus a hunting rifle and binoculars. [@1,3,5,6] The seized items were
 deposited with the competent authority on the judiciary's instruction while
-efforts continued to arrest the wanted man. [@2,3,4,5]
+efforts continued to arrest the wanted man. [@2,3,4,5,6]
 
 The operation was part of the Internal Security Forces' daily follow-up against
 drug cultivation and trafficking across Lebanese regions. [@1] The Internal
