@@ -97,12 +97,16 @@ sources:
     url: https://guardian.ng/news/nigeria/metro/ndlea-busts-colos-factory-arrests-ex-convict-elderly-drug-dealers/
     publisher: The Guardian Nigeria
     date: 2026-11-29
+  - title: NDLEA arrests Septuagenarians, ex-convict in nationwide drug crackdown, recovers over 850kg of cannabis, 109,000 tramadol capsules, 1,800 bottles of codeine syrup
+    url: https://apexnewsexclusive.com/2026/11/ndlea-arrests-septuagenarians-ex-convict-in-nationwide-drug-crackdown-recovers-over-850kg-of-cannabis-109000-tramadol-capsules-1800-bottles-of-codeine-syrup/
+    publisher: Apex News Exclusive
+    date: 2026-11-29
 ---
 
 NDLEA officers arrested 78-year-old Iphiem Ndi with 4.5 kilograms of skunk at
-Gembu in Sardauna Local Government Area on 25 November 2026. [@2,3,4,5,6,8,9,10,11,14,15] The septuagenarian reportedly told investigators that he had been involved in the illicit drug trade for more than 40 years. [@3] Officers
+Gembu in Sardauna Local Government Area on 25 November 2026. [@2,3,4,5,6,8,9,10,11,14,15,16] The septuagenarian reportedly told investigators that he had been involved in the illicit drug trade for more than 40 years. [@3] Officers
 arrested 74-year-old Abidemi Ajiun in Abeokuta with 587 grams of skunk sold in
-retail sachets on 26 November 2026. [@2,3,5,6,9,10,11,14,15] Officers arrested Suli Saheed
+retail sachets on 26 November 2026. [@2,3,5,6,9,10,11,14,15,16] Officers arrested Suli Saheed
 Adetokunbo, 52, and Zainab Akinloye, 49, with 85.2 kilograms of cannabis sativa
 on 26 November 2026. [@2,3,5,10] Officers intercepted 35-year-old Sodiq Ibrahim on the
 Mokwa–Jebba road with nine bags of cannabis sativa weighing 105.9 kilograms on
@@ -122,7 +126,7 @@ Ijora-Olopa, Lagos. [@1,8] A search of the bus led to the recovery of 41.7
 kilograms of cannabis sativa. [@1,3,4,5,8,11,14] The driver of the white commercial bus abandoned the vehicle and fled upon sighting the operatives. [@5,11] Officers seized 40.8 kilograms of cannabis at
 Kolajo-Olomi in Ibadan on 25 November 2026. [@2,3,4,5,7] Officers recovered 37 bags of
 cannabis sativa weighing 560 kilograms at Ita-Ogbolu in Akure on 27 November
-2026. [@2,3,4,5,9] The 37-bag consignment was kept by Henry Akanu for onward loading to an unknown destination and was abandoned when he fled on sighting officers. [@6] The agency said the 37-bag consignment was linked to a suspect identified as Henry Akanu, who fled upon sighting the operatives. [@3] The couple's haul also included 250 grams of Colorado (colos) and 20
+2026. [@2,3,4,5,9,16] The 37-bag consignment was kept by Henry Akanu for onward loading to an unknown destination and was abandoned when he fled on sighting officers. [@6] The agency said the 37-bag consignment was linked to a suspect identified as Henry Akanu, who fled upon sighting the operatives. [@3] The couple's haul also included 250 grams of Colorado (colos) and 20
 grams of methamphetamine alongside the cannabis. [@1] Officers also seized an unregistered ash-coloured Toyota Camry from the couple. [@5,7]
 
 NDLEA spokesman Femi Babafemi announced the arrests and seizures in a statement
