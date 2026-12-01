@@ -48,26 +48,24 @@ sources:
     url: https://shafaq.com/en/Security/International-marijuana-ring-busted-in-Baghdad
     publisher: Shafaq News
     date: 2026-11-29
-open_questions:
-  - No separate date for the security operation was given; 29 November 2026 is the announcement and publication date used as the incident date.
-  - No neighbourhood, warehouse address or other precise location in Baghdad was published.
-  - The nationalities of the two foreign suspects were not reported.
-  - No charges, detention measure or court outcome beyond referral to the competent judicial authorities was reported.
-  - The 26 kilograms is described only as marijuana, with no breakdown by product or laboratory confirmation reported.
+  - title: الأمن الوطني يعلن تفكيك شبكة دولية للماريجوانا في بغداد
+    url: https://twaslnews1.twaslnews.com/8484783/
+    publisher: شبكة تواصل الإخبارية
+    language: ar
 ---
 
 Iraq's National Security Service announced that it had arrested members of an
-international network trafficking marijuana in Baghdad. [@1] All 21 members of
-the network were arrested, including two foreigners. [@1,2]
+international network trafficking marijuana in Baghdad. [@1,4] All 21 members of
+the network were arrested, including two foreigners. [@1,2,4]
 
-Officers seized 26 kilograms of marijuana. [@1,3] Officers also raided warehouses
+Officers seized 26 kilograms of marijuana. [@1,3,4] Officers also raided warehouses
 used by the network for storage. [@1] The service said it had followed the
-network's movements over six months through intelligence and field work. [@1,3] It
+network's movements over six months through intelligence and field work. [@1,3,4] It
 said its detachments uncovered the shipment route from disguised entry into the
 country to storage ahead of distribution inside the capital. [@1] The network
 hid the drug inside home furniture, moved it through land-transport companies
 and stored it in warehouses for distribution to local dealers and promoters.
-[@1]
+[@1,4]
 
 The service said dismantling the network cut off one marijuana trading line in
 Baghdad. [@1] The accused and the seized material were referred to the competent
