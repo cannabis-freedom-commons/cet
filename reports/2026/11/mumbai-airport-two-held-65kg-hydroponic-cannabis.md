@@ -53,19 +53,23 @@ sources:
     url: https://www.reporterworldnews.com/news/india/2026/11/28/mumbai-customs-drug-gold-seizures-arrest
     publisher: Reporter World News
     date: 2026-11-28
-open_questions:
-  - No names, nationalities, flight numbers or concealment method were published for the two cannabis passengers.
-  - No detention measure, charges beyond arrest under the NDPS Act, or court outcome was reported.
-  - The Rs 2.27 crore cannabis value is the customs estimate reported in the English account; the Marathi account gives no cannabis value.
-  - The ketamine and gold figures from the same operation round are context only and are not counted in cannabis figures.
+  - title: Mumbai Airport वर सीमाशुल्क विभागाची धडक कारवाई; सुमारे ४० कोटींच्या अमली पदार्थांसह सोने जप्त
+    url: https://www.marathi.hindusthanpost.com/crimepost/mumbai-airport-customs-drugs-gold-seized-40-crore/
+    publisher: Hindusthanpost Marathi
+    date: 2026-11-29
+    language: mr
+  - title: Mumbai Customs Seizes Ketamine, Cannabis and Gold Worth Rs 39.8 Crore at Airport; Nine Arrested
+    url: https://mapmytimes.com/articles/mumbai-customs-seizes-ketamine-cannabis-gold-39-8-crore-nine-arrested-2026
+    publisher: MapMyTimes
+    date: 2026-11-28
 ---
 
 Air Intelligence Unit officers at Mumbai’s Chhatrapati Shivaji Maharaj
 International Airport arrested two passengers arriving from Bangkok on 27 and 28
-November 2026 after finding hydroponic cannabis in their possession. [@2] Both
+November 2026 after finding hydroponic cannabis in their possession. [@2,4] Both
 passengers were arrested under the Narcotic Drugs and Psychotropic Substances
 (NDPS) Act, 1985. [@2] The two cannabis arrests were part of a wider set of
-customs operations at the airport that led to nine arrests in total. [@2]
+customs operations at the airport that led to nine arrests in total. [@2,3]
 
 In the two cannabis cases officers seized around 6.5 kg of hydroponic cannabis,
 which the English-language account valued at Rs 2.27 crore. [@2] The Marathi
@@ -79,4 +83,3 @@ Officers also seized 1,443 grams of concealed 24-carat gold valued at about Rs
 1.57 crore from five other arriving passengers, bringing the reported combined
 total to about Rs 39.8 crore. [@2] Customs sources said further investigation
 into all the cases was under way. [@2]
-
