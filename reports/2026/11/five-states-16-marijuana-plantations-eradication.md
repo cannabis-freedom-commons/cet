@@ -38,6 +38,11 @@ sources:
     publisher: Infobae
     date: 2026-11-28
     language: es
+  - title: Ejército destruye 29 plantíos de enervantes en cinco estados con valor estimado de 7.4 mdp
+    url: https://www.diariodemexico.com/mi-nacion/ejercito-destruye-29-plantios-enervantes-en-cinco-estados-con-valor-estimado-74-mdp
+    publisher: Diario De México
+    date: 2026-11-28
+    language: es
 media:
   - kind: video
     url: https://www.infobae.com/video/narco-en-mexico/destruyen-29-plantios-de-marihuana-y-amapola-en-cinco-estados-de-mexico/1cj332Gv/
@@ -50,13 +55,13 @@ On 27 November 2026, personnel of the Mexican Army and Air Force located and
 destroyed 29 plantations of narcotic crops in the states of Chihuahua, Durango,
 Jalisco, Sinaloa and Michoacán. [@1,2] Security forces carried out manual eradication of marijuana and poppy plantations in rural areas. [@2] The Defence Ministry said the plantations
 were found through ground and aerial reconnaissance operations carried out on
-that day. [@1]
+that day. [@1,3] Personnel from military regions III, V, XI and XII carried out the work as part of the National Public Security Strategy. [@3]
 
-Of the 29 plantations, 13 grew poppy and 16 grew marijuana. [@1] Together the
-poppy and marijuana plantations covered 2.66 hectares. [@1]
+Of the 29 plantations, 13 grew poppy and 16 grew marijuana. [@1,3] Together the
+poppy and marijuana plantations covered 2.66 hectares. [@1,3] The 16 marijuana plots covered 1.51 hectares, while the 13 poppy plots covered 1.15 hectares. [@3]
 
 Defence estimated the economic damage inflicted on organised crime at about 7.41
-million pesos for both crops together. [@1] The ministry said the losses weaken
+million pesos for both crops together. [@1,3] The ministry said the losses weaken
 the operating and logistics capacity of the criminal organisations behind the
 crops. [@1] It said the eradication also stops those drugs from reaching the
 streets and the illegal market. [@1]
