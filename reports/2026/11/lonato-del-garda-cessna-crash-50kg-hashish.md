@@ -51,23 +51,22 @@ sources:
     url: https://www.aircrashdb.com/crash/lonato-del-garda-ultralight-crash-2026-11-18
     publisher: Air Crash DB
     date: 2026-11-22
-open_questions:
-  - The exact crash spot is described as the Barcuzzi area, between Lonato del Garda and Padenghe, and between Lonato and Bedizzole.
-  - The quantity is reported as at least 50 kg of cannabis, nearly 50 kg of hashish, and 40 to 50 kg of hashish; the report uses 50 kg as the shared supported figure.
-  - It is unknown who organized the shipment, who was to receive it in Italy, and whether the pilot had made earlier cannabis transports.
-  - The cause of the crash has not been established.
-  - No court outcome was reported; the suspected trafficking network and any arrests remain unknown.
+  - title: 'Un avion immatriculé en France s''écrase en Italie : les secours découvrent le pilote de 29 ans mort... et 50 kg de résine de cannabis'
+    url: https://www.midilibre.fr/2026/11/29/un-avion-immatricule-en-france-secrase-en-italie-les-secours-decouvrent-le-pilote-de-29-ans-mort-et-50-kg-de-resine-de-cannabis-13677164.php
+    publisher: Midi Libre
+    date: 2026-11-29
+    language: fr
 ---
 
 A 29-year-old pilot died when his small tourist plane crashed in open
-countryside in the province of Brescia on 18 November 2026. [@1] He was alone
+countryside in the province of Brescia on 18 November 2026. [@1,4] He was alone
 aboard a French-registered Cessna that suddenly lost altitude and struck the
 ground. [@1] The pilot was a man of Moroccan origin already known for drug cases
-whose name had also appeared on Interpol's radar. [@1]
+whose name had also appeared on Interpol's radar. [@1,4] The pilot was identified as 29-year-old Yassin Zoulay. [@4]
 
-Carabinieri searching the wreckage found at least 50 kilograms of cannabis. [@1]
+Carabinieri searching the wreckage found at least 50 kilograms of cannabis. [@1,4]
 Corroborating accounts identify the substance as hashish, with nearly 50
-kilograms found in the plane and around the crash site. [@2] Another aviation
+kilograms found in the plane and around the crash site. [@2,4] Another aviation
 account puts the amount at 40 to 50 kilograms of hashish in the wreckage. [@3]
 The aircraft was a Cessna 172B Skyhawk registered in France that had taken off
 from Llançà on Spain's Costa Brava and was headed for Verona. [@2] It came down
@@ -77,8 +76,7 @@ before 15:00. [@3]
 Investigators suspect the flight was not isolated but part of a more structured
 European drug-trafficking network. [@1] Italian investigators are working with
 French and Spanish authorities to retrace the pilot's recent movements and
-reconstruct the supply chain from origin to intended destination. [@1]
+reconstruct the supply chain from origin to intended destination. [@1,4]
 Investigators have not excluded that the recovered load was only a small part of
-a larger shipment. [@1] No cause for the crash has been established, with a
+a larger shipment. [@1,4] No cause for the crash has been established, with a
 possible fuel shortage mentioned among unconfirmed reports. [@2]
-
