@@ -58,31 +58,41 @@ sources:
     publisher: Liputan7.id
     date: 2026-11-29
     language: id
+  - title: Lagi, 3 Hektare Ganja Dimusnahkan di Tor Sihite Madina
+    url: https://metrodaily.jawapos.com/hukum-dan-kriminal/2611290017/lagi-3-hektare-ganja-dimusnahkan-di-tor-sihite-madina
+    publisher: Metro Daily
+    date: 2026-11-29
+    language: id
 media:
   - kind: photo
     url: https://www.waspada.id/artikel/dukung-program-100-hari-kapolri-bnn-musnahkan-ladang-ganja-3-hektare-di-tor-sihite-madina
     media_url: https://www.waspada.id/uploads/1795910183726-ce837417ea6cd7de-og.jpg
     publisher: Waspada.id
     caption: 'Cannabis field in Tor Sihite, Mandailing Natal. Photo: Waspada.id/Ist'
+  - kind: photo
+    url: https://metrodaily.jawapos.com/hukum-dan-kriminal/2611290017/lagi-3-hektare-ganja-dimusnahkan-di-tor-sihite-madina
+    media_url: https://cdn-jjmn.jawapos.com/images/11/2026/11/29/tim-gabungan-saat-membakar-lading-ganja-di-perbukitan-tor-sihite-sabtu-2811-iYuph.webp
+    publisher: Metro Daily
+    caption: Joint team burning the cannabis field in the Tor Sihite hills, Saturday (28/11).
 ---
 
 Indonesia's National Narcotics Agency, through its North Sumatra provincial
 office and Mandailing Natal office, carried out a cannabis-field destruction
-operation in the Tor Sihite mountains on Saturday 28 November. [@1,2,3] The joint
+operation in the Tor Sihite mountains on Saturday 28 November. [@1,2,3,4] The joint
 team entered the mountains through Tambangan Tonga village in Tambangan
 district. [@1,2,3] Officers hiked about six hours to reach field points identified
-during earlier investigation. [@1,2] The descent from the fields took about four hours. [@3] The BNNK Madina chief sent an eradication team to investigate the site on 25 November 2026 after receiving the community tip. [@3] The Madina team included BNNK head Samsul
+during earlier investigation. [@1,2,4] The descent from the fields took about four hours. [@3] The BNNK Madina chief sent an eradication team to investigate the site on 25 November 2026 after receiving the community tip. [@3] The Madina team included BNNK head Samsul
 Arifin with BNNK personnel, two Madina police personnel, Koramil 14 Kotanopan
-personnel, Kotanopan health-centre staff and community representatives. [@1] On 28 November the joint team held roll call at 05:30, left for the site at 06:30 and arrived at about 12:30 after six hours on foot. [@3]
+personnel, Kotanopan health-centre staff and community representatives. [@1] On 28 November the joint team held roll call at 05:30, left for the site at 06:30 and arrived at about 12:30 after six hours on foot. [@3] The joint team numbered 40 officers from the North Sumatra BNN and the Mandailing Natal BNN. [@4]
 
 Representing North Sumatra BNN chief Brigadier General Tatar Nugroho,
 drug-enforcement head Commissioner Josua Tampubolon said officers found three
 hectares of cannabis across three separate points at about 1,190 metres above
-sea level. [@1,2] The first plot covered about 2 hectares while the other two plots lay about 300 metres away with a combined area of about 1 hectare. [@3] Officers uprooted all the cannabis plants found and burned them
+sea level. [@1,2,4] The first plot covered about 2 hectares while the other two plots lay about 300 metres away with a combined area of about 1 hectare. [@3] Officers uprooted all the cannabis plants found and burned them
 on site. [@1,2,3] Josua estimated the harvest from the fields could have reached
 nine tonnes of cannabis if it had not been stopped. [@1,2] He said the operation
 saved about 18,000 young people from cannabis abuse and averted about Rp14.4
-billion in state losses. [@1,2]
+billion in state losses. [@1,2,4]
 
 North Sumatra BNN with Madina BNNK will investigate the parties controlling and
 cultivating cannabis in the area. [@1,2]
