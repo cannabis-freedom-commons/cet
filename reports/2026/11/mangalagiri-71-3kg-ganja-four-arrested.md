@@ -49,29 +49,34 @@ sources:
     publisher: HMTV
     date: 2026-11-29
     language: te
+  - title: కాజా టోల్‌ప్లాజా వద్ద తనిఖీలు.. రెండు కార్లలో భారీగా గంజాయి పట్టివేత | Large quantity of ganja seized from two cars
+    url: https://www.dishadaily.com/andhrapradesh/large-quantity-of-ganja-seized-from-two-cars-604695
+    publisher: Disha Daily
+    date: 2026-11-29
+    language: te
 open_questions:
-  - No laboratory confirmation for the 71.3 kg described as ganja was reported.
-  - The two arrested people besides Shantha Raju and Narayana alias Ranga were not named.
-  - No charges, remand hearing or court outcome were reported; the case is recorded at the investigation stage.
-  - The account rests on a single outlet report attributing all figures to the police; no second independent report was found.
+    - No laboratory confirmation for the 71.3 kg described as ganja was reported.
+    - The two arrested people besides Shantha Raju and Narayana alias Ranga were not named.
+    - No charges, remand hearing or court outcome were reported; the case is recorded at the investigation stage.
+    - The seizure was also reported as 72 kg; the report retains the precise police figure of 71.3 kg in 23 packets.
+    - Both accounts attribute all figures to the police; no independent verification was reported.
 ---
 
 Mangalagiri Rural police and the Eagle Team seized a large quantity of ganja in
-a joint operation acting on specific information. [@1] Officers were alerted at
+a joint operation acting on specific information. [@1,2] The checks took place at Kaza Toll Plaza in Mangalagiri mandal, Guntur district. [@2] Officers were alerted at
 about 8 am on the 28th by a tip that ganja was being smuggled and placed the
-vehicles under watch. [@1] Police found one car was used as an escort vehicle
-while the other car carried the ganja. [@1] Police arrested four people in the
-case while two others remained absconding. [@1] Those arrested included Shantha
+vehicles under watch. [@1] The suspects abandoned the two cars and fled, and were caught after a chase of about five kilometres. [@2] Police found one car was used as an escort vehicle
+while the other car carried the ganja. [@1] The accused were moving the ganja from the Visakhapatnam Agency area to Bengaluru. [@2] Police arrested four people in the
+case while two others remained absconding. [@1,2] Those arrested included Shantha
 Raju and Narayana alias Ranga along with two others. [@1] The two absconding
 suspects were identified as Jaiswal and Murthy. [@1]
 
 Officers seized 71.3 kg of ganja packed in 23 packets during the checks. [@1]
 Police estimated the value of the seized ganja at about 18 lakh rupees. [@1]
 Officers also seized the Hyundai Verna and Toyota Etios cars used to transport
-the ganja. [@1]
+the ganja. [@1,2]
 
 Investigators said the accused bought each kilogram of ganja for about 7,000
 rupees and planned to sell it for about 25,000 rupees. [@1] Police said some of
 the accused already faced cases registered under the NDPS Act. [@1] A search was
 continuing for the remaining absconding suspects. [@1]
-
