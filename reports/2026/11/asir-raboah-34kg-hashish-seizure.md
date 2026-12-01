@@ -45,6 +45,11 @@ sources:
     publisher: Jeddah 24
     date: 2026-11-29
     language: ar
+  - title: حرس الحدود في عسير يضبط 5 مهربين إثيوبيين ويحبط تهريب كميات كبيرة من المخدرات
+    url: https://alsaudi.news/local/2911/130689/
+    publisher: السعودية الإخبارية
+    date: 2026-11-29
+    language: ar
 open_questions:
   - No separate date for the hashish interception was given; 29 November 2026 is the publication date and is used as the incident date.
   - No suspects, arrest figure or charges were reported for the 34-kilogram hashish seizure itself.
@@ -53,13 +58,13 @@ open_questions:
 ---
 
 Saudi Border Guard forces in the Al-Raboah sector of Asir region foiled an
-attempt to smuggle 34 kilograms of narcotic hashish. [@1,2] After the
+attempt to smuggle 34 kilograms of narcotic hashish. [@1,2,3] After the
 interception, the Border Guard completed the initial statutory procedures and
-handed the seized drugs to the competent authority. [@1,2]
+handed the seized drugs to the competent authority. [@1,2,3]
 
 In a separate action in the same Al-Raboah sector, Border Guard land patrols
 arrested five border-security violators of Ethiopian nationality for smuggling
-120 kilograms of the narcotic khat plant. [@1,2] The patrols completed the initial
+120 kilograms of the narcotic khat plant. [@1,2,3] The patrols completed the initial
 statutory procedures against the five and handed them together with the seized
 khat to the competent authority. [@1,2] The 120 kilograms in the second action
 were described as khat, not hashish, and are excluded from the cannabis seizure
