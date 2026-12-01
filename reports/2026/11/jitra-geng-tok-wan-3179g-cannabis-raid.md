@@ -51,10 +51,21 @@ sources:
     url: https://www.thestar.com.my/news/nation/2026/11/29/039geng-tokwan039-busted-more-than-3kg-of-cannabis-seized
     publisher: The Star
     date: 2026-11-29
+  - title: Empat lelaki disyaki anggota Geng Tok Wan ditahan, kegiatan pengedaran ganja tumpas
+    url: https://www.hmetro.com.my/mutakhir/2026/11/1442388/empat-lelaki-disyaki-anggota-geng-tok-wan-ditahan-kegiatan-pengedaran-ganja
+    publisher: Harian Metro
+    date: 2026-11-29
+    language: ms
+media:
+  - kind: photo
+    url: https://www.hmetro.com.my/mutakhir/2026/11/1442388/empat-lelaki-disyaki-anggota-geng-tok-wan-ditahan-kegiatan-pengedaran-ganja
+    media_url: https://assets.hmetro.com.my/images/articles/hm4455daddd_1795946449.jpg
+    publisher: Harian Metro
+    caption: 'Kubang Pasu police chief Mohd Radzi Abdul Rahim (centre) displays the seized drugs at the Kubang Pasu district police headquarters. Photo: Wan Nabil Nasir'
 ---
 
 Police detained four men aged 43, 51, 61 and 67 in a raid on a house on Jalan
-Bukit Wang, Kampung Manggol in Jitra on Tuesday. [@1,2] The raid was carried out
+Bukit Wang, Kampung Manggol in Jitra on Tuesday. [@1,2,3] The raid was carried out
 at about 9.50 pm by officers of the Kubang Pasu District Police Narcotics Crime
 Investigation Division acting on intelligence information. [@1] All four men,
 described as members of a group known as Geng Tok Wan, tested positive for
@@ -66,10 +77,10 @@ during the raid. [@1] The 61-year-old carried a red-and-black plastic packet lab
 One man in the living room tried to flee toward the back of the house when
 police identified themselves before being caught. [@1] He was carrying a
 black-red plastic package containing three taped plastic packages of compressed
-plant material suspected to be cannabis weighing 3.119 kg. [@1,2] In the same raid
+plant material suspected to be cannabis weighing 3.119 kg. [@1,2,3] In the same raid
 officers also found cannabis flower weighing 8.58 grams and another package of
 compressed suspected cannabis weighing 51.45 grams. [@1,2] Police put the total
-seizure at about 3.179 kg with an estimated value of RM9,600. [@1] Police said the seized drugs could have supplied about 3,000 drug users. [@2] Two other
+seizure at about 3.179 kg with an estimated value of RM9,600. [@1,3] Police said the seized drugs could have supplied about 3,000 drug users. [@2] Two other
 drug packages were found in the living room where the three other suspects had
 gathered, believed to be smoking and packing drugs. [@1]
 
