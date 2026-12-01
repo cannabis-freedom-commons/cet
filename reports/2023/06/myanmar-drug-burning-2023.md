@@ -69,27 +69,21 @@ sources:
     url: https://www.straitstimes.com/asia/se-asia/myanmar-junta-says-failing-to-halt-surge-in-drug-trafficking
     publisher: The Straits Times
     date: 2023-06-26
-open_questions:
-  - No separate marijuana weight, plant count or value was published for the 2023 burning, so no cannabis quantity can be recorded.
-  - The $446 million total and the $207 million Yangon total are the police's combined valuations of all destroyed drugs and precursor chemicals; they are not attributed to cannabis.
-  - The accounts name marijuana among the substances burned in Yangon but give no breakdown of what was destroyed in Mandalay or Taunggyi.
-  - The reports name no arrests, charges or court cases connected with the burning; the drugs were stocks seized earlier from other cases.
-  - Voice of America and The National carry the same Associated Press wire report; the Taipei Times reprints it with additional photographs, so the three accounts are not fully independent.
-  - Four well-known annual burnings form a series, and this report covers only the 2023 event; the 2021, 2025 and 2026 ceremonies are recorded separately.
-  - The Voice of America photographs are credited to Associated Press and carry no separate caption credit on the page, so the credit is taken from the wire attribution.
-  - A Taipei Times photograph showing a police official holding a pack of drugs was omitted because it centres on an official rather than the burning.
-  - The article's lead says more than half a billion dollars worth of drugs was torched while its body gives officials' total of US$446 million; the report uses the US$446 million total.
+  - title: Myanmar burns $446 million worth of seized drugs as illicit trade booms in Southeast Asia
+    url: https://www.asahi.com/ajw/articles/14941840
+    publisher: The Asahi Shimbun
+    date: 2023-06-26
 ---
 
 Myanmar's authorities destroyed more than $446 million worth of illegal drugs
 seized from around the country to mark an annual international anti-drug
-trafficking day on Monday, police said. [@1,4] In Yangon, a pile of seized drugs
+trafficking day on Monday, police said. [@1,4,5] In Yangon, a pile of seized drugs
 and precursor chemicals worth $207 million was incinerated, including marijuana
-beside opium, heroin, methamphetamine, kratom, ketamine and crystal meth. [@1]
+beside opium, heroin, methamphetamine, kratom, ketamine and crystal meth. [@1,5]
 
 Authorities also destroyed drugs in the central city of Mandalay and in
 Taunggyi, the capital of eastern Shan state, both closer to the main drug
-production and distribution areas. [@1] The burn coincided with the U.N.'s
+production and distribution areas. [@1,5] The burn coincided with the U.N.'s
 International Day against Drug Abuse and Illicit Trafficking. [@1,4] The head of Myanmar's Central Committee for Drug Abuse Control said that despite countless drug abusers, producers, traffickers and cartels being arrested and prosecuted, production and trafficking had not declined at all. [@4]
 
 The drug burn came as U.N. experts warned of increases in the production of
