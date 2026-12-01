@@ -40,16 +40,15 @@ sources:
     publisher: Dinamani
     date: 2026-11-28
     language: ta
-open_questions:
-  - No separate calendar date for the check was stated; 28 November 2026 is used from the Saturday seizure and that night's publication.
-  - The substance was described only as ganja, with no laboratory confirmation reported.
-  - No carrier was identified and no arrest, charge or court outcome was reported.
-  - No value estimate for the 8 kg of ganja was published.
-  - The whole account rests on a single Dinamani report; no agency statement or second outlet account was opened.
+  - title: எக்ஸ்பிரஸ் ரயிலில் கடத்திய 8 கிலோ கஞ்சா பறிமுதல்
+    url: https://www.dinamalar.com/news/tamil-nadu-news/8-kg-ganja-smuggled-in-express-train-seized/4389545
+    publisher: Dinamalar
+    date: 2026-11-29
+    language: ta
 ---
 
 Salem Subdivision Narcotics Prevention Unit police seized 8 kg of ganja at
-Jolarpettai railway station on Saturday. [@1] No carrier was identified and no
+Jolarpettai railway station on Saturday. [@1,2] No carrier was identified and no
 arrest was reported, and railway police are investigating the unidentified
 smugglers. [@1] The seized ganja was handed to Jolarpettai Railway Police
 Station for further action. [@1]
@@ -58,6 +57,5 @@ Officers found the 8 kg of ganja tied in bundles inside an unattended bag. [@1]
 The bag was lying unclaimed near the toilet when police searched the train. [@1]
 
 Police carried out the check early in the morning when the express train arrived
-at Jolarpettai station. [@1] The train was running from Howrah in West Bengal to
+at Jolarpettai station. [@1,2] The train was running from Howrah in West Bengal to
 Bengaluru in Karnataka. [@1]
-
