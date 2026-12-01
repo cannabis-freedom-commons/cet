@@ -52,13 +52,18 @@ sources:
     url: https://twaslnews1.twaslnews.com/8484783/
     publisher: شبكة تواصل الإخبارية
     language: ar
+  - title: الأمن الوطني يعلن تفكيك شبكة دولية للماريجوانا في بغداد
+    url: https://kalimaiq.com/news/details/74647
+    publisher: Kalimaiq
+    date: 2026-11-29
+    language: ar
 ---
 
 Iraq's National Security Service announced that it had arrested members of an
-international network trafficking marijuana in Baghdad. [@1,4] All 21 members of
-the network were arrested, including two foreigners. [@1,2,4]
+international network trafficking marijuana in Baghdad. [@1,4,5] All 21 members of
+the network were arrested, including two foreigners. [@1,2,4,5]
 
-Officers seized 26 kilograms of marijuana. [@1,3,4] Officers also raided warehouses
+Officers seized 26 kilograms of marijuana. [@1,3,4,5] Officers also raided warehouses
 used by the network for storage. [@1] The service said it had followed the
 network's movements over six months through intelligence and field work. [@1,3,4] It
 said its detachments uncovered the shipment route from disguised entry into the
