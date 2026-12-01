@@ -82,6 +82,13 @@ sources:
     url: https://nairametrics.com/2026/11/29/ndlea-busts-uk-deportee-producing-cannabis-laced-with-rat-poison-in-lagos/
     publisher: Nairametrics
     date: 2026-11-29
+  - title: Ex-convict arrested in Lagos for producing colos laced with rat poison
+    url: https://dateline.ng/ex-convict-arrested-in-lagos-for-producing-colos-laced-with-rat-poison/
+    publisher: Dateline Nigeria
+  - title: Ex-convict arrested over rat-poison cannabis as elderly drug dealers nabbed in nationwide sweep
+    url: https://businessday.ng/news/article/ex-convict-arrested-over-rat-poison-cannabis-as-elderly-drug-dealers-nabbed-in-nationwide-sweep/
+    publisher: BusinessDay
+    date: 2026-11-29
 ---
 
 NDLEA officers arrested 78-year-old Iphiem Ndi with 4.5 kilograms of skunk at
@@ -95,13 +102,13 @@ Mokwa–Jebba road with nine bags of cannabis sativa weighing 105.9 kilograms on
 Enugu–Onitsha Expressway at Ugwuoba with 1.6 kilograms of cannabis sativa among
 other drugs on 27 November 2026. [@2,3] The Ugwuoba haul also included 6.8kg of codeine, 109,884 tramadol capsules weighing 59.5kg, 2,000 pentazocine ampoules weighing 5kg and 245 grams of Rohypnol. [@6,7] Bankole, 46, had been sentenced to 14
 years in the United Kingdom for attempted murder before deportation and was held
-for producing colos, a synthetic strain of cannabis laced with rat poison. [@2,3,10] Bankole was deported to Nigeria following another robbery-related offence after his UK prison term. [@6] Bankole sources marshmallow used in colos production through associates abroad. [@6,11]
+for producing colos, a synthetic strain of cannabis laced with rat poison. [@2,3,10,13] Bankole was deported to Nigeria following another robbery-related offence after his UK prison term. [@6] Bankole sources marshmallow used in colos production through associates abroad. [@6,11]
 
 Officers raided Rilwan Bankole's residence in Festac on 27 November 2026 and
 recovered 14.31 kilograms of colos, also known as Colorado, and N2,750,000 cash.
-[@1,3,4,6,8,10] NDLEA commands in Lagos, Taraba, Ogun, Niger, Oyo, Ondo and Enugu recovered
+[@1,3,4,6,8,10,12] NDLEA commands in Lagos, Taraba, Ogun, Niger, Oyo, Ondo and Enugu recovered
 more than 850 kilograms of cannabis, plus codeine syrup, tramadol capsules and
-other drugs, in coordinated sweeps between 23 and 27 November 2026. [@1,3,4,5,6,7,9,10,11] The intended recipient of the codeine syrup consignment was subsequently arrested in a follow-up operation in Anambra state. [@6,8,11] Samuel Isabo, 59, Akachukwu Odika, 22, and Emmanuel Ukwenu, 40, were arrested in connection with the codeine syrup consignment. [@6,8,11] Officers intercepted a Chisco passenger bus along the Lagos–Ibadan expressway on 26 November conveying 1,800 bottles of codeine-based syrup. [@6,8] On the
+other drugs, in coordinated sweeps between 23 and 27 November 2026. [@1,3,4,5,6,7,9,10,11,12] The intended recipient of the codeine syrup consignment was subsequently arrested in a follow-up operation in Anambra state. [@6,8,11] Samuel Isabo, 59, Akachukwu Odika, 22, and Emmanuel Ukwenu, 40, were arrested in connection with the codeine syrup consignment. [@6,8,11] Officers intercepted a Chisco passenger bus along the Lagos–Ibadan expressway on 26 November conveying 1,800 bottles of codeine-based syrup. [@6,8] On the
 same day as the Festac raid, officers intercepted a white commercial bus at
 Ijora-Olopa, Lagos. [@1,8] A search of the bus led to the recovery of 41.7
 kilograms of cannabis sativa. [@1,3,4,5,8,11] The driver of the white commercial bus abandoned the vehicle and fled upon sighting the operatives. [@5,11] Officers seized 40.8 kilograms of cannabis at
