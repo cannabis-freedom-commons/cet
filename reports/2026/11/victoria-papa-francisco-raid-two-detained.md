@@ -42,28 +42,27 @@ sources:
     publisher: AHORA Entre Ríos
     date: 2026-11-28
     language: es
-open_questions:
-  - No weight, count or value was published for the cocaine, marijuana, cannabis plants, cash, phones or vehicles seized.
-  - The raid is described only as taking place on Friday night and was published on 28 November 2026, so 27 November 2026 is an inferred date.
-  - The names, ages and charges of the two detained people were not reported, and no court outcome is known yet.
-  - Other people were reported as identified but no number or outcome for them was given.
-  - The whole account rests on a single outlet with no agency statement or second source located.
+  - title: 'Victoria: dos detenidos y drogas secuestradas en un allanamiento por narcomenudeo en el Quinto Cuartel'
+    url: https://www.examedia.com.ar/portada/post/88323720
+    publisher: Examedia
+    date: 2026-11-28
+    language: es
 ---
 
 Two people were detained in a raid over alleged drug selling carried out on
 Friday night in Victoria, on Papa Francisco street near the Quinto Cuartel
-neighbourhood. [@1] The operation took place in a sector next to the Municipal
+neighbourhood. [@1,2] The two detained people were a 34-year-old man and a 32-year-old woman who lived in the searched house and were described as a possible couple. [@2] The operation took place in a sector next to the Municipal
 Shelter, and police seized cocaine, marijuana, money and other items linked to
-the investigation. [@1] The published account did not attribute any involvement
+the investigation. [@1,2] The published account did not attribute any involvement
 in the investigated acts to the people who use or stay at the shelter. [@1]
 
 Police said the search seized cocaine and marijuana in amounts consistent with
-portioning and alleged sale. [@1] Officers also seized cannabis plants, cash,
-mobile phones and vehicles. [@1] The operation was carried out by the Victoria
+portioning and alleged sale. [@1] Police seized 3.47 grams of a substance compatible with cocaine hydrochloride. [@2] Officers also seized cannabis plants, cash,
+mobile phones and vehicles. [@1,2] Police seized a Motomel Blitz motorcycle. [@2] Police seized a Renault 9 car. [@2] Police seized four mobile phones. [@2] Police seized three cannabis sativa plants. [@2] Police seized 2.61 grams of marijuana. [@2] The operation was carried out by the Victoria
 Dangerous Drugs division with the Special Guard of the departmental
-headquarters, in a case under provincial micro-trafficking law 10.566. [@1] The
+headquarters, in a case under provincial micro-trafficking law 10.566. [@1,2] The
 search was ordered by Victoria's Guarantees Court under José A. Calleja, with
-the Prosecutor's Office involved. [@1] The investigation aims to establish the
+the Prosecutor's Office involved. [@1] The prosecution in the case was led by Dr. Iván Yedro. [@2] The investigation aims to establish the
 alleged sale of narcotics in that part of the city. [@1] Besides the two
 detentions, other people were identified as part of the proceedings. [@1] The
 seized items were added to the case, which has the involvement of the Fiscal
@@ -72,4 +71,3 @@ Unit. [@1]
 The municipal shelter runs a canteen attended by children and older people. [@1]
 It currently also gives temporary lodging to families and people evacuated by
 flooding, amid the declared water emergency in Victoria. [@1]
-
