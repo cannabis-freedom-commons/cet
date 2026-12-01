@@ -120,26 +120,28 @@ sources:
     publisher: Rai Südtirol
     date: 2026-11-24
     language: de
-open_questions:
-    - No weight is given for hashish alone; the 70 kg is a combined cocaine-and-hashish figure covering just over a year of trafficking, not a single seizure.
-    - No total weight is given for drugs seized in the 24 November operation.
-    - The three million euros is the investigators' estimate of turnover, not a value placed on goods seized.
-    - The figure of over 54,000 euros in cash appears in one account only.
-    - The reports were published while the measures were still being executed and do not say how many of the 31 had been carried out by then.
-    - No court outcome, plea or trial date is reported; the case was at the preliminary investigation stage and the suspects are presumed innocent.
-    - Accounts differ on whether all 31 suspects were detained or 20 were jailed with 11 placed under a reporting obligation.
+  - title: Große Anti-Drogen-Razzia in Bozen - Südtirol Heute vom 24.11.2026 - ORF ON
+    url: https://on.orf.at/video/14349210/16192947/grosse-anti-drogen-razzia-in-bozen-suedtirol-heute-vom-24112026
+    publisher: ORF ON
+    date: 2026-11-24
+    language: de
+  - title: Eseguite 31 misure cautelari. Azzerato un business della droga da oltre 3 milioni di euro
+    url: https://www.agenpress.it/2026/11/24/eseguite-31-misure-cautelari-azzerato-un-business-della-droga-da-oltre-3-milioni-di-euro/
+    publisher: Agenpress
+    date: 2026-11-24
+    language: it
 ---
 
 Guardia di Finanza officers executed 31 pre-trial measures at dawn in Bolzano on
 24 November 2026 in an operation named Scarabeo against three groups accused of
-drug trafficking. [@6,11] Twenty were ordered held in prison and eleven placed
-under an obligation to report to the judicial police. [@6,8,9] The 31 were Italian
+drug trafficking. [@6,11,12,13] Twenty were ordered held in prison and eleven placed
+under an obligation to report to the judicial police. [@6,8,9,13] The 31 were Italian
 and foreign citizens, most of them Tunisian, suspected of belonging to three
 criminal associations. [@6] The orders were issued by the preliminary
 investigation judge of the Trento court at the request of the district
 anti-mafia and anti-terrorism directorate. [@4,9] More than 100 finance police
 took part, with the Baschi Verdi, drug-sniffing dog units, a helicopter and
-organised-crime specialists. [@7,8,10,11] ORF's evening news reported a large anti-drug
+organised-crime specialists. [@7,8,10,11,13] ORF's evening news reported a large anti-drug
 raid at dawn in Bolzano with more than 100 finance police officers against a
 network said to have sold cocaine and hashish. [@1]
 
@@ -155,6 +157,6 @@ even in the gas system. [@3] Searches were under way in Alto Adige and in other
 regions. [@2,8,9]
 
 Investigators estimate the groups moved about 70 kg of cocaine and hashish in
-just over a year, earning more than 3 million euros. [@6,8,9,11] The groups also
+just over a year, earning more than 3 million euros. [@6,8,9,11,13] The groups also
 supported the families of arrested members and paid their legal costs. [@6,8,10] Investigators identified suspected cashiers who managed the drug proceeds and periodically sent large sums abroad. [@10] The
 case was at the preliminary investigation stage. [@6,8]
