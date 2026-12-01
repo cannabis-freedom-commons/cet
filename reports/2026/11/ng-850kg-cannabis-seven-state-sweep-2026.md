@@ -62,6 +62,10 @@ sources:
     url: https://ndlea.gov.ng/blog/ex-convict-78-yr-old-grandpa-74-yr-old-grandma-couple-arrested-over-colos-skunk
     publisher: NDLEA
     date: 2026-11-29
+  - title: NDLEA recovers large consignments of illicit drugs in seven states
+    url: https://gazettengr.com/ndlea-recovers-large-consignments-of-illicit-drugs-in-seven-states/
+    publisher: Peoples Gazette
+    date: 2026-11-29
 ---
 
 NDLEA officers arrested 78-year-old Iphiem Ndi with 4.5 kilograms of skunk at
@@ -71,9 +75,9 @@ retail sachets on 26 November 2026. [@2,3,5,6] Officers arrested Suli Saheed
 Adetokunbo, 52, and Zainab Akinloye, 49, with 85.2 kilograms of cannabis sativa
 on 26 November 2026. [@2,3,5] Officers intercepted 35-year-old Sodiq Ibrahim on the
 Mokwa–Jebba road with nine bags of cannabis sativa weighing 105.9 kilograms on
-23 November 2026. [@2,3,5] The nine bags were allegedly concealed among old scrap shoes. [@5] Officers arrested 59-year-old Bernard Adole on the
+23 November 2026. [@2,3,5] The nine bags were allegedly concealed among old scrap shoes. [@5,7] Officers arrested 59-year-old Bernard Adole on the
 Enugu–Onitsha Expressway at Ugwuoba with 1.6 kilograms of cannabis sativa among
-other drugs on 27 November 2026. [@2,3] The Ugwuoba haul also included 6.8kg of codeine, 109,884 tramadol capsules weighing 59.5kg, 2,000 pentazocine ampoules weighing 5kg and 245 grams of Rohypnol. [@6] Bankole, 46, had been sentenced to 14
+other drugs on 27 November 2026. [@2,3] The Ugwuoba haul also included 6.8kg of codeine, 109,884 tramadol capsules weighing 59.5kg, 2,000 pentazocine ampoules weighing 5kg and 245 grams of Rohypnol. [@6,7] Bankole, 46, had been sentenced to 14
 years in the United Kingdom for attempted murder before deportation and was held
 for producing colos, a synthetic strain of cannabis laced with rat poison. [@2,3] Bankole was deported to Nigeria following another robbery-related offence after his UK prison term. [@6] Bankole sources marshmallow used in colos production through associates abroad. [@6]
 
@@ -81,16 +85,16 @@ Officers raided Rilwan Bankole's residence in Festac on 27 November 2026 and
 recovered 14.31 kilograms of colos, also known as Colorado, and N2,750,000 cash.
 [@1,3,4,6] NDLEA commands in Lagos, Taraba, Ogun, Niger, Oyo, Ondo and Enugu recovered
 more than 850 kilograms of cannabis, plus codeine syrup, tramadol capsules and
-other drugs, in coordinated sweeps between 23 and 27 November 2026. [@1,3,4,5,6] The intended recipient of the codeine syrup consignment was subsequently arrested in a follow-up operation in Anambra state. [@6] Samuel Isabo, 59, Akachukwu Odika, 22, and Emmanuel Ukwenu, 40, were arrested in connection with the codeine syrup consignment. [@6] Officers intercepted a Chisco passenger bus along the Lagos–Ibadan expressway on 26 November conveying 1,800 bottles of codeine-based syrup. [@6] On the
+other drugs, in coordinated sweeps between 23 and 27 November 2026. [@1,3,4,5,6,7] The intended recipient of the codeine syrup consignment was subsequently arrested in a follow-up operation in Anambra state. [@6] Samuel Isabo, 59, Akachukwu Odika, 22, and Emmanuel Ukwenu, 40, were arrested in connection with the codeine syrup consignment. [@6] Officers intercepted a Chisco passenger bus along the Lagos–Ibadan expressway on 26 November conveying 1,800 bottles of codeine-based syrup. [@6] On the
 same day as the Festac raid, officers intercepted a white commercial bus at
 Ijora-Olopa, Lagos. [@1] A search of the bus led to the recovery of 41.7
 kilograms of cannabis sativa. [@1,3,4,5] The driver of the white commercial bus abandoned the vehicle and fled upon sighting the operatives. [@5] Officers seized 40.8 kilograms of cannabis at
-Kolajo-Olomi in Ibadan on 25 November 2026. [@2,3,4,5] Officers recovered 37 bags of
+Kolajo-Olomi in Ibadan on 25 November 2026. [@2,3,4,5,7] Officers recovered 37 bags of
 cannabis sativa weighing 560 kilograms at Ita-Ogbolu in Akure on 27 November
 2026. [@2,3,4,5] The 37-bag consignment was kept by Henry Akanu for onward loading to an unknown destination and was abandoned when he fled on sighting officers. [@6] The agency said the 37-bag consignment was linked to a suspect identified as Henry Akanu, who fled upon sighting the operatives. [@3] The couple's haul also included 250 grams of Colorado (colos) and 20
-grams of methamphetamine alongside the cannabis. [@1] Officers also seized an unregistered ash-coloured Toyota Camry from the couple. [@5]
+grams of methamphetamine alongside the cannabis. [@1] Officers also seized an unregistered ash-coloured Toyota Camry from the couple. [@5,7]
 
 NDLEA spokesman Femi Babafemi announced the arrests and seizures in a statement
-on Sunday. [@1] NDLEA Chairman Brig. Gen. Mohamed Buba Marwa commended officers
+on Sunday. [@1,7] NDLEA Chairman Brig. Gen. Mohamed Buba Marwa commended officers
 of the Lagos, Taraba, Ogun, Niger, Oyo, Ondo, Enugu and Anambra commands for the
 operations. [@2,3]
