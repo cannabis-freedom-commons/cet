@@ -41,32 +41,33 @@ sources:
     publisher: Elonce.com
     date: 2026-11-29
     language: es
+  - title: Tres detenidos y más de cien envoltorios de cocaína secuestrados en cuatro allanamientos
+    url: https://ahora.com.ar/policiales/allanamientos-microtrafico-concordia-tres-detenidos-cocaina
+    publisher: AHORA Entre Ríos
+    date: 2026-11-29
+    language: es
 open_questions:
-  - No weight was published for the single marijuana wrap, so no cannabis weight is recorded.
-  - Only the 29 November 2026 publication date is known; no separate calendar date was given for the raids beyond a 19:30 start.
-  - No names, charges or court outcome were reported for the three detained adults.
-  - The 108 cocaine wraps are excluded from cannabis figures; only the marijuana component counts as cannabis.
-  - The whole account rests on one Elonce report of the police statement; no second account or independent corroboration was found.
+    - No names, charges or court outcome were reported for the three detained adults.
+    - The 108 cocaine wraps are excluded from cannabis figures; only the marijuana component counts as cannabis.
 ---
 
 Three adults were detained in Concordia during a series of raids in a
-narcomenudeo investigation. [@1] The operation covered four homes located in the
+narcomenudeo investigation. [@1,2] The operation covered four homes located in the
 vicinity of Moreno and Néstor Garat streets. [@1] The police deployment began at
-about 19:30, according to the published information. [@1]
+about 19:30, according to the published information. [@1] The raids were carried out on Saturday 28 November. [@2]
 
-The main seizure consisted of 108 wraps containing cocaine hydrochloride. [@1]
+The main seizure consisted of 108 wraps containing cocaine hydrochloride. [@1,2]
 Officers also seized one wrap of marijuana during the searches carried out in
-Concordia. [@1] Among the items found were circular nylon cuttings, seals and
+Concordia. [@1] The single marijuana wrapper held 1.6 grams. [@2] Among the items found were circular nylon cuttings, seals and
 T-shirt-type bags used for portioning. [@1] Officers also seized scissors and a
 precision scale during the raids. [@1] Agents seized nine mobile phones in
-addition to the substances and fractioning elements. [@1] Officers also found
+addition to the substances and fractioning elements. [@1,2] Officers also found
 cash in an amount not specified in the police report. [@1]
 
 Guarantees Judge María G. Sero ordered the raids at the request of prosecutor
 Fabio Zabaleta. [@1] The División Drogas Peligrosas carried out the execution of
 the orders. [@1] All those detained were placed at the disposal of the
-intervening judiciary. [@1] Police said the procedures yielded positive results.
+intervening judiciary. [@1] Officers identified 14 people during the procedures, twelve men and two women, and three of the men were detained under Provincial Microtrafficking Law 10,566. [@2] Police said the procedures yielded positive results.
 [@1] Police linked the seized objects to an investigation into the alleged
 commercialization of narcotics. [@1] The case was driven by the prosecutor's
 office that had requested the measures. [@1]
-
