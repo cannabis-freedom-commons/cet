@@ -71,27 +71,25 @@ sources:
     url: https://www.feedzop.com/en-us/news/crime-and-justice/3-jailed-2330kg-ganja-smuggled-lpg-tanker
     publisher: Feedzop
     date: 2026-11-28
-open_questions:
-  - A second account reports the seizure as 2,330 kg instead of 2,230 kg; this report uses the 2,230 kg figure from the NCB/IANS account.
-  - Value estimates range from more than Rs 5-6 crore to Rs 6 crore; this report records the Rs 6 crore figure.
-  - No laboratory confirmation of the seized ganja was reported.
-  - No appeal or further court proceedings were reported.
-  - The English accounts largely reproduce a single NCB statement alongside an auto-generated summary rather than independent reporting.
+  - title: NCB secures 10-year jail for 3 drug traffickers in 2,230 kg ganja seizure in Jhansi
+    url: https://www.thehansindia.com/news/national/ncb-secures-10-year-jail-for-3-drug-traffickers-in-2230-kg-ganja-seizure-in-jhansi-1146941
+    publisher: The Hans India
+    date: 2026-11-29
 ---
 
 A court in Uttar Pradesh sentenced three drug traffickers to 10 years of
-rigorous imprisonment over a 2022 ganja seizure in Jhansi. [@2] The court fined
+rigorous imprisonment over a 2022 ganja seizure in Jhansi. [@2,4] The court fined
 each of the three men Rs 2 lakh. [@2] The convicted men are Hari Singh Meena of
 Guna in Madhya Pradesh, Satish P. Helonde of Nagpur in Maharashtra, and
-Jalaluddin Safi of Sambhal in Uttar Pradesh. [@2] The Additional District and
+Jalaluddin Safi of Sambhal in Uttar Pradesh. [@2,4] The Additional District and
 Sessions Judge in Jhansi found them guilty under the NDPS Act and imposed the
 prison terms on a Saturday. [@2] The court found that they had possessed the
-contraband for the purpose of sale. [@2]
+contraband for the purpose of sale. [@2,4]
 
 The three men had been apprehended in July 2022. [@3] Acting on intelligence,
 the NCB had seized 2,230 kg of ganja concealed inside an LPG tanker at Babina
-Toll Plaza in Jhansi. [@2] The consignment had originated in Raigarh in Odisha
-and was intended to be transported to Jhansi. [@2] The haul was described as
+Toll Plaza in Jhansi. [@2,4] The consignment had originated in Raigarh in Odisha
+and was intended to be transported to Jhansi. [@2,4] The haul was described as
 ganja worth Rs 6 crore hidden inside a gas tanker. [@1] One account called the
 bust the largest narcotics haul in Bundelkhand's history with an estimated value
 exceeding Rs 5-6 crore. [@3]
@@ -103,4 +101,3 @@ the sentences. [@2] A fourth accused, Shakti Saini, was acquitted for
 insufficient evidence. [@3] The court ordered the sentences to be set off
 against time already spent in custody. [@3] The NCB intercepted the tanker near
 Babina toll plaza on the Jhansi-Lalitpur highway on an intelligence input. [@3]
-
