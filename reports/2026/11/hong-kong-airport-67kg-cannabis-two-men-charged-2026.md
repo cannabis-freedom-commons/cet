@@ -64,6 +64,11 @@ sources:
     url: https://www.info.gov.hk/gia/general/202611/29/P2026112900534.htm
     publisher: Government of the Hong Kong Special Administrative Region
     date: 2026-11-29
+  - title: 海關機場檢市值約143萬元大麻花　兩內地男旅客被捕
+    url: https://news.rthk.hk/rthk/ch/component/k2/1879679-20261129.htm
+    publisher: RTHK
+    date: 2026-11-29
+    language: zh
 open_questions:
   - The 6.7 kg weight and the $1.43 million value are Customs estimates described as about, with no exact figure published.
   - The material is described only as suspected cannabis buds, with no laboratory confirmation reported.
@@ -75,16 +80,16 @@ open_questions:
 Hong Kong Customs arrested two mainland Chinese men, aged 45 and 51, at the
 airport on 28 November 2026 after finding about 6.7 kg of suspected cannabis in
 the younger man's luggage. [@2] The 45-year-old had arrived from Ho Chi Minh
-City, Vietnam, and the 51-year-old had arrived from Bangkok, Thailand. [@1]
+City, Vietnam, and the 51-year-old had arrived from Bangkok, Thailand. [@1,4]
 During customs clearance, officers found the batch of suspected cannabis buds in
-the baggage of the 45-year-old man. [@1] The 45-year-old man and the 51-year-old
+the baggage of the 45-year-old man. [@1,4] The 45-year-old man and the 51-year-old
 man connected to the case were subsequently arrested. [@1] The arrested persons
 have been jointly charged with one count of trafficking in a dangerous drug.
-[@1] The case was to be brought up at the West Kowloon Magistrates’ Court on 30
+[@1,4] The case was to be brought up at the West Kowloon Magistrates’ Court on 30
 November. [@1]
 
-Officers seized about 6.7 kilograms of suspected cannabis buds in the case. [@1]
-Customs put the total estimated market value at about $1.43 million. [@3] The
+Officers seized about 6.7 kilograms of suspected cannabis buds in the case. [@1,4]
+Customs put the total estimated market value at about $1.43 million. [@3,4] The
 drugs were described as suspected cannabis buds. [@1]
 
 Customs said it would continue stepping up enforcement against drug trafficking
@@ -92,4 +97,3 @@ through intelligence analysis. [@1] Customs said it would keep focusing on
 passengers from high-risk regions for clearance checks. [@1] Trafficking in a
 dangerous drug carries a maximum penalty of a $5 million fine and life
 imprisonment. [@1]
-
