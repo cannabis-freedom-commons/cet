@@ -513,14 +513,19 @@ sources:
     publisher: watson
     date: 2026-11-29
     language: de
+  - title: 'Impactante hallazgo en España: Un megabunker de marihuana en el lugar menos pensado'
+    url: https://www.gentedesalta.com/mundo/impactante-hallazgo-espana-megabunker-marihuana-lugar-menos-pensado-n14473
+    publisher: Gente de Salta
+    date: 2026-11-29
+    language: es
 ---
 
 Guardia Civil officers arrested five people and kept three others under
 investigation. [@1,4,5,6,8,10,11,12,13,14,19,20,22,23,24,25,26,27,29,30,32,33,34,36,38,39,41,43,44,45,46,47,51,52,53,54,55,57,58,60,62,63,65,66,68,69,70,72,74,75,76,77,78] The find was in Las Gabias, near Granada, where officers
 uncovered a sophisticated underground structure for growing and processing
-marijuana, concealed beneath a children's play park. [@1,5,6,8,10,14,16,19,20,21,22,23,24,25,26,27,28,30,31,32,33,35,39,42,43,44,46,49,50,53,54,55,58,59,61,62,63,64,67,69,70,71,72,74,77] The alleged head of
+marijuana, concealed beneath a children's play park. [@1,5,6,8,10,14,16,19,20,21,22,23,24,25,26,27,28,30,31,32,33,35,39,42,43,44,46,49,50,53,54,55,58,59,61,62,63,64,67,69,70,71,72,74,77,79] The alleged head of
 the organisation was remanded in custody. [@1,6,7,8,12,13,15,17,19,20,21,22,23,25,37,57,68,76] One of the five arrested people was already in prison, while the other four remained at the disposal of the judicial authorities. [@37] The operation was named
-Nazarí-Sabika 04. [@1,4,6,7,10,11,13,15,17,19,21,22,25,38,39,47,53,55,58,61] It was carried out on 17 November after more than a year
+Nazarí-Sabika 04. [@1,4,6,7,10,11,13,15,17,19,21,22,25,38,39,47,53,55,58,61,79] It was carried out on 17 November after more than a year
 of investigation and comprised 13 searches at properties in Granada city,
 Albolote, Jun, Las Gabias and Maracena. [@2,4,9,13,14,18,19,22,25,27,32,37,40,56,57] A second account dates the same
 searches to 17 November and lists the same five municipalities. [@3]
@@ -534,10 +539,10 @@ lighting, ventilation and climate control. [@1,4,6,8,10,11,12,13,14,15,19,20,22,
 as the largest and most sophisticated illegal growing bunker found to date in
 Granada province. [@1,6,7,8,10,12,13,14,15,18,19,20,22,23,25,46,55,65,69,72,76] Across the searches officers seized 2,479 marijuana
 plants from three plantations, two cars, two vans, a caravan, a trailer, a stun
-gun and 22,970 euros in banknotes. [@1,4,5,6,7,8,11,13,14,15,17,19,20,22,25,26,29,30,34,36,37,38,40,42,43,44,45,47,51,55,56,57,58,60,61,64,67,69,70,74,75] They also sealed a commercial grow shop
+gun and 22,970 euros in banknotes. [@1,4,5,6,7,8,11,13,14,15,17,19,20,22,25,26,29,30,34,36,37,38,40,42,43,44,45,47,51,55,56,57,58,60,61,64,67,69,70,74,75,79] They also sealed a commercial grow shop
 whose value investigators put at several million euros. [@1,6,7,8,11,13,14,15,19,22,25,30,45,68,76] A power tower
 supplied the plantation through an illegal grid connection whose load equalled
-the consumption of about 100 homes. [@1,6,7,8,10,13,15,20,22,25,26,27,28,30,32,33,36,40,44,45,46,51,52,54,60,61,63,69,70]
+the consumption of about 100 homes. [@1,6,7,8,10,13,15,20,22,25,26,27,28,30,32,33,36,40,44,45,46,51,52,54,60,61,63,69,70,79]
 
 Those detained and under investigation were suspected of cultivating and
 processing drugs, electricity fraud, unlawful possession of a prohibited weapon
