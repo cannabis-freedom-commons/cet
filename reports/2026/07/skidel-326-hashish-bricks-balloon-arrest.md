@@ -56,18 +56,15 @@ sources:
     publisher: Гродно Плюс
     date: 2026-07-09
     language: ru
-open_questions:
-  - No separate date for the forest loading or Skidel detention was published; 8 July 2026 is the publication date and is used as the incident date, while the later Ministry account places the balloon launches on a June night.
-  - The number of people detained in the forest and in the Audi was not stated, so only the named 66-year-old courier is counted as arrested.
-  - No weight for the 326 hashish bricks was published, so the 25 kg cannabis figure comes from the later breakdown of 11 kg seized from the courier plus a 14 kg forest cache.
-  - The 60 kg figure is the stated capacity of the car hideout, not a seized cannabis weight, and is not counted in figures.
-  - The reported $4 million valuation, about 40 kg of 4-CMC and other synthetic amounts cover the combined or synthetic part of the case and are left out of cannabis figures.
-  - Claims that Polish and Ukrainian security services supervised laboratories in Poland are unverified police claims and are not stated as fact.
-  - The fish-farm package was described as holding more than 320 briquettes of hashish and synthetics together, while a separate count gave 326 hashish bricks for a balloon load, leaving the exact hashish share of that load unclear.
+  - title: 'МВД Беларуси пресекло крупный наркоканал из Польши: изъято 60 кг психотропов стоимостью $4 млн'
+    url: https://4esnok.by/novosti/mvd-belarusi-preseklo-krupnyj-narkokanal-iz-polshi-izyato-60-kg-psihotropov-stoimostju-4-mln/
+    publisher: 4esnok.by
+    date: 2026-07-09
+    language: ru
 ---
 
 Police detained 66-year-old Belarusian Valery Smolensky from Lepel after he went
-to a forest to load drugs. [@1] Officers watched his every step and arrested him
+to a forest to load drugs. [@1,5] Officers watched his every step and arrested him
 red-handed as soon as he drove out of the forest onto the road. [@1,4] Officers
 also detained the people who were in the forest and in a nearby car, described
 as previously convicted for drug trafficking. [@1] The Interior Ministry
@@ -85,8 +82,8 @@ mobile operator. [@1,4] Forensic experts confirmed that the brown substance in t
 seized lot was the dangerous narcotic hashish. [@1]
 
 Belarus was used as a transit corridor with Russia as the final delivery point.
-[@2,4] Police presented the case as Belarus used as a transit corridor for
-delivery onward to Russia and valued the transit lot at $4 million. [@1] Police
+[@2,4,5] Police presented the case as Belarus used as a transit corridor for
+delivery onward to Russia and valued the transit lot at $4 million. [@1,5] Police
 said the balloons were fitted with a GPS tracker and mobile phone, met by local
 accomplices, and couriers such as Valery were to carry the drugs on to Russia,
-mainly synthetics. [@1]
+mainly synthetics. [@1,5]
