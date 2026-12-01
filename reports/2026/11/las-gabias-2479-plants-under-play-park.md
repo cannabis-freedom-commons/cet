@@ -437,10 +437,17 @@ sources:
     url: https://www.facebook.com/BBCnewsHindi/videos/%E0%A4%AF%E0%A4%B9%E0%A4%BE%E0%A4%82-%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A5%87%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%89%E0%A4%82%E0%A4%A1-%E0%A4%95%E0%A5%87-%E0%A4%A8%E0%A5%80%E0%A4%9A%E0%A5%87-%E0%A4%B9%E0%A5%8B-%E0%A4%B0%E0%A4%B9%E0%A5%80-%E0%A4%A5%E0%A5%80-%E0%A4%97%E0%A4%BE%E0%A4%82%E0%A4%9C%E0%A5%87-%E0%A4%95%E0%A5%80-%E0%A4%96%E0%A5%87%E0%A4%A4%E0%A5%80-%E0%A4%B9%E0%A4%9C%E0%A4%BC%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82-%E0%A4%AA%E0%A5%8C%E0%A4%A7%E0%A5%87-%E0%A4%B9%E0%A5%81%E0%A4%8F-%E0%A4%9C%E0%A4%BC%E0%A4%AC%E0%A5%8D%E0%A4%A4%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A5%87%E0%A4%A8-%E0%A4%95%E0%A5%87-/2706612219751494/
     publisher: BBC News Hindi
     language: hi
+  - title: Pod otroškim igriščem odkrili ogromen bunker za gojenje konoplje | 24ur.com
+    url: https://www.24ur.com/novice/tujina/aretacije-granada.html
+    publisher: 24ur.com
+    date: 2026-11-29
+    language: sl
+open_questions:
+  - The 24ur account summarises the seized vehicles as two cars, a van and a trailer, while the report lists two cars, two vans, a caravan and a trailer.
 ---
 
 Guardia Civil officers arrested five people and kept three others under
-investigation. [@1,4,5,6,8,10,11,12,13,14,19,20,22,23,24,25,26,27,29,30,32,33,34,36,38,39,41,43,44,45,46,47,51,52,53,54,55,57,58,60,62,63] The find was in Las Gabias, near Granada, where officers
+investigation. [@1,4,5,6,8,10,11,12,13,14,19,20,22,23,24,25,26,27,29,30,32,33,34,36,38,39,41,43,44,45,46,47,51,52,53,54,55,57,58,60,62,63,65] The find was in Las Gabias, near Granada, where officers
 uncovered a sophisticated underground structure for growing and processing
 marijuana, concealed beneath a children's play park. [@1,5,6,8,10,14,16,19,20,21,22,23,24,25,26,27,28,30,31,32,33,35,39,42,43,44,46,49,50,53,54,55,58,59,61,62,63,64] The alleged head of
 the organisation was remanded in custody. [@1,6,7,8,12,13,15,17,19,20,21,22,23,25,37,57] One of the five arrested people was already in prison, while the other four remained at the disposal of the judicial authorities. [@37] The operation was named
@@ -453,10 +460,10 @@ The entrance was camouflaged under artificial turf with a swing, a playhouse and
 a small mat, while the rest of the ground was covered with decorative white
 stone. [@1,6,7,8,10,11,13,15,19,21,22,23,25,30,31,32,38,39,49,53,57,59,63] Beneath the turf a hydraulic folding gate opened onto a ramp
 allowing vehicles into a bunker of about 180 square metres and five metres high.
-[@1,6,8,10,12,13,14,16,19,21,22,23,25,27,30,32,33,34,38,42,45,48,49,51,53,54,59,60,61,63] The gate also had a small square hatch for manually operating its opening mechanism. [@47] Two rooms inside held 1,954 cannabis plants and were equipped with
+[@1,6,8,10,12,13,14,16,19,21,22,23,25,27,30,32,33,34,38,42,45,48,49,51,53,54,59,60,61,63,65] The gate also had a small square hatch for manually operating its opening mechanism. [@47,65] Two rooms inside held 1,954 cannabis plants and were equipped with
 lighting, ventilation and climate control. [@1,4,6,8,10,11,12,13,14,15,19,20,22,25,26,27,28,29,32,34,36,39,45,46,51,52,53,54,55,57,60,61,62] The Guardia Civil described it
 as the largest and most sophisticated illegal growing bunker found to date in
-Granada province. [@1,6,7,8,10,12,13,14,15,18,19,20,22,23,25,46,55] Across the searches officers seized 2,479 marijuana
+Granada province. [@1,6,7,8,10,12,13,14,15,18,19,20,22,23,25,46,55,65] Across the searches officers seized 2,479 marijuana
 plants from three plantations, two cars, two vans, a caravan, a trailer, a stun
 gun and 22,970 euros in banknotes. [@1,4,5,6,7,8,11,13,14,15,17,19,20,22,25,26,29,30,34,36,37,38,40,42,43,44,45,47,51,55,56,57,58,60,61,64] They also sealed a commercial grow shop
 whose value investigators put at several million euros. [@1,6,7,8,11,13,14,15,19,22,25,30,45] A power tower
