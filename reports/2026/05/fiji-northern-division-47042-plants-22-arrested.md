@@ -57,17 +57,16 @@ sources:
     url: https://www.fijivillage.com/p/90-arrested-in-police-and-rfmf-ops-more-than-47-000-marijuana-plants-seized-c37d67/
     publisher: Fijivillage
     date: 2026-05-26
-open_questions:
-    - The article gives no separate dates for the farm seizures; 26 May 2026, the date of the ministerial statement and publication, is used as the incident date.
-    - No locations for the 93 farms, and no plant weight, area, value or laboratory confirmation were published.
-    - No charges, identities or court outcomes were reported for the 22 arrested people.
-    - The 68 arrests in the Central and Eastern divisions involved methamphetamine, other illicit drugs and proceeds of crime and are excluded from the cannabis figures.
+  - title: Joint operations target northern drug farms
+    url: https://www.fbcnews.com.fj/news/joint-operations-target-northern-drug-farms/
+    publisher: FBC News
+    date: 2026-05-26
 ---
 
 More than 47,000 marijuana plants were seized in Fiji's Northern Division during
-joint police and military operations against illicit drugs. [@1,2] A joint
+joint police and military operations against illicit drugs. [@1,2,5] A joint
 operation by the Fiji Police Force and the Republic of Fiji Military Forces
-seized the plants from 93 farms in the Northern Division. [@1] A joint Fiji
+seized the plants from 93 farms in the Northern Division. [@1,5] A joint Fiji
 Police Force and Republic of Fiji Military Forces operation seized a total of
 47,042 marijuana plants from 93 farms in the Northern Division, with 22 people
 arrested. [@1,3,4]
@@ -79,6 +78,6 @@ developments under the National Joint Enforcement Centre. [@1]
 
 Separately, Naivalurua said 68 people had been arrested in the Central and
 Eastern divisions for possession of methamphetamine, other illicit drugs and
-proceeds of crime during roadblocks and other searches. [@1,2,3,4] Naivalurua assured
+proceeds of crime during roadblocks and other searches. [@1,2,3,4,5] Naivalurua assured
 that the Fiji Police Force remained fully in control of ongoing intelligence-led
 operations against illicit drug networks and transnational organised crime. [@1,4]
