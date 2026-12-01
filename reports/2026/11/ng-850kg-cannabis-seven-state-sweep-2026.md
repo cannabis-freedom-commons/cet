@@ -66,10 +66,14 @@ sources:
     url: https://gazettengr.com/ndlea-recovers-large-consignments-of-illicit-drugs-in-seven-states/
     publisher: Peoples Gazette
     date: 2026-11-29
+  - title: 'Rat Poison In Colos: NDLEA Arrests UK Deportee, 78-Year-Old Grandpa, 74-Year-Old Grandma'
+    url: https://persecondnews.com/2026/11/29/rat-poison-in-colos-ndlea-arrests-uk-deportee-78-year-old-grandpa-74-year-old-grandma/
+    publisher: Per Second News
+    date: 2026-11-29
 ---
 
 NDLEA officers arrested 78-year-old Iphiem Ndi with 4.5 kilograms of skunk at
-Gembu in Sardauna Local Government Area on 25 November 2026. [@2,3,4,5,6] The septuagenarian reportedly told investigators that he had been involved in the illicit drug trade for more than 40 years. [@3] Officers
+Gembu in Sardauna Local Government Area on 25 November 2026. [@2,3,4,5,6,8] The septuagenarian reportedly told investigators that he had been involved in the illicit drug trade for more than 40 years. [@3] Officers
 arrested 74-year-old Abidemi Ajiun in Abeokuta with 587 grams of skunk sold in
 retail sachets on 26 November 2026. [@2,3,5,6] Officers arrested Suli Saheed
 Adetokunbo, 52, and Zainab Akinloye, 49, with 85.2 kilograms of cannabis sativa
@@ -83,12 +87,12 @@ for producing colos, a synthetic strain of cannabis laced with rat poison. [@2,3
 
 Officers raided Rilwan Bankole's residence in Festac on 27 November 2026 and
 recovered 14.31 kilograms of colos, also known as Colorado, and N2,750,000 cash.
-[@1,3,4,6] NDLEA commands in Lagos, Taraba, Ogun, Niger, Oyo, Ondo and Enugu recovered
+[@1,3,4,6,8] NDLEA commands in Lagos, Taraba, Ogun, Niger, Oyo, Ondo and Enugu recovered
 more than 850 kilograms of cannabis, plus codeine syrup, tramadol capsules and
-other drugs, in coordinated sweeps between 23 and 27 November 2026. [@1,3,4,5,6,7] The intended recipient of the codeine syrup consignment was subsequently arrested in a follow-up operation in Anambra state. [@6] Samuel Isabo, 59, Akachukwu Odika, 22, and Emmanuel Ukwenu, 40, were arrested in connection with the codeine syrup consignment. [@6] Officers intercepted a Chisco passenger bus along the Lagos–Ibadan expressway on 26 November conveying 1,800 bottles of codeine-based syrup. [@6] On the
+other drugs, in coordinated sweeps between 23 and 27 November 2026. [@1,3,4,5,6,7] The intended recipient of the codeine syrup consignment was subsequently arrested in a follow-up operation in Anambra state. [@6,8] Samuel Isabo, 59, Akachukwu Odika, 22, and Emmanuel Ukwenu, 40, were arrested in connection with the codeine syrup consignment. [@6,8] Officers intercepted a Chisco passenger bus along the Lagos–Ibadan expressway on 26 November conveying 1,800 bottles of codeine-based syrup. [@6,8] On the
 same day as the Festac raid, officers intercepted a white commercial bus at
-Ijora-Olopa, Lagos. [@1] A search of the bus led to the recovery of 41.7
-kilograms of cannabis sativa. [@1,3,4,5] The driver of the white commercial bus abandoned the vehicle and fled upon sighting the operatives. [@5] Officers seized 40.8 kilograms of cannabis at
+Ijora-Olopa, Lagos. [@1,8] A search of the bus led to the recovery of 41.7
+kilograms of cannabis sativa. [@1,3,4,5,8] The driver of the white commercial bus abandoned the vehicle and fled upon sighting the operatives. [@5] Officers seized 40.8 kilograms of cannabis at
 Kolajo-Olomi in Ibadan on 25 November 2026. [@2,3,4,5,7] Officers recovered 37 bags of
 cannabis sativa weighing 560 kilograms at Ita-Ogbolu in Akure on 27 November
 2026. [@2,3,4,5] The 37-bag consignment was kept by Henry Akanu for onward loading to an unknown destination and was abandoned when he fled on sighting officers. [@6] The agency said the 37-bag consignment was linked to a suspect identified as Henry Akanu, who fled upon sighting the operatives. [@3] The couple's haul also included 250 grams of Colorado (colos) and 20
