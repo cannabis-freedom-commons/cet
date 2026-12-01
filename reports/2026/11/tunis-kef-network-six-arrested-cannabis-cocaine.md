@@ -38,28 +38,26 @@ sources:
     publisher: JawharaFM
     date: 2026-11-25
     language: ar
-open_questions:
-  - No weight or separate amounts were reported for the seized cannabis and cocaine, so no cannabis quantity is recorded.
-  - No separate date was given for the raid; 25 November 2026 is the article publication date and is used as the incident date.
-  - The number and identities of the traffickers stopped earlier at the entrance to El Kef were not reported.
-  - No charges, court decision or further outcome beyond detention had been reported.
-  - The whole account rests on a single JawharaFM correspondent report.
+  - title: شبكة ترويج المخدرات بالكاف.. الاطاحة بعدد من العناصر بتونس العاصمة
+    url: https://www.alchourouk.com/index.php/article/%D8%B4%D8%A8%D9%83%D8%A9-%D8%AA%D8%B1%D9%88%D9%8A%D8%AC-%D8%A7%D9%84%D9%85%D8%AE%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D9%83%D8%A7%D9%81-%D8%A7%D9%84%D8%A7%D8%B7%D8%A7%D8%AD%D8%A9-%D8%A8%D8%B9%D8%AF%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D8%B5%D8%B1-%D8%A8%D8%AA%D9%88%D9%86%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9
+    publisher: Al Chourouk
+    date: 2026-11-25
+    language: ar
 ---
 
 After drug traffickers were stopped at the entrance to the city of El Kef the
 previous week, police monitored and identified the residences of the remaining
-suspects in a drug network operating between Tunis and El Kef. [@1] Judicial
+suspects in a drug network operating between Tunis and El Kef. [@1,2] Judicial
 police officers of the Kef National Security District, in coordination with
 officers of the Bab Bhar National Security District in Tunis, raided a rented
-house in Tunis. [@1]
+house in Tunis. [@1,2]
 
 In the raid officers arrested the remaining suspects, five young men and a girl,
-for trafficking drugs between Tunis and El Kef. [@1] Officers seized a quantity
+for trafficking drugs between Tunis and El Kef. [@1,2] Officers seized a quantity
 of cannabis and cocaine in the same operation, with no weight or separate amount
-reported for either drug. [@1]
+reported for either drug. [@1,2]
 
 The case was referred to the Tunis territorial public prosecution, which ordered
 the six detained suspects held for completion of the remaining legal procedures.
-[@1] No charges, court decision or further outcome for the six detainees had
+[@1,2] No charges, court decision or further outcome for the six detainees had
 been reported at the time of publication. [@1]
-
