@@ -42,27 +42,31 @@ sources:
     publisher: TiempoSur
     date: 2026-11-28
     language: es
+  - title: Incautan cannabis en cigarrillo y gomitas en encomienda en El Calafate
+    url: https://lu17.com/contenido/159704/incautan-cannabis-en-cigarrillo-y-gomitas-en-encomienda-en-el-calafate
+    publisher: LU17
+    date: 2026-11-29
+    language: es
 open_questions:
-  - No weight or volume was published for the cannabis in the bag, the cigarette or the gummies.
-  - No separate date for the inspection was given; 28 November 2026 is the publication date and is used as the incident date.
-  - No arrest, recipient, charge or court outcome was reported.
-  - The nature of the second bag of solid pieces that tested negative was not identified.
-  - The account rests on a single outlet report; no agency statement was opened.
+    - No weight or volume was published for the cannabis in the bag, the cigarette or the gummies.
+    - No separate date for the inspection was given; 28 November 2026 is the publication date and is used as the incident date.
+    - No arrest, recipient, charge or court outcome was reported.
+    - The nature of the second bag of solid pieces that tested negative was not identified.
+    - Both accounts reproduce the same police procedure; no agency statement was opened.
 ---
 
 Officers of the Narcocriminalidad division and the El Calafate canine section
 carried out the inspection in a commercial shop used for dispatching parcels on
 Flavio Gago street in the tourist town of El Calafate, during preventive checks
-of loads and parcels. [@1] During the preventive patrol with detector dogs Vogel
+of loads and parcels. [@1,2] During the preventive patrol with detector dogs Vogel
 and Alma, the dogs gave a passive alert on a parcel that had come from Buenos
-Aires province. [@1] Officers then called in the Rio Gallegos prosecutor's
+Aires province. [@1,2] Officers then called in the Rio Gallegos prosecutor's
 office, and auxiliary prosecutor Adriana M. Vega authorized them to open the
-package. [@1]
+package. [@1,2]
 
 Inside the package they found a bag of plant material, a handmade cigarette and
-two edible gummies. [@1] Field reagent tests on those three items came back
+two edible gummies. [@1,2] Field reagent tests on those three items came back
 positive for cannabis sativa, while a separate bag of solid pieces in the same
-parcel tested negative. [@1] Following the orders of the prosecutor's office in
+parcel tested negative. [@1,2] Following the orders of the prosecutor's office in
 charge of the case, officers formally seized the parcel and all the substances
 found so the judicial proceedings could continue. [@1]
-
