@@ -60,6 +60,11 @@ sources:
     url: https://www.nst.com.my/amp/news/nation/2026/11/1588569/4-held-rm9600-ganja-raid-kedah
     publisher: New Straits Times
     date: 2026-11-29
+  - title: Geng Tok Wan tumpas, ganja lebih 3kg dirampas
+    url: https://www.astroawani.com/video/geng-tok-wan-tumpas-ganja-lebih-3kg-dirampas
+    publisher: Astro Awani
+    date: 2026-11-29
+    language: ms
 media:
   - kind: photo
     url: https://www.hmetro.com.my/mutakhir/2026/11/1442388/empat-lelaki-disyaki-anggota-geng-tok-wan-ditahan-kegiatan-pengedaran-ganja
@@ -71,7 +76,7 @@ open_questions:
 ---
 
 Police detained four men aged 43, 51, 61 and 67 in a raid on a house on Jalan
-Bukit Wang, Kampung Manggol in Jitra on Tuesday. [@1,2,3] The raid was carried out
+Bukit Wang, Kampung Manggol in Jitra on Tuesday. [@1,2,3,5] The raid was carried out
 at about 9.50 pm by officers of the Kubang Pasu District Police Narcotics Crime
 Investigation Division acting on intelligence information. [@1] All four men,
 described as members of a group known as Geng Tok Wan, tested positive for
@@ -86,7 +91,7 @@ black-red plastic package containing three taped plastic packages of compressed
 plant material suspected to be cannabis weighing 3.119 kg. [@1,2,3] In the same raid
 officers also found cannabis flower weighing 8.58 grams and another package of
 compressed suspected cannabis weighing 51.45 grams. [@1,2,4] Police put the total
-seizure at about 3.179 kg with an estimated value of RM9,600. [@1,3] Police said the seized drugs could have supplied about 3,000 drug users. [@2] Two other
+seizure at about 3.179 kg with an estimated value of RM9,600. [@1,3,5] Police said the seized drugs could have supplied about 3,000 drug users. [@2] Two other
 drug packages were found in the living room where the three other suspects had
 gathered, believed to be smoking and packing drugs. [@1,4]
 
