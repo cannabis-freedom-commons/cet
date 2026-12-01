@@ -210,6 +210,11 @@ sources:
     publisher: Вот Так
     date: 2026-10-15
     language: ru
+  - title: Стало известно, что грозит Navai по делу о перевозке наркотиков
+    url: https://tv.mail.ru/news/141307-stalo-izvestno-chto-grozit-navai-po-delu-o-perevozke-narkotikov/
+    publisher: ТВ Mail
+    date: 2026-10-15
+    language: ru
 media:
   - kind: photo
     url: https://news.ru/culture/navai-arestovali-po-delu-o-kontrabande-narkotikov-v-kazahstane
@@ -221,13 +226,11 @@ media:
     media_url: https://cdn-img.ura.news/553/313/e36dc18e-69c2-4156-b41e-c19832b6da62/h4y3tm/M-760.1.5.webp
     publisher: URA.RU
     caption: 'Photo of Russian rapper Navai Bakirov published with the report of his arrest in Kazakhstan. Photo: Razmik Zakaryan / URA.RU'
-open_questions:
-  - 'The second charge is described differently: TV Mail calls it illegal storage of narcotics, while the report''s other accounts describe unlawful transportation without intent to sell.'
 ---
 
 Police and border guards detained the Russian rapper Navai, real name Navai Bakirov, at the Korday
 checkpoint as he entered Kazakhstan by car from Kyrgyzstan on 13 October 2026.
-[@1,3,4,5,7,9,10,11,12,15,17,21,22,23,27,28,29,30,32,33,34] The border guards who detained him were from the National Security Committee's border service. [@34] Navai was 30 years old. [@26] Mash reported that shortly before the border check he moved into the driver's seat, replacing another person. [@25] The car searched at the checkpoint was a Mercedes-Benz with Kazakh plates. [@25] His manager and driver were with him. [@2,3,4,8,16,20,27,31,33] The two men with him were his director Rauf Gusanov and the car's renter, Khalmurad Manapov. [@20,22] A service dog named
+[@1,3,4,5,7,9,10,11,12,15,17,21,22,23,27,28,29,30,32,33,34,36] The border guards who detained him were from the National Security Committee's border service. [@34] Navai was 30 years old. [@26] Mash reported that shortly before the border check he moved into the driver's seat, replacing another person. [@25] The car searched at the checkpoint was a Mercedes-Benz with Kazakh plates. [@25] His manager and driver were with him. [@2,3,4,8,16,20,27,31,33,36] The two men with him were his director Rauf Gusanov and the car's renter, Khalmurad Manapov. [@20,22] A service dog named
 Atlas reacted to the car, and officers found a narcotic substance in the pocket of the driver's seat
 [@1,3,4,6,7,9,11,13,18,21,33], along with a bag with rolling papers and a grinder. [@2,4,18] Journalist Mikhail
 Kozachkov wrote that it was 2.5 g of marijuana [@7,10,11,15,18,19,34]; Baza, citing checkpoint staff, claimed 10
