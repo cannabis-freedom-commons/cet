@@ -101,10 +101,14 @@ sources:
     url: https://apexnewsexclusive.com/2026/11/ndlea-arrests-septuagenarians-ex-convict-in-nationwide-drug-crackdown-recovers-over-850kg-of-cannabis-109000-tramadol-capsules-1800-bottles-of-codeine-syrup/
     publisher: Apex News Exclusive
     date: 2026-11-29
+  - title: NDLEA nabs two septuagenarians, ex-convict in drug raids
+    url: https://dailypost.ng/2026/11/29/ndlea-nabs-two-septuagenarians-ex-convict-in-drug-raids/
+    publisher: Daily Post Nigeria
+    date: 2026-11-29
 ---
 
 NDLEA officers arrested 78-year-old Iphiem Ndi with 4.5 kilograms of skunk at
-Gembu in Sardauna Local Government Area on 25 November 2026. [@2,3,4,5,6,8,9,10,11,14,15,16] The septuagenarian reportedly told investigators that he had been involved in the illicit drug trade for more than 40 years. [@3] Officers
+Gembu in Sardauna Local Government Area on 25 November 2026. [@2,3,4,5,6,8,9,10,11,14,15,16,17] The septuagenarian reportedly told investigators that he had been involved in the illicit drug trade for more than 40 years. [@3] Officers
 arrested 74-year-old Abidemi Ajiun in Abeokuta with 587 grams of skunk sold in
 retail sachets on 26 November 2026. [@2,3,5,6,9,10,11,14,15,16] Officers arrested Suli Saheed
 Adetokunbo, 52, and Zainab Akinloye, 49, with 85.2 kilograms of cannabis sativa
@@ -114,13 +118,13 @@ Mokwa–Jebba road with nine bags of cannabis sativa weighing 105.9 kilograms on
 Enugu–Onitsha Expressway at Ugwuoba with 1.6 kilograms of cannabis sativa among
 other drugs on 27 November 2026. [@2,3,14] The Ugwuoba haul also included 6.8kg of codeine, 109,884 tramadol capsules weighing 59.5kg, 2,000 pentazocine ampoules weighing 5kg and 245 grams of Rohypnol. [@6,7] Bankole, 46, had been sentenced to 14
 years in the United Kingdom for attempted murder before deportation and was held
-for producing colos, a synthetic strain of cannabis laced with rat poison. [@2,3,10,13] Bankole was deported to Nigeria following another robbery-related offence after his UK prison term. [@6] Bankole sources marshmallow used in colos production through associates abroad. [@6,11]
+for producing colos, a synthetic strain of cannabis laced with rat poison. [@2,3,10,13,17] Bankole was deported to Nigeria following another robbery-related offence after his UK prison term. [@6] Bankole sources marshmallow used in colos production through associates abroad. [@6,11]
 
 Officers raided Rilwan Bankole's residence in Festac on 27 November 2026 and
 recovered 14.31 kilograms of colos, also known as Colorado, and N2,750,000 cash.
-[@1,3,4,6,8,10,12,15] NDLEA commands in Lagos, Taraba, Ogun, Niger, Oyo, Ondo and Enugu recovered
+[@1,3,4,6,8,10,12,15,17] NDLEA commands in Lagos, Taraba, Ogun, Niger, Oyo, Ondo and Enugu recovered
 more than 850 kilograms of cannabis, plus codeine syrup, tramadol capsules and
-other drugs, in coordinated sweeps between 23 and 27 November 2026. [@1,3,4,5,6,7,9,10,11,12,14,15] The intended recipient of the codeine syrup consignment was subsequently arrested in a follow-up operation in Anambra state. [@6,8,11] Samuel Isabo, 59, Akachukwu Odika, 22, and Emmanuel Ukwenu, 40, were arrested in connection with the codeine syrup consignment. [@6,8,11] Officers intercepted a Chisco passenger bus along the Lagos–Ibadan expressway on 26 November conveying 1,800 bottles of codeine-based syrup. [@6,8] On the
+other drugs, in coordinated sweeps between 23 and 27 November 2026. [@1,3,4,5,6,7,9,10,11,12,14,15,17] The intended recipient of the codeine syrup consignment was subsequently arrested in a follow-up operation in Anambra state. [@6,8,11] Samuel Isabo, 59, Akachukwu Odika, 22, and Emmanuel Ukwenu, 40, were arrested in connection with the codeine syrup consignment. [@6,8,11] Officers intercepted a Chisco passenger bus along the Lagos–Ibadan expressway on 26 November conveying 1,800 bottles of codeine-based syrup. [@6,8] On the
 same day as the Festac raid, officers intercepted a white commercial bus at
 Ijora-Olopa, Lagos. [@1,8] A search of the bus led to the recovery of 41.7
 kilograms of cannabis sativa. [@1,3,4,5,8,11,14] The driver of the white commercial bus abandoned the vehicle and fled upon sighting the operatives. [@5,11] Officers seized 40.8 kilograms of cannabis at
